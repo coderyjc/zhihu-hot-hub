@@ -1,7 +1,7 @@
 {
   "version": 2,
   "scope": "global",
-  "updated_at": "2026-11-29 23:10:47 +0800",
+  "updated_at": "2026-11-30 07:44:35 +0800",
   "items": [
     {
       "key": "Q_2058959918087018226",
@@ -558917,18 +558917,18 @@
       "title": "广电要求电视不得插开机广告，小米海信海尔等电视仍有开机广告，小米回应可协助关闭，为何新规难以严格落实？",
       "url": "https://www.zhihu.com/question/2110093786025911195",
       "first_seen": "2026-11-29 07:25:07 +0800",
-      "last_seen": "2026-11-29 13:53:49 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
       "first_rank": 4,
-      "latest_rank": 3,
-      "latest_heat_text": "450 万热度",
-      "latest_heat_value": 4500000,
+      "latest_rank": 19,
+      "latest_heat_text": "62 万热度",
+      "latest_heat_value": 620000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "2_1795931628.858754",
+        "id": "18_1795995875.31970",
         "card_id": "Q_2110093786025911195",
         "feed_specific": {
-          "answer_count": 204
+          "answer_count": 281
         },
         "target": {
           "title_area": {
@@ -558941,7 +558941,7 @@
             "url": "https://pic4.zhimg.com/50/v2-4f7c5635ef89a14391d08e0da80b2587_b.jpg"
           },
           "metrics_area": {
-            "text": "450 万热度",
+            "text": "62 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -558956,7 +558956,7 @@
             "url": "https://www.zhihu.com/question/2110093786025911195"
           }
         },
-        "attached_info": "CkoIj/TcqdyG8MwPEAMaCTEyMjExMjUyOSDa96rYBjAAOO0CQAJyEzIxMTAwOTM3ODYwMjU5MTExOTV4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoIyqnq966XivoiEAMaCTEyMjExMjUyOSDa96rYBjAAOPsDQBJyEzIxMTAwOTM3ODYwMjU5MTExOTV4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -558970,6 +558970,12 @@
           "rank": 3,
           "heat_text": "450 万热度",
           "heat_value": 4500000
+        },
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 19,
+          "heat_text": "62 万热度",
+          "heat_value": 620000
         }
       ]
     },
@@ -558978,18 +558984,23 @@
       "title": "江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？",
       "url": "https://www.zhihu.com/question/2109645395240431801",
       "first_seen": "2026-11-29 07:25:07 +0800",
-      "last_seen": "2026-11-29 23:10:47 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
       "first_rank": 6,
-      "latest_rank": 23,
-      "latest_heat_text": "83 万热度",
-      "latest_heat_value": 830000,
+      "latest_rank": 12,
+      "latest_heat_text": "78 万热度",
+      "latest_heat_value": 780000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "22_1795965046.813363",
+        "id": "11_1795995875.27121",
         "card_id": "Q_2109645395240431801",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
         "feed_specific": {
-          "answer_count": 111
+          "answer_count": 122
         },
         "target": {
           "title_area": {
@@ -559002,7 +559013,7 @@
             "url": "https://pica.zhimg.com/80/v2-f2126c2c20ef425e6f722c2ea73574e2_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "83 万热度",
+            "text": "78 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -559017,7 +559028,7 @@
             "url": "https://www.zhihu.com/question/2109645395240431801"
           }
         },
-        "attached_info": "CkoI3+LbyMX7xM43EAMaCTEyMjA5OTE3MSDBtKTYBjAAOL4CQBZyEzIxMDk2NDUzOTUyNDA0MzE4MDF4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoIyqnq966XivoiEAMaCTEyMjA5OTE3MSDBtKTYBjAAOOcCQAtyEzIxMDk2NDUzOTUyNDA0MzE4MDF4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -559037,6 +559048,12 @@
           "rank": 23,
           "heat_text": "83 万热度",
           "heat_value": 830000
+        },
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 12,
+          "heat_text": "78 万热度",
+          "heat_value": 780000
         }
       ]
     },
@@ -559232,18 +559249,23 @@
       "title": "胡兵称 50 岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？",
       "url": "https://www.zhihu.com/question/2109975774170014529",
       "first_seen": "2026-11-29 07:25:07 +0800",
-      "last_seen": "2026-11-29 23:10:47 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
       "first_rank": 10,
-      "latest_rank": 27,
-      "latest_heat_text": "80 万热度",
-      "latest_heat_value": 800000,
+      "latest_rank": 13,
+      "latest_heat_text": "77 万热度",
+      "latest_heat_value": 770000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "26_1795965046.817498",
+        "id": "12_1795995875.28391",
         "card_id": "Q_2109975774170014529",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
         "feed_specific": {
-          "answer_count": 91
+          "answer_count": 96
         },
         "target": {
           "title_area": {
@@ -559256,7 +559278,7 @@
             "url": "https://picx.zhimg.com/v2-39e1d74bf56680c68b75ab09683c4ba2.png"
           },
           "metrics_area": {
-            "text": "80 万热度",
+            "text": "77 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -559271,7 +559293,7 @@
             "url": "https://www.zhihu.com/question/2109975774170014529"
           }
         },
-        "attached_info": "CkoI3+LbyMX7xM43EAMaCTEyMjEwNzY4NSDym6nYBjAAOKACQBpyEzIxMDk5NzU3NzQxNzAwMTQ1Mjl4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoIyqnq966XivoiEAMaCTEyMjEwNzY4NSDym6nYBjAAOMgCQAxyEzIxMDk5NzU3NzQxNzAwMTQ1Mjl4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -559291,6 +559313,12 @@
           "rank": 27,
           "heat_text": "80 万热度",
           "heat_value": 800000
+        },
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 13,
+          "heat_text": "77 万热度",
+          "heat_value": 770000
         }
       ]
     },
@@ -559479,23 +559507,18 @@
       "title": "韦东奕因攻克百年难题，荣获 2025 年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？",
       "url": "https://www.zhihu.com/question/2107896674739810680",
       "first_seen": "2026-11-29 07:25:07 +0800",
-      "last_seen": "2026-11-29 23:10:47 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
       "first_rank": 25,
-      "latest_rank": 8,
-      "latest_heat_text": "184 万热度",
-      "latest_heat_value": 1840000,
+      "latest_rank": 18,
+      "latest_heat_text": "65 万热度",
+      "latest_heat_value": 650000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "7_1795965046.800571",
+        "id": "17_1795995875.31276",
         "card_id": "Q_2107896674739810680",
-        "card_label": {
-          "type": "hot",
-          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
-          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
-        },
         "feed_specific": {
-          "answer_count": 66
+          "answer_count": 75
         },
         "target": {
           "title_area": {
@@ -559508,7 +559531,7 @@
             "url": "https://pica.zhimg.com/v2-e799cabecc557e6cba68694e7faa3cd9.png"
           },
           "metrics_area": {
-            "text": "184 万热度",
+            "text": "65 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -559523,7 +559546,7 @@
             "url": "https://www.zhihu.com/question/2107896674739810680"
           }
         },
-        "attached_info": "CkoI3+LbyMX7xM43EAMaCTEyMjA0NDYxNSCi+4rYBjAAOKUCQAdyEzIxMDc4OTY2NzQ3Mzk4MTA2ODB4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoIyqnq966XivoiEAMaCTEyMjA0NDYxNSCi+4rYBjAAOOcCQBFyEzIxMDc4OTY2NzQ3Mzk4MTA2ODB4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -559543,6 +559566,12 @@
           "rank": 8,
           "heat_text": "184 万热度",
           "heat_value": 1840000
+        },
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 18,
+          "heat_text": "65 万热度",
+          "heat_value": 650000
         }
       ]
     },
@@ -560183,23 +560212,18 @@
       "title": "Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？",
       "url": "https://www.zhihu.com/question/2110068220581212652",
       "first_seen": "2026-11-29 13:53:49 +0800",
-      "last_seen": "2026-11-29 23:10:47 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
       "first_rank": 11,
-      "latest_rank": 12,
-      "latest_heat_text": "170 万热度",
-      "latest_heat_value": 1700000,
+      "latest_rank": 25,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "11_1795965046.804660",
+        "id": "24_1795995875.35788",
         "card_id": "Q_2110068220581212652",
-        "card_label": {
-          "type": "hot",
-          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
-          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
-        },
         "feed_specific": {
-          "answer_count": 357
+          "answer_count": 440
         },
         "target": {
           "title_area": {
@@ -560212,7 +560236,7 @@
             "url": "https://picx.zhimg.com/v2-5f4531ca8dba1e88644e2f462dd57137.png"
           },
           "metrics_area": {
-            "text": "170 万热度",
+            "text": "59 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -560227,7 +560251,7 @@
             "url": "https://www.zhihu.com/question/2110068220581212652"
           }
         },
-        "attached_info": "CkoI3+LbyMX7xM43EAMaCTEyMjExMTkzNiCKyKrYBjAAOMUGQAtyEzIxMTAwNjgyMjA1ODEyMTI2NTJ4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoIyqnq966XivoiEAMaCTEyMjExMTkzNiCKyKrYBjAAOJIIQBhyEzIxMTAwNjgyMjA1ODEyMTI2NTJ4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -560241,6 +560265,12 @@
           "rank": 12,
           "heat_text": "170 万热度",
           "heat_value": 1700000
+        },
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 25,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
         }
       ]
     },
@@ -560365,18 +560395,18 @@
       "title": "网传游泳运动员徐嘉余已经和王冰冰结婚两年，中国游泳协会称运动员个人生活应当得到尊重，对此你怎么看？",
       "url": "https://www.zhihu.com/question/2110002548840949463",
       "first_seen": "2026-11-29 13:53:49 +0800",
-      "last_seen": "2026-11-29 23:10:47 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
       "first_rank": 16,
-      "latest_rank": 16,
-      "latest_heat_text": "153 万热度",
-      "latest_heat_value": 1530000,
+      "latest_rank": 11,
+      "latest_heat_text": "80 万热度",
+      "latest_heat_value": 800000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "15_1795965046.808184",
+        "id": "10_1795995875.26144",
         "card_id": "Q_2110002548840949463",
         "feed_specific": {
-          "answer_count": 159
+          "answer_count": 188
         },
         "target": {
           "title_area": {
@@ -560389,7 +560419,7 @@
             "url": "https://pic1.zhimg.com/v2-196ec969304c2e4c69125cb404bf2577.png"
           },
           "metrics_area": {
-            "text": "153 万热度",
+            "text": "80 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -560404,7 +560434,7 @@
             "url": "https://www.zhihu.com/question/2110002548840949463"
           }
         },
-        "attached_info": "CkoI3+LbyMX7xM43EAMaCTEyMjEwODk3MCDhzanYBjAAOLgDQA9yEzIxMTAwMDI1NDg4NDA5NDk0NjN4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoIyqnq966XivoiEAMaCTEyMjEwODk3MCDhzanYBjAAOJYEQApyEzIxMTAwMDI1NDg4NDA5NDk0NjN4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -560418,6 +560448,12 @@
           "rank": 16,
           "heat_text": "153 万热度",
           "heat_value": 1530000
+        },
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 11,
+          "heat_text": "80 万热度",
+          "heat_value": 800000
         }
       ]
     },
@@ -560547,18 +560583,18 @@
       "title": "日本拟调整「老人」定义，将老年人年龄标准从 65 岁调整为 70 岁或 75 岁，背后出于哪些考量？将带来啥影响？",
       "url": "https://www.zhihu.com/question/2110272615877010981",
       "first_seen": "2026-11-29 13:53:49 +0800",
-      "last_seen": "2026-11-29 23:10:47 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
       "first_rank": 19,
-      "latest_rank": 15,
-      "latest_heat_text": "154 万热度",
-      "latest_heat_value": 1540000,
+      "latest_rank": 23,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "14_1795965046.805985",
+        "id": "22_1795995875.33832",
         "card_id": "Q_2110272615877010981",
         "feed_specific": {
-          "answer_count": 173
+          "answer_count": 187
         },
         "target": {
           "title_area": {
@@ -560571,7 +560607,7 @@
             "url": "https://picx.zhimg.com/v2-b5ac373e56ea1e5c665332bd9ba505e1.png"
           },
           "metrics_area": {
-            "text": "154 万热度",
+            "text": "59 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -560586,7 +560622,7 @@
             "url": "https://www.zhihu.com/question/2110272615877010981"
           }
         },
-        "attached_info": "CkoI3+LbyMX7xM43EAMaCTEyMjExNDg0OCDmxK3YBjAAOPkCQA5yEzIxMTAyNzI2MTU4NzcwMTA5ODF4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoIyqnq966XivoiEAMaCTEyMjExNDg0OCDmxK3YBjAAOJ8DQBZyEzIxMTAyNzI2MTU4NzcwMTA5ODF4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -560600,6 +560636,12 @@
           "rank": 15,
           "heat_text": "154 万热度",
           "heat_value": 1540000
+        },
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 23,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
         }
       ]
     },
@@ -561060,15 +561102,15 @@
       "title": "大众汽车与工会薪资谈判仅持续 2 小时就宣告失败的根本原因是什么？",
       "url": "https://www.zhihu.com/question/2110074920109720252",
       "first_seen": "2026-11-29 23:10:47 +0800",
-      "last_seen": "2026-11-29 23:10:47 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
       "first_rank": 1,
-      "latest_rank": 1,
-      "latest_heat_text": "1602 万热度",
-      "latest_heat_value": 16020000,
+      "latest_rank": 4,
+      "latest_heat_text": "132 万热度",
+      "latest_heat_value": 1320000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "0_1795965046.793996",
+        "id": "3_1795995875.21048",
         "card_id": "Q_2110074920109720252",
         "card_label": {
           "type": "hot",
@@ -561076,7 +561118,7 @@
           "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
         },
         "feed_specific": {
-          "answer_count": 236
+          "answer_count": 335
         },
         "target": {
           "title_area": {
@@ -561089,7 +561131,7 @@
             "url": "https://pic1.zhimg.com/v2-6c3693cc5d8bc3677e76ab348ccfc1c6.png"
           },
           "metrics_area": {
-            "text": "1602 万热度",
+            "text": "132 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -561104,7 +561146,7 @@
             "url": "https://www.zhihu.com/question/2110074920109720252"
           }
         },
-        "attached_info": "CkoI3+LbyMX7xM43EAMaCTEyMjExMjA3MyDI1KrYBjAAOJQEQAByEzIxMTAwNzQ5MjAxMDk3MjAyNTJ4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoIyqnq966XivoiEAMaCTEyMjExMjA3MyDI1KrYBjAAOJcGQANyEzIxMTAwNzQ5MjAxMDk3MjAyNTJ4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -561112,6 +561154,12 @@
           "rank": 1,
           "heat_text": "1602 万热度",
           "heat_value": 16020000
+        },
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 4,
+          "heat_text": "132 万热度",
+          "heat_value": 1320000
         }
       ]
     },
@@ -561240,15 +561288,15 @@
       "title": "如何评价刚播出的俄剧《斯大林》？",
       "url": "https://www.zhihu.com/question/2109645263338054421",
       "first_seen": "2026-11-29 23:10:47 +0800",
-      "last_seen": "2026-11-29 23:10:47 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
       "first_rank": 5,
-      "latest_rank": 5,
-      "latest_heat_text": "194 万热度",
-      "latest_heat_value": 1940000,
+      "latest_rank": 2,
+      "latest_heat_text": "237 万热度",
+      "latest_heat_value": 2370000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "4_1795965046.797103",
+        "id": "1_1795995875.20149",
         "card_id": "Q_2109645263338054421",
         "card_label": {
           "type": "hot",
@@ -561256,20 +561304,20 @@
           "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
         },
         "feed_specific": {
-          "answer_count": 23
+          "answer_count": 43
         },
         "target": {
           "title_area": {
             "text": "如何评价刚播出的俄剧《斯大林》？"
           },
           "excerpt_area": {
-            "text": "为毛开头就是美女这么压抑还是历史剧吗"
+            "text": " "
           },
           "image_area": {
             "url": "https://pic1.zhimg.com/80/v2-be4187747b5ddb578b3c46dd8af3542d_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "194 万热度",
+            "text": "237 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -561284,7 +561332,7 @@
             "url": "https://www.zhihu.com/question/2109645263338054421"
           }
         },
-        "attached_info": "CkkI3+LbyMX7xM43EAMaCTEyMjA5OTE2MiCitKTYBjAAOEFABHITMjEwOTY0NTI2MzMzODA1NDQyMXgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoIyqnq966XivoiEAMaCTEyMjA5OTE2MiCitKTYBjAAOM0BQAFyEzIxMDk2NDUyNjMzMzgwNTQ0MjF4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -561292,6 +561340,12 @@
           "rank": 5,
           "heat_text": "194 万热度",
           "heat_value": 1940000
+        },
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 2,
+          "heat_text": "237 万热度",
+          "heat_value": 2370000
         }
       ]
     },
@@ -561360,15 +561414,15 @@
       "title": "国内影视行业持续面临「影视寒冬」，主要原因是什么？",
       "url": "https://www.zhihu.com/question/2087908973966116312",
       "first_seen": "2026-11-29 23:10:47 +0800",
-      "last_seen": "2026-11-29 23:10:47 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
       "first_rank": 9,
-      "latest_rank": 9,
-      "latest_heat_text": "181 万热度",
-      "latest_heat_value": 1810000,
+      "latest_rank": 5,
+      "latest_heat_text": "120 万热度",
+      "latest_heat_value": 1200000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "8_1795965046.801332",
+        "id": "4_1795995875.21442",
         "card_id": "Q_2087908973966116312",
         "card_label": {
           "type": "hot",
@@ -561376,7 +561430,7 @@
           "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
         },
         "feed_specific": {
-          "answer_count": 71
+          "answer_count": 119
         },
         "target": {
           "title_area": {
@@ -561389,7 +561443,7 @@
             "url": "https://pic1.zhimg.com/v2-0bb2340776be80874fe05210754290d6.png"
           },
           "metrics_area": {
-            "text": "181 万热度",
+            "text": "120 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -561404,7 +561458,7 @@
             "url": "https://www.zhihu.com/question/2087908973966116312"
           }
         },
-        "attached_info": "CkkI3+LbyMX7xM43EAMaCTEyMTQ5NzMxOCCijejVBjAAOHBACHITMjA4NzkwODk3Mzk2NjExNjMxMngAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoIyqnq966XivoiEAMaCTEyMTQ5NzMxOCCijejVBjAAOP0BQARyEzIwODc5MDg5NzM5NjYxMTYzMTJ4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -561412,6 +561466,12 @@
           "rank": 9,
           "heat_text": "181 万热度",
           "heat_value": 1810000
+        },
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 5,
+          "heat_text": "120 万热度",
+          "heat_value": 1200000
         }
       ]
     },
@@ -561700,18 +561760,18 @@
       "title": "央媒评梁靖崑加盟俄超、方博去德甲，称我国乒乓运动员职业生涯路径延展出更多可能，你认同吗？",
       "url": "https://www.zhihu.com/question/2110053494895763521",
       "first_seen": "2026-11-29 23:10:47 +0800",
-      "last_seen": "2026-11-29 23:10:47 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
       "first_rank": 19,
-      "latest_rank": 19,
-      "latest_heat_text": "152 万热度",
-      "latest_heat_value": 1520000,
+      "latest_rank": 21,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "18_1795965046.810167",
+        "id": "20_1795995875.32861",
         "card_id": "Q_2110053494895763521",
         "feed_specific": {
-          "answer_count": 33
+          "answer_count": 49
         },
         "target": {
           "title_area": {
@@ -561724,7 +561784,7 @@
             "url": "https://pica.zhimg.com/80/v2-e24d2646b6e0a7d2597e4aebc6f09d40_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "152 万热度",
+            "text": "59 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -561739,7 +561799,7 @@
             "url": "https://www.zhihu.com/question/2110053494895763521"
           }
         },
-        "attached_info": "CkkI3+LbyMX7xM43EAMaCTEyMjExMTI1MyDUrKrYBjAAOEFAEnITMjExMDA1MzQ5NDg5NTc2MzUyMXgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkkIyqnq966XivoiEAMaCTEyMjExMTI1MyDUrKrYBjAAOGRAFHITMjExMDA1MzQ5NDg5NTc2MzUyMXgAqgEJYmlsbGJvYXJk0gEA"
       },
       "history": [
         {
@@ -561747,6 +561807,12 @@
           "rank": 19,
           "heat_text": "152 万热度",
           "heat_value": 1520000
+        },
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 21,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
         }
       ]
     },
@@ -561815,18 +561881,23 @@
       "title": "为什么可复用火箭领域几乎只有中美在进取？",
       "url": "https://www.zhihu.com/question/2107099854426187463",
       "first_seen": "2026-11-29 23:10:47 +0800",
-      "last_seen": "2026-11-29 23:10:47 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
       "first_rank": 21,
-      "latest_rank": 21,
-      "latest_heat_text": "106 万热度",
-      "latest_heat_value": 1060000,
+      "latest_rank": 15,
+      "latest_heat_text": "66 万热度",
+      "latest_heat_value": 660000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "20_1795965046.811823",
+        "id": "14_1795995875.29776",
         "card_id": "Q_2107099854426187463",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
         "feed_specific": {
-          "answer_count": 54
+          "answer_count": 67
         },
         "target": {
           "title_area": {
@@ -561839,7 +561910,7 @@
             "url": "https://picx.zhimg.com/v2-3f6a50812c528514d9a215a48fe3b031.png"
           },
           "metrics_area": {
-            "text": "106 万热度",
+            "text": "66 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -561854,7 +561925,7 @@
             "url": "https://www.zhihu.com/question/2107099854426187463"
           }
         },
-        "attached_info": "CkkI3+LbyMX7xM43EAMaCTEyMjAyMTc1MiCJr//XBjAAOGVAFHITMjEwNzA5OTg1NDQyNjE4NzQ2M3gAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoIyqnq966XivoiEAMaCTEyMjAyMTc1MiCJr//XBjAAOJgBQA5yEzIxMDcwOTk4NTQ0MjYxODc0NjN4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -561862,6 +561933,12 @@
           "rank": 21,
           "heat_text": "106 万热度",
           "heat_value": 1060000
+        },
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 15,
+          "heat_text": "66 万热度",
+          "heat_value": 660000
         }
       ]
     },
@@ -562027,6 +562104,1021 @@
           "rank": 29,
           "heat_text": "78 万热度",
           "heat_value": 780000
+        }
+      ]
+    },
+    {
+      "key": "Q_2110493581592848260",
+      "title": "男篮世预赛，中国男篮加时 100-101 黎巴嫩男篮，李弘权 30 分，周琦 21+15，如何评价本场比赛？",
+      "url": "https://www.zhihu.com/question/2110493581592848260",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 1,
+      "latest_rank": 1,
+      "latest_heat_text": "302 万热度",
+      "latest_heat_value": 3020000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "0_1795995875.19617",
+        "card_id": "Q_2110493581592848260",
+        "feed_specific": {
+          "answer_count": 52
+        },
+        "target": {
+          "title_area": {
+            "text": "男篮世预赛，中国男篮加时 100-101 黎巴嫩男篮，李弘权 30 分，周琦 21+15，如何评价本场比赛？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pic2.zhimg.com/50/v2-8f4fc9c3568d4c6052bfe0d4d2db3dd9_b.jpg"
+          },
+          "metrics_area": {
+            "text": "302 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2110493581592848260"
+          }
+        },
+        "attached_info": "CkkIyqnq966XivoiEAMaCTEyMjEyMjMxMSCw4LDYBjAAOD1AAHITMjExMDQ5MzU4MTU5Mjg0ODI2MHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 1,
+          "heat_text": "302 万热度",
+          "heat_value": 3020000
+        }
+      ]
+    },
+    {
+      "key": "Q_2110294327440011837",
+      "title": "34 米人行横道绿灯仅 12 秒致残疾人过街身亡，暴露了背后哪些问题？如何确定更合理的行人通行时间？",
+      "url": "https://www.zhihu.com/question/2110294327440011837",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 3,
+      "latest_rank": 3,
+      "latest_heat_text": "156 万热度",
+      "latest_heat_value": 1560000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "2_1795995875.20632",
+        "card_id": "Q_2110294327440011837",
+        "card_label": {
+          "type": "new",
+          "icon": "https://pic2.zhimg.com/80/v2-a4b0b52b561281109c51e4957cb20130_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-10ef6526c602e55a8c606e46aa0cc586_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 35
+        },
+        "target": {
+          "title_area": {
+            "text": "34 米人行横道绿灯仅 12 秒致残疾人过街身亡，暴露了背后哪些问题？如何确定更合理的行人通行时间？"
+          },
+          "excerpt_area": {
+            "text": "一腿部残疾男子通过人行横道时不幸被撞身亡，相关判决近日再受关注。34 米人行道，绿灯只有 12 秒。事故责任已有司法认定，但行人过街时间是否合理，值得认真审视。白岩松：各地都该好好算算，过人行道绿灯该有的时间是多少。"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-675598fdb64648d7a5fcc2ea15663669_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "156 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2110294327440011837"
+          }
+        },
+        "attached_info": "CkkIyqnq966XivoiEAMaCTEyMjExNTIxNSCf7a3YBjAAODJAAnITMjExMDI5NDMyNzQ0MDAxMTgzN3gAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 3,
+          "heat_text": "156 万热度",
+          "heat_value": 1560000
+        }
+      ]
+    },
+    {
+      "key": "Q_2109463374316820029",
+      "title": "董路称从监控录像发掘万项，共投入 5800 万在足球小将项目，民间青训该如何平衡投入与产出？",
+      "url": "https://www.zhihu.com/question/2109463374316820029",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 6,
+      "latest_rank": 6,
+      "latest_heat_text": "111 万热度",
+      "latest_heat_value": 1110000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "5_1795995875.21745",
+        "card_id": "Q_2109463374316820029",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 27
+        },
+        "target": {
+          "title_area": {
+            "text": "董路称从监控录像发掘万项，共投入 5800 万在足球小将项目，民间青训该如何平衡投入与产出？"
+          },
+          "excerpt_area": {
+            "text": "董路：我从监控录像发掘了万项，共投入 5800 万在足球小将项目董路：在小将项目投入了 5800 万；高关注度带来的是荣誉使命感"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/v2-2a43a20caaa73d64ca4db71054bac568.png"
+          },
+          "metrics_area": {
+            "text": "111 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2109463374316820029"
+          }
+        },
+        "attached_info": "CkkIyqnq966XivoiEAMaCTEyMjA5NDU4NiC84aHYBjAAOCZABXITMjEwOTQ2MzM3NDMxNjgyMDAyOXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 6,
+          "heat_text": "111 万热度",
+          "heat_value": 1110000
+        }
+      ]
+    },
+    {
+      "key": "Q_2110101769749636540",
+      "title": "马斯克喊话拿稳 SpaceX 股票，称 SpaceX 市值有望达到全球经济 100 万倍，如何看待这个天文估值？",
+      "url": "https://www.zhihu.com/question/2110101769749636540",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 7,
+      "latest_rank": 7,
+      "latest_heat_text": "105 万热度",
+      "latest_heat_value": 1050000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "6_1795995875.22114",
+        "card_id": "Q_2110101769749636540",
+        "feed_specific": {
+          "answer_count": 36
+        },
+        "target": {
+          "title_area": {
+            "text": "马斯克喊话拿稳 SpaceX 股票，称 SpaceX 市值有望达到全球经济 100 万倍，如何看待这个天文估值？"
+          },
+          "excerpt_area": {
+            "text": "11 月 26 日，美国太空探索技术公司 SpaceX 负责人马斯克在社交媒体发文：在满足一定条件的前提下，SpaceX 未来市值可能达到当前全球经济规模的约 100 万倍。马斯克同时呼吁投资者持有 SpaceX 股票。 据悉，2026 年全球经济规模约为 128 万亿美元。按此计算，SpaceX 未来市值将达到 1280000000000 亿美元（换算成中文数量单位是 12800 京美元）。这个数字为 128 后面跟着 18 个零，相当于 1280 亿个十亿，或 128 万亿个百万。 与此同时，SpaceX 与马斯克旗下另一家公司特斯拉的合并谈判已进入实操阶段。目前两家公司合计市值接近 3.4 万亿美元。马斯克：拿稳 SpaceX 股票！SpaceX 未来市值将达 1280000000000 亿美元"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/50/v2-b53b36cb284c07c092da2a842fb77b36_b.jpg"
+          },
+          "metrics_area": {
+            "text": "105 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2110101769749636540"
+          }
+        },
+        "attached_info": "CkkIyqnq966XivoiEAMaCTEyMjExMjY4NCDJhqvYBjAAODpABnITMjExMDEwMTc2OTc0OTYzNjU0MHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 7,
+          "heat_text": "105 万热度",
+          "heat_value": 1050000
+        }
+      ]
+    },
+    {
+      "key": "Q_2110398274209145463",
+      "title": "A 股重要调整 30 日起实施，融资保证金比例下限从 100% 降低至 80%，调整落地后将为市场带来哪些变量？",
+      "url": "https://www.zhihu.com/question/2110398274209145463",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 8,
+      "latest_rank": 8,
+      "latest_heat_text": "96 万热度",
+      "latest_heat_value": 960000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "7_1795995875.22822",
+        "card_id": "Q_2110398274209145463",
+        "feed_specific": {
+          "answer_count": 29
+        },
+        "target": {
+          "title_area": {
+            "text": "A 股重要调整 30 日起实施，融资保证金比例下限从 100% 降低至 80%，调整落地后将为市场带来哪些变量？"
+          },
+          "excerpt_area": {
+            "text": "红星资本局 11 月 29 日消息 11 月 22 日，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从 100% 降低至 80%，此次调整将自 2026 年 11 月 30 日起实施。 降低新增资金开仓成本，盘活融资合约存量资金，此次降低融资保证金比例理论上可带来增量资金近 4000 亿元。 融资保证金比例调整属于监管层「逆周期调节」措施，近年来，融资保证金比例已形成动态调整轨迹。 2015 年 11 月，沪深交易所将融资保证金最低比例由 50% 提高至 100%。2023 年 8 月，沪深北交易所将融资保证金最低比例从 100% 降低至 80%。后续融资规模和交易额稳步上升。 今年 1 月，沪深北交易所将融资保证金最低比例从 80% 提高至 100%，对减缓杠杆风险顺周期积累、促进理性交易和提前防控风险起到积极作用。 值得一提的是，本次融资保证金比例调整给予各证券公司一周时间做好相关业务及技术系统准备工作，于 11 月 30 日起实施。在市场人士看来，一周的时间有利于券商对相关系统参数进行调整，为其技术调整和客户服务预留时间。 此外，机构方面，近日，摩根大通亚洲股票策略主管、全球新兴市场股票策略联席主管 Rajiv Batra 发布《2027 年亚洲股票策略展望》，对 2027 年亚洲股市整体持积极看法，认为近期市场动能回吐、仓位重新调整，反而改善了短期风险收益比。 从市场看，摩根大通超配韩国、中国。从板块看，超配科技、金融、工业和医疗保健，低配非必需消费品和必需消费品，对通信服务、材料、能源、公用事业和房地产持中性看法。 具体到国家与板块组合，其主要超配包括：中国科技、金融、医疗保健和公用事业；印度金融、非必需消费品、医疗保健和工业；韩国科技、工业和金融；东盟金融、医疗保健和工业。 综合中新经纬、每日经济新闻、公开资料 A 股重要调整明起实施，近 4000 亿增量资金即将进场 _ 东方财富网 A 股重要调整明起实施，近 4000 亿增量资金即将进场 _ 东方财富网"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/v2-a9efe320ef67313d3de6de20a1fe4dfe.png"
+          },
+          "metrics_area": {
+            "text": "96 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2110398274209145463"
+          }
+        },
+        "attached_info": "CkkIyqnq966XivoiEAMaCTEyMjExOTI2MiDtrq/YBjAAOENAB3ITMjExMDM5ODI3NDIwOTE0NTQ2M3gAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 8,
+          "heat_text": "96 万热度",
+          "heat_value": 960000
+        }
+      ]
+    },
+    {
+      "key": "Q_2109699944902926920",
+      "title": "如何看待蔚来李斌称「速成车」标签是对中国智能电动汽车产业这么多年创新的污名化？这一争议的本质是什么？",
+      "url": "https://www.zhihu.com/question/2109699944902926920",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 9,
+      "latest_rank": 9,
+      "latest_heat_text": "85 万热度",
+      "latest_heat_value": 850000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "8_1795995875.24384",
+        "card_id": "Q_2109699944902926920",
+        "card_label": {
+          "type": "new",
+          "icon": "https://pic2.zhimg.com/80/v2-a4b0b52b561281109c51e4957cb20130_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-10ef6526c602e55a8c606e46aa0cc586_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 17
+        },
+        "target": {
+          "title_area": {
+            "text": "如何看待蔚来李斌称「速成车」标签是对中国智能电动汽车产业这么多年创新的污名化？这一争议的本质是什么？"
+          },
+          "excerpt_area": {
+            "text": "11 月 27 日，蔚来汽车 CEO 李斌在广州车展期间接受采访时表示，中国绝大部分的汽车产品经过了非常完善的测试以及有关认证。进入智能电动汽车时代，产品迭代速度更快，与发动机需要长期标定和台架试验的开发方式有所不同。在他看来，「速成车」这三个字是对中国智能电动汽车产业多年创新的污名化。 蔚来李斌现场视频：蔚来 CEO 李斌：「速成车」标签是对中国智能电动汽车产业这么多年创新的污名化"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/80/v2-777dc8691ebaa0273ce6281a74aff520_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "85 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2109699944902926920"
+          }
+        },
+        "attached_info": "CkkIyqnq966XivoiEAMaCTEyMjEwMTk5OSCPmqXYBjAAOBZACHITMjEwOTY5OTk0NDkwMjkyNjkyMHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 9,
+          "heat_text": "85 万热度",
+          "heat_value": 850000
+        }
+      ]
+    },
+    {
+      "key": "Q_31000436",
+      "title": "如何评价《潜伏》里的谢若林？",
+      "url": "https://www.zhihu.com/question/31000436",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 10,
+      "latest_rank": 10,
+      "latest_heat_text": "81 万热度",
+      "latest_heat_value": 810000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "9_1795995875.25001",
+        "card_id": "Q_31000436",
+        "card_label": {
+          "type": "new",
+          "icon": "https://pic2.zhimg.com/80/v2-a4b0b52b561281109c51e4957cb20130_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-10ef6526c602e55a8c606e46aa0cc586_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 390
+        },
+        "target": {
+          "title_area": {
+            "text": "如何评价《潜伏》里的谢若林？"
+          },
+          "excerpt_area": {
+            "text": "－－将来和平了，就没有信仰了，只有钱了。（想想现在和平了，真的没有信仰了，只有钱了） －－现在两根金条放在这，你能说出哪一个是龌龊的？ －－只要你一枪打不死我，我活过来了，我还能和你做生意，只要价格公道。（非常职业的生意人！） －－嘴上都是主义，心里都是生意。 这些对现在的社会有哪些意义呢，很多人都喜欢这个角色，包括我。 大家能否分析一下呢？ ps：表示不喜欢豆瓣，还是觉得知乎才是最棒哒~"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-728ce51ddaa160f31ebf880929ad9da0_720w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "81 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/31000436"
+          }
+        },
+        "attached_info": "Cj0Iyqnq966XivoiEAMaBzQ1ODI3NDMg54zHqwUwADjxCkAJcggzMTAwMDQzNngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 10,
+          "heat_text": "81 万热度",
+          "heat_value": 810000
+        }
+      ]
+    },
+    {
+      "key": "Q_2009985995186148247",
+      "title": "普通家庭，补课费一节课 45 分钟 440 元，孩子初一，英语满分 140 考了 50 分，要不要给她补课呢？",
+      "url": "https://www.zhihu.com/question/2009985995186148247",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 14,
+      "latest_rank": 14,
+      "latest_heat_text": "66 万热度",
+      "latest_heat_value": 660000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "13_1795995875.29134",
+        "card_id": "Q_2009985995186148247",
+        "feed_specific": {
+          "answer_count": 1229
+        },
+        "target": {
+          "title_area": {
+            "text": "普通家庭，补课费一节课 45 分钟 440 元，孩子初一，英语满分 140 考了 50 分，要不要给她补课呢？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/50/v2-d557175b2f1dd64e8d54c5111db3d4b2_b.jpg"
+          },
+          "metrics_area": {
+            "text": "66 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2009985995186148247"
+          }
+        },
+        "attached_info": "CkoIyqnq966XivoiEAMaCTExODUzODc0MyC0lvrMBjAAON8LQA1yEzIwMDk5ODU5OTUxODYxNDgyNDd4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 14,
+          "heat_text": "66 万热度",
+          "heat_value": 660000
+        }
+      ]
+    },
+    {
+      "key": "Q_2110347863482017020",
+      "title": "如何评价乌克兰军队为孕妇设计专用作战服，并称「方便其迅速躲避无人机」？",
+      "url": "https://www.zhihu.com/question/2110347863482017020",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 16,
+      "latest_rank": 16,
+      "latest_heat_text": "66 万热度",
+      "latest_heat_value": 660000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "15_1795995875.30253",
+        "card_id": "Q_2110347863482017020",
+        "feed_specific": {
+          "answer_count": 64
+        },
+        "target": {
+          "title_area": {
+            "text": "如何评价乌克兰军队为孕妇设计专用作战服，并称「方便其迅速躲避无人机」？"
+          },
+          "excerpt_area": {
+            "text": "乌少校展示乌军为孕妇设计的军装 揭示动员体系现状"
+          },
+          "image_area": {
+            "url": "https://pic2.zhimg.com/50/v2-3477d26af3564260a025e2271b52e21f_b.jpg"
+          },
+          "metrics_area": {
+            "text": "66 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2110347863482017020"
+          }
+        },
+        "attached_info": "CkkIyqnq966XivoiEAMaCTEyMjExNzUzMiD70K7YBjAAOHlAD3ITMjExMDM0Nzg2MzQ4MjAxNzAyMHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 16,
+          "heat_text": "66 万热度",
+          "heat_value": 660000
+        }
+      ]
+    },
+    {
+      "key": "Q_2104592794912404591",
+      "title": "给表妹介绍工作，试用期被辞退，还有出路吗？",
+      "url": "https://www.zhihu.com/question/2104592794912404591",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 17,
+      "latest_rank": 17,
+      "latest_heat_text": "66 万热度",
+      "latest_heat_value": 660000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "16_1795995875.30745",
+        "card_id": "Q_2104592794912404591",
+        "card_label": {
+          "type": "new",
+          "icon": "https://pic2.zhimg.com/80/v2-a4b0b52b561281109c51e4957cb20130_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-10ef6526c602e55a8c606e46aa0cc586_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 43
+        },
+        "target": {
+          "title_area": {
+            "text": "给表妹介绍工作，试用期被辞退，还有出路吗？"
+          },
+          "excerpt_area": {
+            "text": "加个后续，把所有东西都搬回老家县城了，问她后续怎么搞，回去再说吧。三年前也是这样，干了不到两个月就把东西搬回家了，也是回家再说吧。我已经把她微信删了。 26 岁，风景园林本科，2022 毕业，多年履历碎片化，下大量空档期，几份工作都是临时打杂，没有积累专业技能。 最近亲戚帮忙介绍钣金设计的岗位，本来打算 让她沉下心学几年手艺，入职前反复叮嘱要主 动学习创谨慎和老板沟通。 结果上班频繁出错、喜欢和老板顶嘴，拒绝下班 / 周末加班补技能，休息时间只玩手机，给 到明确的发展路径不愿意付出。 现在试用期结束被辞退，她本人很迷茫，家里长辈愁得厉害。 她不是找不到短期打杂的活，但每份工作都很难长久。 想问问大家：这类人还有办法走出来吗？适合什么样的岗位？"
+          },
+          "image_area": {
+            "url": ""
+          },
+          "metrics_area": {
+            "text": "66 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2104592794912404591"
+          }
+        },
+        "attached_info": "CkkIyqnq966XivoiEAMaCTEyMTk1MTk4NCCn8drXBjAAOC1AEHITMjEwNDU5Mjc5NDkxMjQwNDU5MXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 17,
+          "heat_text": "66 万热度",
+          "heat_value": 660000
+        }
+      ]
+    },
+    {
+      "key": "Q_2100908333041559516",
+      "title": "有新生反映校医院普遍存在流程仓促、筛查流于形式等问题，高校校医院该怎么优化？",
+      "url": "https://www.zhihu.com/question/2100908333041559516",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 20,
+      "latest_rank": 20,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "19_1795995875.32480",
+        "card_id": "Q_2100908333041559516",
+        "feed_specific": {
+          "answer_count": 20
+        },
+        "target": {
+          "title_area": {
+            "text": "有新生反映校医院普遍存在流程仓促、筛查流于形式等问题，高校校医院该怎么优化？"
+          },
+          "excerpt_area": {
+            "text": "随着金秋开学季到来，校医院迎来一年当中最重要的工作之一——新生体检。有不少新生反映，体检虽然价格不高，仅收费百元左右，但普遍存在流程仓促、筛查流于形式等问题，有的检查项目甚至让学生自己填数据。 校医院是校园健康防护的第一道防线，也是分级诊疗体系在高校场景中的重要节点，但一些高校校医院服务能力与在校学生就医需求之间存在不小差距，亟待优化。"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/v2-53996e8f9976aa901b8f9983920874f2.png"
+          },
+          "metrics_area": {
+            "text": "59 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2100908333041559516"
+          }
+        },
+        "attached_info": "CkkIyqnq966XivoiEAMaCTEyMTg0NjQwMSC7oqXXBjAAOBhAE3ITMjEwMDkwODMzMzA0MTU1OTUxNngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 20,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
+        }
+      ]
+    },
+    {
+      "key": "Q_2108875718805426513",
+      "title": "《两京十五日》中有哪些你觉得不合理的情节？",
+      "url": "https://www.zhihu.com/question/2108875718805426513",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 22,
+      "latest_rank": 22,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "21_1795995875.33646",
+        "card_id": "Q_2108875718805426513",
+        "feed_specific": {
+          "answer_count": 21
+        },
+        "target": {
+          "title_area": {
+            "text": "《两京十五日》中有哪些你觉得不合理的情节？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-8cc63f35cad83067af5cdca2dbc766b7_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "59 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2108875718805426513"
+          }
+        },
+        "attached_info": "CkkIyqnq966XivoiEAMaCTEyMjA3MjI1MyDwmpnYBjAAOBtAFXITMjEwODg3NTcxODgwNTQyNjUxM3gAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 22,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
+        }
+      ]
+    },
+    {
+      "key": "Q_2110531655135924385",
+      "title": "2627 赛季英超第 12 轮，阿森纳 2:2 曼城，如何评价这场比赛？",
+      "url": "https://www.zhihu.com/question/2110531655135924385",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 24,
+      "latest_rank": 24,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "23_1795995875.35587",
+        "card_id": "Q_2110531655135924385",
+        "feed_specific": {
+          "answer_count": 24
+        },
+        "target": {
+          "title_area": {
+            "text": "2627 赛季英超第 12 轮，阿森纳 2:2 曼城，如何评价这场比赛？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/50/v2-1fad7df2465ebb77e95b5b4455f79b89_b.jpg"
+          },
+          "metrics_area": {
+            "text": "59 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2110531655135924385"
+          }
+        },
+        "attached_info": "CkkIyqnq966XivoiEAMaCTEyMjEyMzE2NCCmp7HYBjAAOCBAF3ITMjExMDUzMTY1NTEzNTkyNDM4NXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 24,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
+        }
+      ]
+    },
+    {
+      "key": "Q_2109443817707418875",
+      "title": "你是从什么时候开始卸载抖音的？",
+      "url": "https://www.zhihu.com/question/2109443817707418875",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 26,
+      "latest_rank": 26,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "25_1795995875.36153",
+        "card_id": "Q_2109443817707418875",
+        "feed_specific": {
+          "answer_count": 74
+        },
+        "target": {
+          "title_area": {
+            "text": "你是从什么时候开始卸载抖音的？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pic2.zhimg.com/50/v2-26064ee7c9f72918e94346fd98244d5b_b.jpg"
+          },
+          "metrics_area": {
+            "text": "59 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2109443817707418875"
+          }
+        },
+        "attached_info": "CkoIyqnq966XivoiEAMaCTEyMjA5NDM3MiCFvaHYBjAAOMwBQBlyEzIxMDk0NDM4MTc3MDc0MTg4NzV4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 26,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
+        }
+      ]
+    },
+    {
+      "key": "Q_8806647885",
+      "title": "家庭教育中如何当一个情绪稳定的妈妈?",
+      "url": "https://www.zhihu.com/question/8806647885",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 27,
+      "latest_rank": 27,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "26_1795995875.36332",
+        "card_id": "Q_8806647885",
+        "feed_specific": {
+          "answer_count": 15
+        },
+        "target": {
+          "title_area": {
+            "text": "家庭教育中如何当一个情绪稳定的妈妈?"
+          },
+          "excerpt_area": {
+            "text": "在家庭教育里，要怎么才能当个情绪稳定的妈妈？"
+          },
+          "image_area": {
+            "url": ""
+          },
+          "metrics_area": {
+            "text": "59 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/8806647885"
+          }
+        },
+        "attached_info": "CkAIyqnq966XivoiEAMaCTExMjczNzg3NiCbrOq7BjAAOBpAGnIKODgwNjY0Nzg4NXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 27,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
+        }
+      ]
+    },
+    {
+      "key": "Q_2106481194271512532",
+      "title": "第一次写小说，有点描述不出来画面感，感觉文笔好差，好有挫败感怎么办？",
+      "url": "https://www.zhihu.com/question/2106481194271512532",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 28,
+      "latest_rank": 28,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "27_1795995875.36583",
+        "card_id": "Q_2106481194271512532",
+        "feed_specific": {
+          "answer_count": 24
+        },
+        "target": {
+          "title_area": {
+            "text": "第一次写小说，有点描述不出来画面感，感觉文笔好差，好有挫败感怎么办？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/50/v2-4bb89939986c5fdc591701781db584f2_b.jpg"
+          },
+          "metrics_area": {
+            "text": "59 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2106481194271512532"
+          }
+        },
+        "attached_info": "CkkIyqnq966XivoiEAMaCTEyMjAwNTY1MyDdrvbXBjAAOCZAG3ITMjEwNjQ4MTE5NDI3MTUxMjUzMngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 28,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
+        }
+      ]
+    },
+    {
+      "key": "Q_2108674469439066549",
+      "title": "妈妈该不该偷看 14 岁女儿的手机聊天记录？",
+      "url": "https://www.zhihu.com/question/2108674469439066549",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 29,
+      "latest_rank": 29,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "28_1795995875.36763",
+        "card_id": "Q_2108674469439066549",
+        "feed_specific": {
+          "answer_count": 36
+        },
+        "target": {
+          "title_area": {
+            "text": "妈妈该不该偷看 14 岁女儿的手机聊天记录？"
+          },
+          "excerpt_area": {
+            "text": "女儿初二，手机设密码。妈妈担心她与网友早恋、沉迷短视频，趁其洗澡翻看聊天记录，被女儿发现后冷战一周。这是保护还是侵犯隐私？监护权与隐私权边界在哪？"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/50/v2-6dfffdcb74712a4abb19801bb0b524e7_b.jpg"
+          },
+          "metrics_area": {
+            "text": "59 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2108674469439066549"
+          }
+        },
+        "attached_info": "CkkIyqnq966XivoiEAMaCTEyMjA2ODk1NiCCpJbYBjAAOC5AHHITMjEwODY3NDQ2OTQzOTA2NjU0OXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 29,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
+        }
+      ]
+    },
+    {
+      "key": "Q_298842830",
+      "title": "为什么环境对一个人极其重要？",
+      "url": "https://www.zhihu.com/question/298842830",
+      "first_seen": "2026-11-30 07:44:35 +0800",
+      "last_seen": "2026-11-30 07:44:35 +0800",
+      "first_rank": 30,
+      "latest_rank": 30,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "29_1795995875.37052",
+        "card_id": "Q_298842830",
+        "feed_specific": {
+          "answer_count": 21
+        },
+        "target": {
+          "title_area": {
+            "text": "为什么环境对一个人极其重要？"
+          },
+          "excerpt_area": {
+            "text": "我们一起上小学的同学，那时候成绩都差不多，但是，到了初中，他们去了私立封闭学校，我去的是镇上的学校。 他们学校一个月放假一次，我们每逢周末就是放假，他们一天学习 10 多个小时，我们只有在课堂上的发挥，而且还不是特别努力。 最后，考大学，也是他们考的好。"
+          },
+          "image_area": {
+            "url": "https://pic4.zhimg.com/50/v2-51d3dbee205753ce2ff2238d459c72f3_b.jpg"
+          },
+          "metrics_area": {
+            "text": "59 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/298842830"
+          }
+        },
+        "attached_info": "Cj4Iyqnq966XivoiEAMaCDI4Njg1OTAxIImqmt4FMAA4MkAdcgkyOTg4NDI4MzB4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-11-30 07:44:35 +0800",
+          "rank": 30,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
         }
       ]
     }
