@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30 14:31:51 +0800",
+  "generated_at": "2026-12-01 06:00:21 +0800",
   "totals": {
-    "day_count": 250,
-    "topic_record_count": 15034,
-    "unique_topic_count": 12575,
-    "history_point_count": 23190,
-    "v2_file_count": 125,
+    "day_count": 251,
+    "topic_record_count": 15064,
+    "unique_topic_count": 12602,
+    "history_point_count": 23220,
+    "v2_file_count": 126,
     "legacy_file_count": 125
   },
   "top_heat_points": [
@@ -2360,6 +2360,15 @@
       "history_point_count": 60,
       "top_topic_title": "阿斯麦 CEO 提出对华出售老一代设备保代差延缓中国自研，这一逻辑站得住脚吗？",
       "top_topic_url": "https://www.zhihu.com/question/2110045059974426625"
+    },
+    {
+      "date": "2026-12-01",
+      "total_heat_value": 28920000,
+      "max_heat_value": 4060000,
+      "topic_count": 30,
+      "history_point_count": 30,
+      "top_topic_title": "巴基斯坦航天员在「天宫」为何只待 5 天？他的任务定位是什么？",
+      "top_topic_url": "https://www.zhihu.com/question/2110771405088192495"
     }
   ]
 }
