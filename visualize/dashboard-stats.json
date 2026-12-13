@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13 13:50:05 +0800",
+  "generated_at": "2026-12-14 04:58:39 +0800",
   "totals": {
-    "day_count": 253,
-    "topic_record_count": 15160,
-    "unique_topic_count": 12695,
-    "history_point_count": 23340,
-    "v2_file_count": 128,
+    "day_count": 254,
+    "topic_record_count": 15190,
+    "unique_topic_count": 12717,
+    "history_point_count": 23370,
+    "v2_file_count": 129,
     "legacy_file_count": 125
   },
   "top_heat_points": [
@@ -2387,6 +2387,15 @@
       "history_point_count": 30,
       "top_topic_title": "匡威等帆布鞋头部品牌营收暴跌，为什么曾经人手一双的帆布鞋不香了？",
       "top_topic_url": "https://www.zhihu.com/question/2104983362112902658"
+    },
+    {
+      "date": "2026-12-14",
+      "total_heat_value": 33940000,
+      "max_heat_value": 5650000,
+      "topic_count": 30,
+      "history_point_count": 30,
+      "top_topic_title": "如何评价 OpenAI 提出「算术张量几何」，解决了包括 ABC 、 ERH 、沙努尔猜想等一众难题？",
+      "top_topic_url": "https://www.zhihu.com/question/2115281658421298540"
     }
   ]
 }
