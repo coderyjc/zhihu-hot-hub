@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15 17:34:12 +0800",
+  "generated_at": "2026-12-16 13:37:48 +0800",
   "totals": {
-    "day_count": 255,
-    "topic_record_count": 15250,
-    "unique_topic_count": 12777,
-    "history_point_count": 23430,
-    "v2_file_count": 130,
+    "day_count": 256,
+    "topic_record_count": 15280,
+    "unique_topic_count": 12807,
+    "history_point_count": 23460,
+    "v2_file_count": 131,
     "legacy_file_count": 125
   },
   "top_heat_points": [
@@ -2405,6 +2405,15 @@
       "history_point_count": 30,
       "top_topic_title": "G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次 G20 峰会的看点有哪些？",
       "top_topic_url": "https://www.zhihu.com/question/2115872306731946888"
+    },
+    {
+      "date": "2026-12-16",
+      "total_heat_value": 53180000,
+      "max_heat_value": 7900000,
+      "topic_count": 30,
+      "history_point_count": 30,
+      "top_topic_title": "宇树科技公告拟用 35 亿闲置资金理财，怎样解读这一操作？",
+      "top_topic_url": "https://www.zhihu.com/question/2116298525655033367"
     }
   ]
 }
