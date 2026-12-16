@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16 13:37:48 +0800",
+  "generated_at": "2026-12-17 00:45:51 +0800",
   "totals": {
-    "day_count": 256,
-    "topic_record_count": 15280,
-    "unique_topic_count": 12807,
-    "history_point_count": 23460,
-    "v2_file_count": 131,
+    "day_count": 257,
+    "topic_record_count": 15310,
+    "unique_topic_count": 12830,
+    "history_point_count": 23490,
+    "v2_file_count": 132,
     "legacy_file_count": 125
   },
   "top_heat_points": [
@@ -2414,6 +2414,15 @@
       "history_point_count": 30,
       "top_topic_title": "宇树科技公告拟用 35 亿闲置资金理财，怎样解读这一操作？",
       "top_topic_url": "https://www.zhihu.com/question/2116298525655033367"
+    },
+    {
+      "date": "2026-12-17",
+      "total_heat_value": 75370000,
+      "max_heat_value": 20870000,
+      "topic_count": 30,
+      "history_point_count": 30,
+      "top_topic_title": "中美元首在迈阿密举行会晤，有哪些信息值得关注？",
+      "top_topic_url": "https://www.zhihu.com/question/2116436456860395057"
     }
   ]
 }
