@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-18 17:11:52 +0800",
+  "generated_at": "2026-12-19 01:26:53 +0800",
   "global_path": "../raw/hot-question-history.json",
   "dates": [
+    {
+      "date": "2026-12-19",
+      "path": "../raw/hot-question-2026-12-19.json",
+      "updated_at": "2026-12-19 01:26:52 +0800",
+      "item_count": 30,
+      "version": 2
+    },
     {
       "date": "2026-12-18",
       "path": "../raw/hot-question-2026-12-18.json",

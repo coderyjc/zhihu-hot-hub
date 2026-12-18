@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18 17:11:52 +0800",
+  "generated_at": "2026-12-19 01:26:53 +0800",
   "totals": {
-    "day_count": 258,
-    "topic_record_count": 15436,
-    "unique_topic_count": 12945,
-    "history_point_count": 23670,
-    "v2_file_count": 133,
+    "day_count": 259,
+    "topic_record_count": 15466,
+    "unique_topic_count": 12970,
+    "history_point_count": 23700,
+    "v2_file_count": 134,
     "legacy_file_count": 125
   },
   "top_heat_points": [
@@ -2432,6 +2432,15 @@
       "history_point_count": 90,
       "top_topic_title": "如何看待美国总统特朗普在《爱泼斯坦档案透明法案 II》即将生效前几分钟将其否决？",
       "top_topic_url": "https://www.zhihu.com/question/2116885433758111387"
+    },
+    {
+      "date": "2026-12-19",
+      "total_heat_value": 44010000,
+      "max_heat_value": 5820000,
+      "topic_count": 30,
+      "history_point_count": 30,
+      "top_topic_title": "如何看待 ISC 2027（国际超算竞赛）主办方静默移除所有入围的中国大陆高校队伍？",
+      "top_topic_url": "https://www.zhihu.com/question/2116569673982657921"
     }
   ]
 }
