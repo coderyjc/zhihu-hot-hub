@@ -1,7 +1,7 @@
 {
   "version": 2,
   "scope": "daily",
-  "updated_at": "2026-12-19 05:39:10 +0800",
+  "updated_at": "2026-12-19 12:03:12 +0800",
   "items": [
     {
       "key": "Q_2116569673982657921",
@@ -69,23 +69,18 @@
       "title": "如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？",
       "url": "https://www.zhihu.com/question/2117254855265993985",
       "first_seen": "2026-12-19 01:26:52 +0800",
-      "last_seen": "2026-12-19 05:39:10 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
       "first_rank": 2,
-      "latest_rank": 1,
-      "latest_heat_text": "372 万热度",
-      "latest_heat_value": 3720000,
+      "latest_rank": 10,
+      "latest_heat_text": "208 万热度",
+      "latest_heat_value": 2080000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "0_1797629950.32880",
+        "id": "9_1797652992.617641",
         "card_id": "Q_2117254855265993985",
-        "card_label": {
-          "type": "hot",
-          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
-          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
-        },
         "feed_specific": {
-          "answer_count": 30
+          "answer_count": 63
         },
         "target": {
           "title_area": {
@@ -98,7 +93,7 @@
             "url": "https://pica.zhimg.com/50/v2-56fd5b539caaea4b8a84f412189beb10_b.jpg"
           },
           "metrics_area": {
-            "text": "372 万热度",
+            "text": "208 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -113,7 +108,7 @@
             "url": "https://www.zhihu.com/question/2117254855265993985"
           }
         },
-        "attached_info": "CkoIr7jMyNyCz+UnEAMaCTEyMjMxOTU4MCCekpPZBjAAOPIBQAByEzIxMTcyNTQ4NTUyNjU5OTM5ODV4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjMxOTU4MCCekpPZBjAAONwDQAlyEzIxMTcyNTQ4NTUyNjU5OTM5ODV4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -127,6 +122,12 @@
           "rank": 1,
           "heat_text": "372 万热度",
           "heat_value": 3720000
+        },
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 10,
+          "heat_text": "208 万热度",
+          "heat_value": 2080000
         }
       ]
     },
@@ -266,18 +267,18 @@
       "title": "小伙全麻手术后狂飙英文，清醒后称完全不知道说了什么，为啥会这样？",
       "url": "https://www.zhihu.com/question/2116571611755198152",
       "first_seen": "2026-12-19 01:26:52 +0800",
-      "last_seen": "2026-12-19 05:39:10 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
       "first_rank": 5,
-      "latest_rank": 4,
-      "latest_heat_text": "101 万热度",
-      "latest_heat_value": 1010000,
+      "latest_rank": 19,
+      "latest_heat_text": "81 万热度",
+      "latest_heat_value": 810000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "3_1797629950.35502",
+        "id": "18_1797652992.624516",
         "card_id": "Q_2116571611755198152",
         "feed_specific": {
-          "answer_count": 49
+          "answer_count": 61
         },
         "target": {
           "title_area": {
@@ -290,7 +291,7 @@
             "url": "https://pic1.zhimg.com/80/v2-49c09ded0afb55fa6e9f20d2524d593b_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "101 万热度",
+            "text": "81 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -305,7 +306,7 @@
             "url": "https://www.zhihu.com/question/2116571611755198152"
           }
         },
-        "attached_info": "CkoIr7jMyNyCz+UnEAMaCTEyMjMwMDY0NyDMmYnZBjAAOL8BQANyEzIxMTY1NzE2MTE3NTUxOTgxNTJ4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjMwMDY0NyDMmYnZBjAAOP8BQBJyEzIxMTY1NzE2MTE3NTUxOTgxNTJ4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -319,6 +320,12 @@
           "rank": 4,
           "heat_text": "101 万热度",
           "heat_value": 1010000
+        },
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 19,
+          "heat_text": "81 万热度",
+          "heat_value": 810000
         }
       ]
     },
@@ -504,18 +511,18 @@
       "title": "星星人成为羊年春晚吉祥物，怎样看待潮玩 IP 与春晚的结合？从商业角度看对泡泡玛特意味着什么？",
       "url": "https://www.zhihu.com/question/2116991731673720515",
       "first_seen": "2026-12-19 01:26:52 +0800",
-      "last_seen": "2026-12-19 05:39:10 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
       "first_rank": 9,
-      "latest_rank": 8,
-      "latest_heat_text": "80 万热度",
-      "latest_heat_value": 800000,
+      "latest_rank": 28,
+      "latest_heat_text": "58 万热度",
+      "latest_heat_value": 580000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "7_1797629950.40756",
+        "id": "27_1797652992.630241",
         "card_id": "Q_2116991731673720515",
         "feed_specific": {
-          "answer_count": 37
+          "answer_count": 57
         },
         "target": {
           "title_area": {
@@ -528,7 +535,7 @@
             "url": "https://pica.zhimg.com/v2-2ebf1268cb024d9b684e54064ac2166a_1440w.jpg"
           },
           "metrics_area": {
-            "text": "80 万热度",
+            "text": "58 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -543,7 +550,7 @@
             "url": "https://www.zhihu.com/question/2116991731673720515"
           }
         },
-        "attached_info": "CkkIr7jMyNyCz+UnEAMaCTEyMjMxMzgyNSCQqI/ZBjAAOElAB3ITMjExNjk5MTczMTY3MzcyMDUxNXgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkkI95zuv52Kws5fEAMaCTEyMjMxMzgyNSCQqI/ZBjAAOHVAG3ITMjExNjk5MTczMTY3MzcyMDUxNXgAqgEJYmlsbGJvYXJk0gEA"
       },
       "history": [
         {
@@ -557,6 +564,12 @@
           "rank": 8,
           "heat_text": "80 万热度",
           "heat_value": 800000
+        },
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 28,
+          "heat_text": "58 万热度",
+          "heat_value": 580000
         }
       ]
     },
@@ -626,18 +639,18 @@
       "title": "谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？",
       "url": "https://www.zhihu.com/question/2117209904180207647",
       "first_seen": "2026-12-19 01:26:52 +0800",
-      "last_seen": "2026-12-19 05:39:10 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
       "first_rank": 11,
       "latest_rank": 11,
-      "latest_heat_text": "78 万热度",
-      "latest_heat_value": 780000,
+      "latest_heat_text": "173 万热度",
+      "latest_heat_value": 1730000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "10_1797629950.42334",
+        "id": "10_1797652992.620188",
         "card_id": "Q_2117209904180207647",
         "feed_specific": {
-          "answer_count": 27
+          "answer_count": 44
         },
         "target": {
           "title_area": {
@@ -650,7 +663,7 @@
             "url": "https://pica.zhimg.com/80/v2-e0b1de7ec3a16b1260ce12cc81367daa_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "78 万热度",
+            "text": "173 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -665,7 +678,7 @@
             "url": "https://www.zhihu.com/question/2117209904180207647"
           }
         },
-        "attached_info": "CkoIr7jMyNyCz+UnEAMaCTEyMjMxNzEyOSDBvpLZBjAAOOIBQApyEzIxMTcyMDk5MDQxODAyMDc2NDd4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjMxNzEyOSDBvpLZBjAAOPACQApyEzIxMTcyMDk5MDQxODAyMDc2NDd4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -679,6 +692,12 @@
           "rank": 11,
           "heat_text": "78 万热度",
           "heat_value": 780000
+        },
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 11,
+          "heat_text": "173 万热度",
+          "heat_value": 1730000
         }
       ]
     },
@@ -880,23 +899,18 @@
       "title": "中国历史五大民族英雄，霍去病、李靖、岳飞、戚继光、左宗棠，谁的军事指挥能力最强？",
       "url": "https://www.zhihu.com/question/2112549575814860832",
       "first_seen": "2026-12-19 01:26:52 +0800",
-      "last_seen": "2026-12-19 05:39:10 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
       "first_rank": 15,
-      "latest_rank": 5,
-      "latest_heat_text": "83 万热度",
-      "latest_heat_value": 830000,
+      "latest_rank": 26,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "4_1797629950.36512",
+        "id": "25_1797652992.627808",
         "card_id": "Q_2112549575814860832",
-        "card_label": {
-          "type": "hot",
-          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
-          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
-        },
         "feed_specific": {
-          "answer_count": 97
+          "answer_count": 158
         },
         "target": {
           "title_area": {
@@ -909,7 +923,7 @@
             "url": "https://pica.zhimg.com/v2-e7b9ceead644e1831837ba9afbcc1cad_qhd.jpg?source=57bbeac9"
           },
           "metrics_area": {
-            "text": "83 万热度",
+            "text": "59 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -924,7 +938,7 @@
             "url": "https://www.zhihu.com/question/2112549575814860832"
           }
         },
-        "attached_info": "CkoIr7jMyNyCz+UnEAMaCTEyMjE4NDE3NCD81c7YBjAAOK0BQARyEzIxMTI1NDk1NzU4MTQ4NjA4MzJ4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjE4NDE3NCD81c7YBjAAOKoCQBlyEzIxMTI1NDk1NzU4MTQ4NjA4MzJ4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -938,6 +952,12 @@
           "rank": 5,
           "heat_text": "83 万热度",
           "heat_value": 830000
+        },
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 26,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
         }
       ]
     },
@@ -946,18 +966,18 @@
       "title": "如何评价四川一高校学生网购 21 套演出服，比赛穿过后以「尺码没选对」等为由集体退货？",
       "url": "https://www.zhihu.com/question/2117200850212935454",
       "first_seen": "2026-12-19 01:26:52 +0800",
-      "last_seen": "2026-12-19 05:39:10 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
       "first_rank": 16,
       "latest_rank": 16,
-      "latest_heat_text": "69 万热度",
-      "latest_heat_value": 690000,
+      "latest_heat_text": "107 万热度",
+      "latest_heat_value": 1070000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "15_1797629950.46650",
+        "id": "15_1797652992.623038",
         "card_id": "Q_2117200850212935454",
         "feed_specific": {
-          "answer_count": 32
+          "answer_count": 75
         },
         "target": {
           "title_area": {
@@ -970,7 +990,7 @@
             "url": "https://picx.zhimg.com/80/v2-2ca5d4d4bd755fce76361b0275030a21_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "69 万热度",
+            "text": "107 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -985,7 +1005,7 @@
             "url": "https://www.zhihu.com/question/2117200850212935454"
           }
         },
-        "attached_info": "CkkIr7jMyNyCz+UnEAMaCTEyMjMxNjg5NyDSrZLZBjAAODVAD3ITMjExNzIwMDg1MDIxMjkzNTQ1NHgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjMxNjg5NyDSrZLZBjAAOIcBQA9yEzIxMTcyMDA4NTAyMTI5MzU0NTR4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -999,6 +1019,12 @@
           "rank": 16,
           "heat_text": "69 万热度",
           "heat_value": 690000
+        },
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 16,
+          "heat_text": "107 万热度",
+          "heat_value": 1070000
         }
       ]
     },
@@ -1305,18 +1331,18 @@
       "title": "在云南看到成片大棚养蚂蚱：大棚关得住大部分，但逃逸肯定有，为什么不会酿成蝗灾？",
       "url": "https://www.zhihu.com/question/2106869627393401539",
       "first_seen": "2026-12-19 01:26:52 +0800",
-      "last_seen": "2026-12-19 05:39:10 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
       "first_rank": 22,
-      "latest_rank": 13,
-      "latest_heat_text": "75 万热度",
-      "latest_heat_value": 750000,
+      "latest_rank": 18,
+      "latest_heat_text": "92 万热度",
+      "latest_heat_value": 920000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "12_1797629950.44502",
+        "id": "17_1797652992.624016",
         "card_id": "Q_2106869627393401539",
         "feed_specific": {
-          "answer_count": 26
+          "answer_count": 38
         },
         "target": {
           "title_area": {
@@ -1329,7 +1355,7 @@
             "url": "https://pic3.zhimg.com/50/v2-9fb4539b6a800adc255aff2ecc912218_b.jpg"
           },
           "metrics_area": {
-            "text": "75 万热度",
+            "text": "92 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -1344,7 +1370,7 @@
             "url": "https://www.zhihu.com/question/2106869627393401539"
           }
         },
-        "attached_info": "CkkIr7jMyNyCz+UnEAMaCTEyMjAxNjcwNCCegvzXBjAAOElADHITMjEwNjg2OTYyNzM5MzQwMTUzOXgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkkI95zuv52Kws5fEAMaCTEyMjAxNjcwNCCegvzXBjAAOH5AEXITMjEwNjg2OTYyNzM5MzQwMTUzOXgAqgEJYmlsbGJvYXJk0gEA"
       },
       "history": [
         {
@@ -1358,6 +1384,12 @@
           "rank": 13,
           "heat_text": "75 万热度",
           "heat_value": 750000
+        },
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 18,
+          "heat_text": "92 万热度",
+          "heat_value": 920000
         }
       ]
     },
@@ -1708,18 +1740,18 @@
       "title": "如果是你，会在《影之刃零》中选择毒心还是闭心？",
       "url": "https://www.zhihu.com/question/2096918785399829436",
       "first_seen": "2026-12-19 01:26:52 +0800",
-      "last_seen": "2026-12-19 05:39:10 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
       "first_rank": 29,
-      "latest_rank": 28,
-      "latest_heat_text": "59 万热度",
-      "latest_heat_value": 590000,
+      "latest_rank": 30,
+      "latest_heat_text": "57 万热度",
+      "latest_heat_value": 570000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "27_1797629950.53829",
+        "id": "29_1797652992.631552",
         "card_id": "Q_2096918785399829436",
         "feed_specific": {
-          "answer_count": 32
+          "answer_count": 33
         },
         "target": {
           "title_area": {
@@ -1732,7 +1764,7 @@
             "url": "https://pic3.zhimg.com/50/v2-281c5e55d22c8ead7ddb89b6929f3800_b.jpg"
           },
           "metrics_area": {
-            "text": "59 万热度",
+            "text": "57 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -1747,7 +1779,7 @@
             "url": "https://www.zhihu.com/question/2096918785399829436"
           }
         },
-        "attached_info": "CkkIr7jMyNyCz+UnEAMaCTEyMTc0MjIzMyCtm+vWBjAAOCBAG3ITMjA5NjkxODc4NTM5OTgyOTQzNngAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkkI95zuv52Kws5fEAMaCTEyMTc0MjIzMyCtm+vWBjAAOCJAHXITMjA5NjkxODc4NTM5OTgyOTQzNngAqgEJYmlsbGJvYXJk0gEA"
       },
       "history": [
         {
@@ -1761,6 +1793,12 @@
           "rank": 28,
           "heat_text": "59 万热度",
           "heat_value": 590000
+        },
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 30,
+          "heat_text": "57 万热度",
+          "heat_value": 570000
         }
       ]
     },
@@ -1830,18 +1868,18 @@
       "title": "如何评价 Google DeepMind 于 12 月 18 日发布的新通用模型 Gemini Helium？",
       "url": "https://www.zhihu.com/question/2117404159565620833",
       "first_seen": "2026-12-19 05:39:10 +0800",
-      "last_seen": "2026-12-19 05:39:10 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
       "first_rank": 3,
-      "latest_rank": 3,
-      "latest_heat_text": "166 万热度",
-      "latest_heat_value": 1660000,
+      "latest_rank": 9,
+      "latest_heat_text": "228 万热度",
+      "latest_heat_value": 2280000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "2_1797629950.34914",
+        "id": "8_1797652992.617148",
         "card_id": "Q_2117404159565620833",
         "feed_specific": {
-          "answer_count": 35
+          "answer_count": 97
         },
         "target": {
           "title_area": {
@@ -1851,10 +1889,10 @@
             "text": "「具备一流的智能，速度快、效率高，可处理大量工作负载、并行子代理和复杂的日常任务，具有统一的 100 万个令牌上下文窗口、五个可配置的思维级别，并且默认启用自动视频处理。」by 模型卡 价格细项和 Hydrogen 完全相同 BTW，网页端氢基米现已被斩杀（悲）"
           },
           "image_area": {
-            "url": ""
+            "url": "https://pic2.zhimg.com/v2-adf0c0216cc78d7ccdda5b77ef9c9bd7_1440w.jpg"
           },
           "metrics_area": {
-            "text": "166 万热度",
+            "text": "228 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -1869,7 +1907,7 @@
             "url": "https://www.zhihu.com/question/2117404159565620833"
           }
         },
-        "attached_info": "CkkIr7jMyNyCz+UnEAMaCTEyMjMyNTMyMCCrqJXZBjAAOE9AAnITMjExNzQwNDE1OTU2NTYyMDgzM3gAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjMyNTMyMCCrqJXZBjAAOLkCQAhyEzIxMTc0MDQxNTk1NjU2MjA4MzN4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -1877,6 +1915,12 @@
           "rank": 3,
           "heat_text": "166 万热度",
           "heat_value": 1660000
+        },
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 9,
+          "heat_text": "228 万热度",
+          "heat_value": 2280000
         }
       ]
     },
@@ -2317,6 +2361,1288 @@
           "rank": 30,
           "heat_text": "59 万热度",
           "heat_value": 590000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117545128818765993",
+      "title": "三部门联合调查组发布「尊界 V800 事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2117545128818765993",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 1,
+      "latest_rank": 1,
+      "latest_heat_text": "14022 万热度",
+      "latest_heat_value": 140220000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "0_1797652992.608812",
+        "card_id": "Q_2117545128818765993",
+        "card_label": {
+          "type": "boiling",
+          "icon": "https://pic1.zhimg.com/80/v2-a8ec286ae756c2ab8377774b27f8ebc7_1440w.png",
+          "night_icon": "https://pic1.zhimg.com/80/v2-022e7c409e51515f784aa70403aef8d4_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 2988
+        },
+        "target": {
+          "title_area": {
+            "text": "三部门联合调查组发布「尊界 V800 事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？"
+          },
+          "excerpt_area": {
+            "text": "今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了「尊界 V800 事件」的调查结果。 调查组赴涉事企业开展现场核查，封存抽取有关样车和制动踏板总成样件，问询相关人员，调取并审查有关文档、视频、数据和模型等资料；委托具备资质的专业机构、高校和科研院所开展物证鉴定、理化检测、仿真分析和试验验证；组织相关领域专家开展制动踏板总成支架结构、设计及材料特性等分析论证，全面排查失效原因。 经调查，尊界 V800 制动踏板总成支架断裂发生于销轴（用于连接踏板臂与支架的轴）孔处，断口形貌符合常温下的瞬时过载断裂特征。支架断裂的主要原因是，尊界 V800 制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。调查未发现制造工艺、装配质量、系统适配、环境与老化等其他导致支架断裂的潜在因素。 江淮汽车已对相关制动踏板总成支架进行了设计改进和试验验证，制定了尊界 V800 等车型召回方案，将履行召回法定义务。 下一步，有关部门将继续加强汽车产品质量安全监管，督促指导汽车生产企业落实产品质量安全主体责任，切实守牢安全底线，坚决维护消费者合法权益。同时进一步规范汽车行业网络测评活动。欢迎社会各界继续关心支持中国汽车产业，共同营造良好发展环境。 三部门联合调查组发布「尊界 V800 事件」调查结果更多资讯请下载央视新闻客户端"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-7e124f3c9402af9c784b011ce1de3764.png"
+          },
+          "metrics_area": {
+            "text": "14022 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117545128818765993"
+          }
+        },
+        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjMyNjgwMSD0rpfZBjAAOOwgQAByEzIxMTc1NDUxMjg4MTg3NjU5OTN4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 1,
+          "heat_text": "14022 万热度",
+          "heat_value": 140220000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117255931318891964",
+      "title": "南京地铁机场线列车进站时发生弓网打火，乘客破窗逃生，故障可能由什么引起？遇到类似情况该不该破窗？",
+      "url": "https://www.zhihu.com/question/2117255931318891964",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 2,
+      "latest_rank": 2,
+      "latest_heat_text": "983 万热度",
+      "latest_heat_value": 9830000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "1_1797652992.610329",
+        "card_id": "Q_2117255931318891964",
+        "feed_specific": {
+          "answer_count": 185
+        },
+        "target": {
+          "title_area": {
+            "text": "南京地铁机场线列车进站时发生弓网打火，乘客破窗逃生，故障可能由什么引起？遇到类似情况该不该破窗？"
+          },
+          "excerpt_area": {
+            "text": "更新 12 月 18 日南京地铁通报：今天上午 8:44，南京地铁机场线禄口机场站突发设施设备故障，现场出现异响和烟雾。车内乘客使用应急锤敲碎列车和站台玻璃门，工作人员第一时间引导乘客有序疏散，事件未造成人员受伤。8:58 已恢复正常运营，故障具体原因正在排查。感谢您对南京地铁的理解和关心。 ​ 12 月 18 日上午，机场线（S1 号线）禄口机场站一列车进站期间发生弓网打火故障，有异响和烟雾。 据了解，因列车尚未停到位，车内乘客使用应急锤敲碎列车及站台门玻璃（各 1 扇）。 南京地铁运营控制中心第一时间组织故障列车对位停车并清客退出运营，目前故障列车已下线，已做好行车调整。地铁集团已做好行车调整，运营秩序正在恢复。故障具体原因正在排查。 南京地铁 S1 号线列车发生弓网打火故障，有异响、烟雾，乘客应急敲碎列车及站台门玻璃"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/80/v2-ce4600df9e59d40e16dd4976cec4a811_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "983 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117255931318891964"
+          }
+        },
+        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjMxOTYyNiCelJPZBjAAOKQDQAFyEzIxMTcyNTU5MzEzMTg4OTE5NjR4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 2,
+          "heat_text": "983 万热度",
+          "heat_value": 9830000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117518434930128048",
+      "title": "路易吉因枪杀美医保巨头 CEO 被判 35 年监禁，如何解读这一判决？",
+      "url": "https://www.zhihu.com/question/2117518434930128048",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 3,
+      "latest_rank": 3,
+      "latest_heat_text": "882 万热度",
+      "latest_heat_value": 8820000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "2_1797652992.611188",
+        "card_id": "Q_2117518434930128048",
+        "feed_specific": {
+          "answer_count": 46
+        },
+        "target": {
+          "title_area": {
+            "text": "路易吉因枪杀美医保巨头 CEO 被判 35 年监禁，如何解读这一判决？"
+          },
+          "excerpt_area": {
+            "text": "当地时间 12 月 18 日获悉，因杀害美医保巨头美国联合健康保险首席执行官布赖恩·汤普森，现年 28 岁的路易吉·曼吉奥内被美国联邦法院判处 35 年零 5 个月监禁。这一刑期超过联邦量刑指南规定的范围，但低于检方要求的终身监禁。 曼吉奥内于今年 8 月就联邦层面的跟踪致人死亡相关指控认罪，并于当天的量刑听证会上向汤普森家属道歉。此外，曼吉奥内仍面临纽约州检方提出的谋杀罪指控，相关案件定于 2027 年 2 月开庭审理。若罪名成立，他可能面临 25 年至终身监禁。（央视记者 朱磊） 美联邦法院判处美医保巨头高管被害案凶手 35 年零 5 个月监禁更多资讯请下载央视新闻客户端"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/v2-7564d5933a0279c8dcf752f663736cfe.png"
+          },
+          "metrics_area": {
+            "text": "882 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117518434930128048"
+          }
+        },
+        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjMyNjQxNCCY/ZbZBjAAOLkBQAJyEzIxMTc1MTg0MzQ5MzAxMjgwNDh4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 3,
+          "heat_text": "882 万热度",
+          "heat_value": 8820000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117286898104325528",
+      "title": "西南交大女生与店员起争执称「我情绪不稳定」，用热咖啡泼店员致其被烫，「情绪不稳定」能成为泼人理由吗？",
+      "url": "https://www.zhihu.com/question/2117286898104325528",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 4,
+      "latest_rank": 4,
+      "latest_heat_text": "735 万热度",
+      "latest_heat_value": 7350000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "3_1797652992.611985",
+        "card_id": "Q_2117286898104325528",
+        "feed_specific": {
+          "answer_count": 428
+        },
+        "target": {
+          "title_area": {
+            "text": "西南交大女生与店员起争执称「我情绪不稳定」，用热咖啡泼店员致其被烫，「情绪不稳定」能成为泼人理由吗？"
+          },
+          "excerpt_area": {
+            "text": "近日，网传西南交大女生向服务员泼咖啡，引发关注。视频中，一名女生与咖啡厅店员发生口角后，将一杯热饮直接泼向店员面部，转身与同行男生离开。 对此，12 月 18 日，西南交通大学犀浦校区库迪咖啡第三教学楼门店负责人告诉记者，事发于 12 月 17 日中午 12 时许，由于该顾客预定的订单因「系统卡单」未出餐，该顾客要求退单，其同伴表示不退单继续做，随后辱骂店员。 店员提醒该顾客：「请你情绪稳定一点，不要太激动了」。该顾客回应：「我情绪不稳定，那我泼咖啡也情绪不稳定吧」，便将一杯热咖啡泼向店员，转身离开。 据该门店负责人介绍，被泼热饮的店员，经校医院检查，颈部前胸被烫发红。店员要求涉事女生道歉，并赔偿弄脏的衣服损失。该女生表示愿意赔钱，不道歉。经校方沟通，涉事女生最终向店员道歉，店员谅解。 据悉，事发后校方已介入此事，双方在校园警务站进行调解。校园警务站工作人员表示，事发后立即到场处理，目前校方已在处理，具体需联系校党委宣传部。该校党委宣传部回应记者，将了解后反馈。"
+          },
+          "image_area": {
+            "url": "https://pic2.zhimg.com/50/v2-796d4ccf885cf4e902ec1e214b89b7a9_b.jpg"
+          },
+          "metrics_area": {
+            "text": "735 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117286898104325528"
+          }
+        },
+        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjMyMDkxNSD1zZPZBjAAONkEQANyEzIxMTcyODY4OTgxMDQzMjU1Mjh4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 4,
+          "heat_text": "735 万热度",
+          "heat_value": 7350000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116174022149009535",
+      "title": "2027 考研初试开考，今年共有 347 万人报名，你有什么话想送给今年的考研人？",
+      "url": "https://www.zhihu.com/question/2116174022149009535",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 5,
+      "latest_rank": 5,
+      "latest_heat_text": "674 万热度",
+      "latest_heat_value": 6740000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "4_1797652992.612904",
+        "card_id": "Q_2116174022149009535",
+        "feed_specific": {
+          "answer_count": 98
+        },
+        "target": {
+          "title_area": {
+            "text": "2027 考研初试开考，今年共有 347 万人报名，你有什么话想送给今年的考研人？"
+          },
+          "excerpt_area": {
+            "text": " "
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/v2-afbf57c3754372f5dd9e28639c49ea72.png"
+          },
+          "metrics_area": {
+            "text": "674 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116174022149009535"
+          }
+        },
+        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjI4NjY0MCCDtYPZBjAAOJoBQARyEzIxMTYxNzQwMjIxNDkwMDk1MzV4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 5,
+          "heat_text": "674 万热度",
+          "heat_value": 6740000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117551533487415671",
+      "title": "江淮汽车因制动踏板设计问题召回 25321 辆尊界，尊界发布召回补偿方案，能保护尊界车主的权益吗？",
+      "url": "https://www.zhihu.com/question/2117551533487415671",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 6,
+      "latest_rank": 6,
+      "latest_heat_text": "613 万热度",
+      "latest_heat_value": 6130000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "5_1797652992.613252",
+        "card_id": "Q_2117551533487415671",
+        "feed_specific": {
+          "answer_count": 124
+        },
+        "target": {
+          "title_area": {
+            "text": "江淮汽车因制动踏板设计问题召回 25321 辆尊界，尊界发布召回补偿方案，能保护尊界车主的权益吗？"
+          },
+          "excerpt_area": {
+            "text": "尊界汽车发布召回补偿方案 12 月 19 日，尊界汽车面向车主发布服务通知书：自 2026 年 12 月 19 日起启动召回服务，将按照备案的召回计划，为车主更换优化后的制动踏板总成。尊界授权用户中心将为车主提供免费上门取送车服务，赠送 20000 App 积分作为代步补偿。同时，车辆还将享有制动系统终身质保、 2 年整车零部件包修期延长等相关权益。 尊界汽车发布召回补偿方案 _ 制动 _ 服务 _ 车主尊界汽车发布召回补偿方案 记者今天了解到，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向市场监管总局备案了召回计划。自即日起，召回 2025 年 4 月 21 日至 2026 年 9 月 27 日生产的尊界 S800 汽车，共计 21161 辆；2026 年 7 月 3 日至 2026 年 10 月 7 日生产的尊界 V800 汽车，共计 3667 辆；2026 年 7 月 22 日至 2026 年 10 月 5 日生产的尊界 V680 汽车，共计 493 辆。 本次召回范围内的车辆，由于制动踏板总成设计原因，极端情况下可能造成制动踏板功能失效，存在安全隐患。 本次召回活动是在国家市场监督管理总局启动缺陷调查情况下开展的。安徽江淮汽车集团股份有限公司将对召回范围内的车辆免费更换优化后的制动踏板总成，以消除安全隐患。 安徽江淮汽车集团股份有限公司将通过手机 App 、短信、电话等方式，通知有关用户此次召回事宜。用户可致电江淮汽车尊界品牌客户服务热线：4008916888，获取此次召回的相关信息。此外，也可登录市场监管总局召回中心网站，关注微信公众号，了解更多信息，反映缺陷线索。 （总台央视记者 张萍 李晶晶） 安徽江淮汽车集团股份有限公司召回部分尊界汽车更多资讯请下载央视新闻客户端"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/v2-b8009e8e93634c9f6adbcced1b2ff387.png"
+          },
+          "metrics_area": {
+            "text": "613 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117551533487415671"
+          }
+        },
+        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjMyNzA0MiDrupfZBjAAOMUBQAVyEzIxMTc1NTE1MzM0ODc0MTU2NzF4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 6,
+          "heat_text": "613 万热度",
+          "heat_value": 6130000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117224982627591986",
+      "title": "复联 5 口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？",
+      "url": "https://www.zhihu.com/question/2117224982627591986",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 7,
+      "latest_rank": 7,
+      "latest_heat_text": "316 万热度",
+      "latest_heat_value": 3160000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "6_1797652992.614321",
+        "card_id": "Q_2117224982627591986",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 51
+        },
+        "target": {
+          "title_area": {
+            "text": "复联 5 口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？"
+          },
+          "excerpt_area": {
+            "text": "12 月 17 日，《复仇者联盟 5》豆瓣评分降至 5.9 分。 此前被标注为「豆瓣 2026 最值得期待外语电影」第一名的《复仇者联盟 5》，上映当晚开分 6.3 分，已经创下复联系列院线片新低。 与此同时，其票房预期更是迎来了「跳楼价」。不到 2 天时间，总预测票房从 25 亿一路下探至 16 亿，又降至 13 亿。据灯塔专业版，影片《复仇者联盟 5》最新预测票房已降至 12.29 亿。 据记者查询发现，猫眼平台数据显示，《复联 5》上映首日大盘退票人次达 107.7 万，大盘退票率达 16%。（海报新闻，南风）"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-d8ea791b0f2da975cd9c3803179ddf61_xl.jpg?source=c885d018"
+          },
+          "metrics_area": {
+            "text": "316 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117224982627591986"
+          }
+        },
+        "attached_info": "CkkI95zuv52Kws5fEAMaCTEyMjMxODE4NyDM2pLZBjAAOFVABnITMjExNzIyNDk4MjYyNzU5MTk4NngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 7,
+          "heat_text": "316 万热度",
+          "heat_value": 3160000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117358192044926339",
+      "title": "大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？",
+      "url": "https://www.zhihu.com/question/2117358192044926339",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 8,
+      "latest_rank": 8,
+      "latest_heat_text": "239 万热度",
+      "latest_heat_value": 2390000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "7_1797652992.614975",
+        "card_id": "Q_2117358192044926339",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 53
+        },
+        "target": {
+          "title_area": {
+            "text": "大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？"
+          },
+          "excerpt_area": {
+            "text": "升学读研，是我国高层次人才自主培养体系中的关键一环。 2027 年全国硕士研究生招生初试时间为 2026 年 12 月 19 日至 20 日。据统计，2027 年全国硕士研究生招生考试报名人数为 347 万。 近日，教育部印发《关于做好 2027 届全国普通高校毕业生就业工作的通知》，要求稳定扩大升学招录规模。扩大硕士研究生招生规模，笔试成绩 2027 年 1 月底前发布。做好专升本和第二学士学位招录工作，专升本考试 4 月底前完成，第二学士学位招录 7 月底前完成。 随着高等教育发展和经济社会对高层次人才需求的增加，研究生招生规模进入持续增长阶段。 其中，根据教育部办公厅《关于统筹全日制和非全日制研究生管理工作的通知》（教研厅﹝ 2016 ﹞ 2 号）有关要求，2017 年研究生招生、在校生指标口径发生变化，招生包含全日制和非全日制研究生；在校生包含全日制、非全日制研究生和在职人员攻读硕士学位学生。考虑到口径一致，以 2017 年数据作为基数来看，第一财经记者梳理发现，从 2017 年到 2025 年，硕士研究生招生增长了 71.25%。 据公开报道，复旦大学、浙江大学、中国人民大学、华中科技大学、中南大学、华南理工大学、中国农业大学、北京师范大学等 16 所 985 高校 2027 年的研究生拟招生名额都有所增加。研究生扩招名额更多向理工农医类专业以及国家急需紧缺学科倾斜。 随着研究生的持续扩招，不少研究型大学已经出现本研倒挂的现象，即研究生数量超过本科生数量。12 月 14 日，「复旦研究生新生 1.3 万是本科三倍」登上微博热搜。据复旦大学公开迎新数据，2026 级研究生新生 13664 人，本科新生约 5100 人，研本比约 2.68:1。 此外，北京航空航天大学 2026 级本科新生为 4307 人，研究生新生约 1 万人。南京大学 2026 级本科新生 4431 人，研究生新生 9560 人。山东大学 2025 年研究生录取人数首次超过本科生。目前，绝大多数「985」的研究生新生都超过本科新生。 随着时代发展和社会进步，社会对高学历人才的需求不断增加，越来越多的人渴望得到更高水平的教育，招生规模的扩大也是大势所趋。研究生招生或在校人数高于本科生的现象，在科研实力较强、硕士点和博士点多的研究型高校中已经颇为常见。 高等教育管理数据研究机构麦可思研究分析，对比数据可见，本科毕业生通过读研实现学历提升，能够进一步改善就业质量，获得更高经济回报和就业满意度。而且对于大学生而言，读研带来的不仅是学历层次的提升，还可能包括专业知识深化、职业选择范围扩大以及进入更高层次岗位的机会。当然，读研的时间成本也不容忽视，学历提升能否转化为实际职业收益，还取决于专业方向、培养质量和个人发展路径。 麦可思数据显示，对部分学科而言，读研不只是个人对更高学历的追求，而是已经成为职业发展的现实需要。例如，医学领域部分临床及专业技术岗位对学历和专业训练有较高要求。2025 届读研的医学本科生中，58% 因为职业发展需要选择继续深造。工学中的部分科研、技术研发岗位，也往往需要研究生阶段更深入的专业训练。2025 届读研的工学本科生中，48% 因为就业前景好决定继续深造。从企业招聘需求来看，技术密集型产业对研究生学历的需求较为突出。尤其是人工智能、集成电路等新兴产业的部分岗位，对高学历人才提出了较高要求。347 万人明天考研 大多数 985 高校已本研倒挂"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/50/v2-c899aeb36d94602c2a13c70a508ed862_b.jpg"
+          },
+          "metrics_area": {
+            "text": "239 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117358192044926339"
+          }
+        },
+        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjMyNDE5NSDb0pTZBjAAOJ4BQAdyEzIxMTczNTgxOTIwNDQ5MjYzMzl4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 8,
+          "heat_text": "239 万热度",
+          "heat_value": 2390000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116949999842023239",
+      "title": "《复仇者联盟 5》洛基莫名其妙的帮助史蒂夫，大家觉得像不像在布局？",
+      "url": "https://www.zhihu.com/question/2116949999842023239",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 12,
+      "latest_rank": 12,
+      "latest_heat_text": "138 万热度",
+      "latest_heat_value": 1380000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "11_1797652992.621353",
+        "card_id": "Q_2116949999842023239",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 21
+        },
+        "target": {
+          "title_area": {
+            "text": "《复仇者联盟 5》洛基莫名其妙的帮助史蒂夫，大家觉得像不像在布局？"
+          },
+          "excerpt_area": {
+            "text": "就是总不能莫名其妙的去帮史蒂夫•罗杰斯吧，然后还导致了毁灭不是一家出问题，"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/50/v2-ed71bf62d5a562b7dfc1337016f3e050_b.jpg"
+          },
+          "metrics_area": {
+            "text": "138 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116949999842023239"
+          },
+          "poll": {
+            "id": "2117562221991665977",
+            "title": "你觉得洛基的操作是布局吗？",
+            "type": 1,
+            "end_at": 1800238131,
+            "options": [
+              {
+                "id": 2117562222184616391,
+                "title": "是",
+                "voting_count": 260
+              },
+              {
+                "id": 2117562222343934606,
+                "title": "不是",
+                "voting_count": 389
+              }
+            ],
+            "voting_count": 649,
+            "member_count": 649,
+            "is_voted": false
+          }
+        },
+        "attached_info": "CmMI95zuv52Kws5fEAMaCTEyMjMxMjE3NSCy2o7ZBjAAOB9AC3ITMjExNjk0OTk5OTg0MjAyMzIzOXgAqgEJYmlsbGJvYXJk0gEA8gEXCAQSEzIxMTc1NjIyMjE5OTE2NjU5Nzc="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 12,
+          "heat_text": "138 万热度",
+          "heat_value": 1380000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117336446457664966",
+      "title": "你认为《复仇者联盟 5》存在着什么问题？",
+      "url": "https://www.zhihu.com/question/2117336446457664966",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 13,
+      "latest_rank": 13,
+      "latest_heat_text": "131 万热度",
+      "latest_heat_value": 1310000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "12_1797652992.621692",
+        "card_id": "Q_2117336446457664966",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 19
+        },
+        "target": {
+          "title_area": {
+            "text": "你认为《复仇者联盟 5》存在着什么问题？"
+          },
+          "excerpt_area": {
+            "text": "刚刚看完复联五，有很多英雄都不认识，感觉剧情也挺生硬，感觉有三四的珠玉在前，这部印象份直接拉到底了。"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/50/v2-600d6954cbb36c08e596a68efd31a37b_b.jpg"
+          },
+          "metrics_area": {
+            "text": "131 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117336446457664966"
+          },
+          "poll": {
+            "id": "2117583361451496235",
+            "title": "你觉得《复联 5》主要问题在哪？",
+            "type": 0,
+            "end_at": 1801366086,
+            "options": [
+              {
+                "id": 2117583361732563655,
+                "title": "剧情工具化，像《复联6》超长铺垫",
+                "voting_count": 13
+              },
+              {
+                "id": 2117583361925444205,
+                "title": "角色塑造单薄，人物戏份分配失衡",
+                "voting_count": 7
+              },
+              {
+                "id": 2117583362030425746,
+                "title": "节奏拖沓，文戏与打戏比例失调",
+                "voting_count": 5
+              },
+              {
+                "id": 2117583362139354464,
+                "title": "动作场面、特效缺少新意",
+                "voting_count": 1
+              },
+              {
+                "id": 2117583362277889960,
+                "title": "设定吃书，与前序作品衔接有矛盾",
+                "voting_count": 2
+              },
+              {
+                "id": 2117583362370097645,
+                "title": "基调割裂，失去复联原本的氛围感",
+                "voting_count": 1
+              },
+              {
+                "id": 2117583362495885637,
+                "title": "没有明显硬伤，只是达不到我的期待"
+              },
+              {
+                "id": 2117583362575618988,
+                "title": "我觉得影片不错，不存在这些问题",
+                "voting_count": 3
+              },
+              {
+                "id": 2117583362642792488,
+                "title": "其他",
+                "voting_count": 5
+              }
+            ],
+            "voting_count": 37,
+            "member_count": 37,
+            "is_voted": false
+          }
+        },
+        "attached_info": "CmMI95zuv52Kws5fEAMaCTEyMjMyMzU5OSCbqpTZBjAAOBZADHITMjExNzMzNjQ0NjQ1NzY2NDk2NngAqgEJYmlsbGJvYXJk0gEA8gEXCAQSEzIxMTc1ODMzNjE0NTE0OTYyMzU="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 13,
+          "heat_text": "131 万热度",
+          "heat_value": 1310000
+        }
+      ]
+    },
+    {
+      "key": "Q_2100326815646667684",
+      "title": "明明律师已经很难了，为什么有这么多的中年人义无反顾地投身法考？",
+      "url": "https://www.zhihu.com/question/2100326815646667684",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 14,
+      "latest_rank": 14,
+      "latest_heat_text": "125 万热度",
+      "latest_heat_value": 1250000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "13_1797652992.622174",
+        "card_id": "Q_2100326815646667684",
+        "feed_specific": {
+          "answer_count": 52
+        },
+        "target": {
+          "title_area": {
+            "text": "明明律师已经很难了，为什么有这么多的中年人义无反顾地投身法考？"
+          },
+          "excerpt_area": {
+            "text": "法考的考场，中年人越来越多，明明律师行业已经很艰难了，为什么有这么多的人还义无反顾的冲进来呢？"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/v2-7381473996889ef70e5969272fa5e37f.png"
+          },
+          "metrics_area": {
+            "text": "125 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2100326815646667684"
+          }
+        },
+        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMTgzMzY4NCCn55zXBjAAOL0BQA1yEzIxMDAzMjY4MTU2NDY2Njc2ODR4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 14,
+          "heat_text": "125 万热度",
+          "heat_value": 1250000
+        }
+      ]
+    },
+    {
+      "key": "Q_2109900100289947315",
+      "title": "羽毛球沿用近 20 年的 21 分制将取消，2027 年换成 15 分制，你看好这次改革吗？将给羽毛球带来哪些变化？",
+      "url": "https://www.zhihu.com/question/2109900100289947315",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 15,
+      "latest_rank": 15,
+      "latest_heat_text": "117 万热度",
+      "latest_heat_value": 1170000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "14_1797652992.622644",
+        "card_id": "Q_2109900100289947315",
+        "feed_specific": {
+          "answer_count": 27
+        },
+        "target": {
+          "title_area": {
+            "text": "羽毛球沿用近 20 年的 21 分制将取消，2027 年换成 15 分制，你看好这次改革吗？将给羽毛球带来哪些变化？"
+          },
+          "excerpt_area": {
+            "text": "世界羽联官宣，2027 年羽毛球会启用全新赛制，陪伴大家很久的 21 分制要退出舞台了，新方案是 3×15 分制，积分、赛事参赛框架也跟着一起调整，各位球迷怎么看？"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-024e61f8c5fec678cfe932f848d33309_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "117 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2109900100289947315"
+          }
+        },
+        "attached_info": "CkkI95zuv52Kws5fEAMaCTEyMjEwNTQ4OCD3jqjYBjAAOC9ADnITMjEwOTkwMDEwMDI4OTk0NzMxNXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 15,
+          "heat_text": "117 万热度",
+          "heat_value": 1170000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116897274458661401",
+      "title": "服务器 DDR5 内存现货价格较峰值下跌近四成，为啥装电脑买内存还是这么贵？现在继续当「等等党」吗？",
+      "url": "https://www.zhihu.com/question/2116897274458661401",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 17,
+      "latest_rank": 17,
+      "latest_heat_text": "97 万热度",
+      "latest_heat_value": 970000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "16_1797652992.623438",
+        "card_id": "Q_2116897274458661401",
+        "feed_specific": {
+          "answer_count": 17
+        },
+        "target": {
+          "title_area": {
+            "text": "服务器 DDR5 内存现货价格较峰值下跌近四成，为啥装电脑买内存还是这么贵？现在继续当「等等党」吗？"
+          },
+          "excerpt_area": {
+            "text": "12 月 16 日，TrendForce 发布最新 DRAM 市场报告，指出消费需求降温、库存增加，厂商开始下调采购计划。与此同时，部分服务器 DDR5 内存模组现货均价较高点回落约 37.7%。 服务器内存、消费级内存以及终端零售价的变化并不同步。对普通消费者而言，更值得关注的是价格何时传导至实际装机成本。 服务器 DDR5 内存现货价格较峰值下跌近四成，但 PC 玩家仍在等待更便宜的内存"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/50/v2-802e7cc427d71a8ae91171ca8b0b0d0b_b.jpg"
+          },
+          "metrics_area": {
+            "text": "97 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116897274458661401"
+          }
+        },
+        "attached_info": "CkkI95zuv52Kws5fEAMaCTEyMjMwOTQwNiCY+I3ZBjAAOB9AEHITMjExNjg5NzI3NDQ1ODY2MTQwMXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 17,
+          "heat_text": "97 万热度",
+          "heat_value": 970000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116871722620277259",
+      "title": "如何评价蔡浩宇的 AI 新游《Whispers from the Star》（《群星低语》）宣布停服？",
+      "url": "https://www.zhihu.com/question/2116871722620277259",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 20,
+      "latest_rank": 20,
+      "latest_heat_text": "80 万热度",
+      "latest_heat_value": 800000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "19_1797652992.625480",
+        "card_id": "Q_2116871722620277259",
+        "feed_specific": {
+          "answer_count": 23
+        },
+        "target": {
+          "title_area": {
+            "text": "如何评价蔡浩宇的 AI 新游《Whispers from the Star》（《群星低语》）宣布停服？"
+          },
+          "excerpt_area": {
+            "text": "公告显示，因公司政策调整，游戏将于 2026 年 12 月 24 日 0 时（UTC+8）永久停服，12 月 23 日为最后运营日。公告同时更新了此前《Building What Comes Next》中关于游戏将继续开放的说明，并表示以本次公告为准。"
+          },
+          "image_area": {
+            "url": "https://pic4.zhimg.com/50/v2-d57ca7ca6ae4c9b3ae8317852a74a8e3_b.jpg"
+          },
+          "metrics_area": {
+            "text": "80 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116871722620277259"
+          }
+        },
+        "attached_info": "CkkI95zuv52Kws5fEAMaCTEyMjMwODYwNCDMyI3ZBjAAOC1AE3ITMjExNjg3MTcyMjYyMDI3NzI1OXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 20,
+          "heat_text": "80 万热度",
+          "heat_value": 800000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117279302945464567",
+      "title": "理性讨论，遇到伦纳德这种理论上上限极高的脆皮，球队最合理的处理方式是什么？",
+      "url": "https://www.zhihu.com/question/2117279302945464567",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 21,
+      "latest_rank": 21,
+      "latest_heat_text": "80 万热度",
+      "latest_heat_value": 800000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "20_1797652992.625932",
+        "card_id": "Q_2117279302945464567",
+        "feed_specific": {
+          "answer_count": 17
+        },
+        "target": {
+          "title_area": {
+            "text": "理性讨论，遇到伦纳德这种理论上上限极高的脆皮，球队最合理的处理方式是什么？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pic2.zhimg.com/50/v2-c3d73b36370b23515e7121ecea546177_b.jpg"
+          },
+          "metrics_area": {
+            "text": "80 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117279302945464567"
+          }
+        },
+        "attached_info": "CkkI95zuv52Kws5fEAMaCTEyMjMyMDUxNSDiv5PZBjAAOBZAFHITMjExNzI3OTMwMjk0NTQ2NDU2N3gAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 21,
+          "heat_text": "80 万热度",
+          "heat_value": 800000
+        }
+      ]
+    },
+    {
+      "key": "Q_1988968595842168788",
+      "title": "哪本书的结尾让你回味无穷至今？",
+      "url": "https://www.zhihu.com/question/1988968595842168788",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 22,
+      "latest_rank": 22,
+      "latest_heat_text": "76 万热度",
+      "latest_heat_value": 760000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "21_1797652992.626214",
+        "card_id": "Q_1988968595842168788",
+        "feed_specific": {
+          "answer_count": 29
+        },
+        "target": {
+          "title_area": {
+            "text": "哪本书的结尾让你回味无穷至今？"
+          },
+          "excerpt_area": {
+            "text": "历史不只为伟人书写，文学也不只存在于经典巨著。那些通勤途中读完的章节、深夜标记的句子、与某段人生悄然重合的角色——它们虽散落在时光里，却共同构成了你独一无二的「私人文学史」。 每个人都是自己这部文学史的策展人、作者与主角。12 月 15 日至 1 月 15 日，参与「我的私人文学史」活动，搭建你的「个人文学展厅」并解锁精美礼品。我的私人文学史"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/50/v2-0dc9cbf12cc99a636cd47789df6ef95c_b.jpg"
+          },
+          "metrics_area": {
+            "text": "76 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/1988968595842168788"
+          }
+        },
+        "attached_info": "CkkI95zuv52Kws5fEAMaCTExNzg4NDk0MSC6qsjKBjAAOEpAFXITMTk4ODk2ODU5NTg0MjE2ODc4OHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 22,
+          "heat_text": "76 万热度",
+          "heat_value": 760000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117206019193436144",
+      "title": "一份真正让人安心的旅行保险，除了经济补偿，还应该提供哪些安全保障？",
+      "url": "https://www.zhihu.com/question/2117206019193436144",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 23,
+      "latest_rank": 23,
+      "latest_heat_text": "66 万热度",
+      "latest_heat_value": 660000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "22_1797652992.626646",
+        "card_id": "Q_2117206019193436144",
+        "card_label": {
+          "type": "new",
+          "icon": "https://pic2.zhimg.com/80/v2-a4b0b52b561281109c51e4957cb20130_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-10ef6526c602e55a8c606e46aa0cc586_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 23
+        },
+        "target": {
+          "title_area": {
+            "text": "一份真正让人安心的旅行保险，除了经济补偿，还应该提供哪些安全保障？"
+          },
+          "excerpt_area": {
+            "text": "做旅行攻略时，我们会研究航班、酒店、景点等等，但「万一途中出事了找谁」往往没认真想过。比如在国外滑雪摔伤，需要从雪场送到医院；一个人旅行时突然住院，家人远在国内；或碰上突发事件，原定航班取消、回不了家。这些时候，眼前的事情往往不知道该怎么安排。想问问大家，买旅行保险时，会关注它能不能帮忙联系医院、安排救援或协助回国吗？或者你觉得哪些服务，才能让「买了保险」真正变成「遇事有着落」吗？"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/50/v2-699e0a793e9f5e75a9562982a82381c0_b.jpg"
+          },
+          "metrics_area": {
+            "text": "66 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117206019193436144"
+          }
+        },
+        "attached_info": "CkkI95zuv52Kws5fEAMaCTEyMjMxNzAyOSCit5LZBjAAOCJAFnITMjExNzIwNjAxOTE5MzQzNjE0NHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 23,
+          "heat_text": "66 万热度",
+          "heat_value": 660000
+        }
+      ]
+    },
+    {
+      "key": "Q_1996546279052947840",
+      "title": "跑步从 10 公里进阶到 20 公里需要注意什么？",
+      "url": "https://www.zhihu.com/question/1996546279052947840",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 24,
+      "latest_rank": 24,
+      "latest_heat_text": "66 万热度",
+      "latest_heat_value": 660000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "23_1797652992.627099",
+        "card_id": "Q_1996546279052947840",
+        "feed_specific": {
+          "answer_count": 26
+        },
+        "target": {
+          "title_area": {
+            "text": "跑步从 10 公里进阶到 20 公里需要注意什么？"
+          },
+          "excerpt_area": {
+            "text": "最近一直在坚持跑步，10 公里 630，心率 150，进阶到 20 公里对于跑鞋的要求是不是更高？"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/50/v2-d16cae2e1f19e456e94dfb0053e72e40_b.jpg"
+          },
+          "metrics_area": {
+            "text": "66 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/1996546279052947840"
+          }
+        },
+        "attached_info": "CkkI95zuv52Kws5fEAMaCTExODExODU5NiD+zLbLBjAAOCJAF3ITMTk5NjU0NjI3OTA1Mjk0Nzg0MHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 24,
+          "heat_text": "66 万热度",
+          "heat_value": 660000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116531966413758546",
+      "title": "如果《复联 5》按原计划拍成康之王朝，观感会不会好很多？因演员风波舍弃征服者康主线，对 MCU 影响有多大？",
+      "url": "https://www.zhihu.com/question/2116531966413758546",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 25,
+      "latest_rank": 25,
+      "latest_heat_text": "65 万热度",
+      "latest_heat_value": 650000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "24_1797652992.627485",
+        "card_id": "Q_2116531966413758546",
+        "feed_specific": {
+          "answer_count": 44
+        },
+        "target": {
+          "title_area": {
+            "text": "如果《复联 5》按原计划拍成康之王朝，观感会不会好很多？因演员风波舍弃征服者康主线，对 MCU 影响有多大？"
+          },
+          "excerpt_area": {
+            "text": "如题，目前口碑一边倒"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/v2-9049984ada6e168e0d1297aa97630432.png"
+          },
+          "metrics_area": {
+            "text": "65 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116531966413758546"
+          },
+          "poll": {
+            "id": "2117584256046257320",
+            "title": "如果拍康之王朝能挽救《复仇者联盟 5》吗？",
+            "type": 1,
+            "end_at": 1800243368,
+            "options": [
+              {
+                "id": 2117584256155260571,
+                "title": "能",
+                "voting_count": 39
+              },
+              {
+                "id": 2117584256243451890,
+                "title": "不能",
+                "voting_count": 58
+              }
+            ],
+            "voting_count": 97,
+            "member_count": 97,
+            "is_voted": false
+          }
+        },
+        "attached_info": "CmMI95zuv52Kws5fEAMaCTEyMjI5ODgxNyDgz4jZBjAAOFZAGHITMjExNjUzMTk2NjQxMzc1ODU0NngAqgEJYmlsbGJvYXJk0gEA8gEXCAQSEzIxMTc1ODQyNTYwNDYyNTczMjA="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 25,
+          "heat_text": "65 万热度",
+          "heat_value": 650000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116984266630472966",
+      "title": "膀胱癌 mRNA 疫苗早期分析「令人鼓舞」，Moderna 盘前大涨约 42%，未来会有更多癌症疫苗吗？",
+      "url": "https://www.zhihu.com/question/2116984266630472966",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 27,
+      "latest_rank": 27,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "26_1797652992.629439",
+        "card_id": "Q_2116984266630472966",
+        "feed_specific": {
+          "answer_count": 16
+        },
+        "target": {
+          "title_area": {
+            "text": "膀胱癌 mRNA 疫苗早期分析「令人鼓舞」，Moderna 盘前大涨约 42%，未来会有更多癌症疫苗吗？"
+          },
+          "excerpt_area": {
+            "text": "默沙东和莫德纳表示，一项膀胱癌 mRNA 疫苗临床试验的早期分析结果令他们感到鼓舞。两家公司计划把研究扩展到更多癌症类型。 Moderna 美股股价盘前大涨约 42% 癌症疫苗取得关键进展，Moderna 盘前暴涨 42%！ 类似的情况在今年 8 月莫得纳宣布 mRNA 疫苗针对黑色素瘤患者的三期临床实验成功时也发生过一次。 想问问这次的 mRNA 疫苗和上次是同一个吗？未来有么有可能应用到更多的癌症上？"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/50/v2-4884352fa45f7e721011ff5369fbfe19_b.jpg"
+          },
+          "metrics_area": {
+            "text": "59 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116984266630472966"
+          }
+        },
+        "attached_info": "CkkI95zuv52Kws5fEAMaCTEyMjMxMzYwNSCcmo/ZBjAAOEBAGnITMjExNjk4NDI2NjYzMDQ3Mjk2NngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 27,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116850667532969025",
+      "title": "媒体人爆中国篮协技术标准部负责人张密失联，背后可能涉及改年龄、青年队选手选拔等问题，对此你怎么看？",
+      "url": "https://www.zhihu.com/question/2116850667532969025",
+      "first_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 12:03:12 +0800",
+      "first_rank": 29,
+      "latest_rank": 29,
+      "latest_heat_text": "57 万热度",
+      "latest_heat_value": 570000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "28_1797652992.630839",
+        "card_id": "Q_2116850667532969025",
+        "feed_specific": {
+          "answer_count": 41
+        },
+        "target": {
+          "title_area": {
+            "text": "媒体人爆中国篮协技术标准部负责人张密失联，背后可能涉及改年龄、青年队选手选拔等问题，对此你怎么看？"
+          },
+          "excerpt_area": {
+            "text": "付政浩爆中国篮协技术与标准部部门负责人张密失联 -CBA-CBA 专区 - 虎扑社区 张密，此前职务为中国篮协注册部副部长，后担任注册部负责人；承担运动员注册管理、运动员等级、经纪人培训授课等工作，例如 2023 年经纪人注册培训班讲授《中国篮协注册管理办法》 。- 同时是 K8 中国篮协技战术服务平台课题组组长，牵头该篮球数字化人才评估、技战术数据平台相关工作，在 2023 年 K8 平台发布会作为篮协代表出席介绍项目目标，服务球员数据画像、人才库建设。"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/80/v2-4a87f7d61662420b6a9ee9c9ec30d890_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "57 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116850667532969025"
+          }
+        },
+        "attached_info": "CkkI95zuv52Kws5fEAMaCTEyMjMwNjkxNSCwoY3ZBjAAOHdAHHITMjExNjg1MDY2NzUzMjk2OTAyNXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 12:03:12 +0800",
+          "rank": 29,
+          "heat_text": "57 万热度",
+          "heat_value": 570000
         }
       ]
     }

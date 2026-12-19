@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-19 05:39:11 +0800",
+  "generated_at": "2026-12-19 12:03:14 +0800",
   "totals": {
     "day_count": 259,
-    "topic_record_count": 15475,
-    "unique_topic_count": 12976,
-    "history_point_count": 23730,
+    "topic_record_count": 15496,
+    "unique_topic_count": 12996,
+    "history_point_count": 23760,
     "v2_file_count": 134,
     "legacy_file_count": 125
   },
   "top_heat_points": [
+    {
+      "date": "2026-12-19",
+      "title": "三部门联合调查组发布「尊界 V800 事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2117545128818765993",
+      "key": "Q_2117545128818765993",
+      "rank": 1,
+      "observed_at": "2026-12-19 12:03:12 +0800",
+      "heat_text": "14022 万热度",
+      "heat_value": 140220000
+    },
     {
       "date": "2026-08-27",
       "title": "西藏日喀则吉隆口岸发生泥石流，致 3 人遇难 558 人失联，有建筑被掩埋，目前情况如何？",
@@ -98,16 +108,6 @@
       "observed_at": "2026-11-21 03:39:43 +0800",
       "heat_text": "5752 万热度",
       "heat_value": 57520000
-    },
-    {
-      "date": "2026-09-27",
-      "title": "中美达成八点成果共识，达成「300 亿美元」对等降税安排，哪些信息值得重点关注？",
-      "url": "https://www.zhihu.com/question/2087214676530525535",
-      "key": "Q_2087214676530525535",
-      "rank": 1,
-      "observed_at": "2026-09-27 11:58:54 +0800",
-      "heat_text": "5581 万热度",
-      "heat_value": 55810000
     }
   ],
   "daily_series": [
@@ -2435,12 +2435,12 @@
     },
     {
       "date": "2026-12-19",
-      "total_heat_value": 38670000,
-      "max_heat_value": 3720000,
-      "topic_count": 39,
-      "history_point_count": 60,
-      "top_topic_title": "如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？",
-      "top_topic_url": "https://www.zhihu.com/question/2117254855265993985"
+      "total_heat_value": 234680000,
+      "max_heat_value": 140220000,
+      "topic_count": 60,
+      "history_point_count": 90,
+      "top_topic_title": "三部门联合调查组发布「尊界 V800 事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？",
+      "top_topic_url": "https://www.zhihu.com/question/2117545128818765993"
     }
   ]
 }
