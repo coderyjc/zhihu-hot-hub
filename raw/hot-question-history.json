@@ -1,7 +1,7 @@
 {
   "version": 2,
   "scope": "global",
-  "updated_at": "2026-12-19 12:03:12 +0800",
+  "updated_at": "2026-12-19 19:33:39 +0800",
   "items": [
     {
       "key": "Q_2058959918087018226",
@@ -588203,18 +588203,18 @@
       "title": "南京地铁机场线列车进站时发生弓网打火，乘客破窗逃生，故障可能由什么引起？遇到类似情况该不该破窗？",
       "url": "https://www.zhihu.com/question/2117255931318891964",
       "first_seen": "2026-12-19 12:03:12 +0800",
-      "last_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
       "first_rank": 2,
-      "latest_rank": 2,
-      "latest_heat_text": "983 万热度",
-      "latest_heat_value": 9830000,
+      "latest_rank": 4,
+      "latest_heat_text": "392 万热度",
+      "latest_heat_value": 3920000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "1_1797652992.610329",
+        "id": "3_1797680018.877668",
         "card_id": "Q_2117255931318891964",
         "feed_specific": {
-          "answer_count": 185
+          "answer_count": 281
         },
         "target": {
           "title_area": {
@@ -588227,7 +588227,7 @@
             "url": "https://pic1.zhimg.com/80/v2-ce4600df9e59d40e16dd4976cec4a811_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "983 万热度",
+            "text": "392 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -588242,7 +588242,7 @@
             "url": "https://www.zhihu.com/question/2117255931318891964"
           }
         },
-        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjMxOTYyNiCelJPZBjAAOKQDQAFyEzIxMTcyNTU5MzEzMTg4OTE5NjR4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI1+aJh5iOqKEZEAMaCTEyMjMxOTYyNiCelJPZBjAAOLEFQANyEzIxMTcyNTU5MzEzMTg4OTE5NjR4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -588250,6 +588250,12 @@
           "rank": 2,
           "heat_text": "983 万热度",
           "heat_value": 9830000
+        },
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 4,
+          "heat_text": "392 万热度",
+          "heat_value": 3920000
         }
       ]
     },
@@ -588258,18 +588264,23 @@
       "title": "路易吉因枪杀美医保巨头 CEO 被判 35 年监禁，如何解读这一判决？",
       "url": "https://www.zhihu.com/question/2117518434930128048",
       "first_seen": "2026-12-19 12:03:12 +0800",
-      "last_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
       "first_rank": 3,
-      "latest_rank": 3,
-      "latest_heat_text": "882 万热度",
-      "latest_heat_value": 8820000,
+      "latest_rank": 1,
+      "latest_heat_text": "2426 万热度",
+      "latest_heat_value": 24260000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "2_1797652992.611188",
+        "id": "0_1797680018.872836",
         "card_id": "Q_2117518434930128048",
+        "card_label": {
+          "type": "boiling",
+          "icon": "https://pic1.zhimg.com/80/v2-a8ec286ae756c2ab8377774b27f8ebc7_1440w.png",
+          "night_icon": "https://pic1.zhimg.com/80/v2-022e7c409e51515f784aa70403aef8d4_1440w.png"
+        },
         "feed_specific": {
-          "answer_count": 46
+          "answer_count": 213
         },
         "target": {
           "title_area": {
@@ -588282,7 +588293,7 @@
             "url": "https://pic1.zhimg.com/v2-7564d5933a0279c8dcf752f663736cfe.png"
           },
           "metrics_area": {
-            "text": "882 万热度",
+            "text": "2426 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -588297,7 +588308,7 @@
             "url": "https://www.zhihu.com/question/2117518434930128048"
           }
         },
-        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjMyNjQxNCCY/ZbZBjAAOLkBQAJyEzIxMTc1MTg0MzQ5MzAxMjgwNDh4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI1+aJh5iOqKEZEAMaCTEyMjMyNjQxNCCY/ZbZBjAAOKIGQAByEzIxMTc1MTg0MzQ5MzAxMjgwNDh4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -588305,6 +588316,12 @@
           "rank": 3,
           "heat_text": "882 万热度",
           "heat_value": 8820000
+        },
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 1,
+          "heat_text": "2426 万热度",
+          "heat_value": 24260000
         }
       ]
     },
@@ -588368,18 +588385,18 @@
       "title": "2027 考研初试开考，今年共有 347 万人报名，你有什么话想送给今年的考研人？",
       "url": "https://www.zhihu.com/question/2116174022149009535",
       "first_seen": "2026-12-19 12:03:12 +0800",
-      "last_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
       "first_rank": 5,
-      "latest_rank": 5,
-      "latest_heat_text": "674 万热度",
-      "latest_heat_value": 6740000,
+      "latest_rank": 13,
+      "latest_heat_text": "149 万热度",
+      "latest_heat_value": 1490000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "4_1797652992.612904",
+        "id": "12_1797680018.888607",
         "card_id": "Q_2116174022149009535",
         "feed_specific": {
-          "answer_count": 98
+          "answer_count": 143
         },
         "target": {
           "title_area": {
@@ -588392,7 +588409,7 @@
             "url": "https://pic1.zhimg.com/v2-afbf57c3754372f5dd9e28639c49ea72.png"
           },
           "metrics_area": {
-            "text": "674 万热度",
+            "text": "149 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -588407,7 +588424,7 @@
             "url": "https://www.zhihu.com/question/2116174022149009535"
           }
         },
-        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjI4NjY0MCCDtYPZBjAAOJoBQARyEzIxMTYxNzQwMjIxNDkwMDk1MzV4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI1+aJh5iOqKEZEAMaCTEyMjI4NjY0MCCDtYPZBjAAOI4CQAxyEzIxMTYxNzQwMjIxNDkwMDk1MzV4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -588415,6 +588432,12 @@
           "rank": 5,
           "heat_text": "674 万热度",
           "heat_value": 6740000
+        },
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 13,
+          "heat_text": "149 万热度",
+          "heat_value": 1490000
         }
       ]
     },
@@ -588478,23 +588501,18 @@
       "title": "复联 5 口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？",
       "url": "https://www.zhihu.com/question/2117224982627591986",
       "first_seen": "2026-12-19 12:03:12 +0800",
-      "last_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
       "first_rank": 7,
-      "latest_rank": 7,
-      "latest_heat_text": "316 万热度",
-      "latest_heat_value": 3160000,
+      "latest_rank": 2,
+      "latest_heat_text": "792 万热度",
+      "latest_heat_value": 7920000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "6_1797652992.614321",
+        "id": "1_1797680018.874614",
         "card_id": "Q_2117224982627591986",
-        "card_label": {
-          "type": "hot",
-          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
-          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
-        },
         "feed_specific": {
-          "answer_count": 51
+          "answer_count": 180
         },
         "target": {
           "title_area": {
@@ -588507,7 +588525,7 @@
             "url": "https://picx.zhimg.com/v2-d8ea791b0f2da975cd9c3803179ddf61_xl.jpg?source=c885d018"
           },
           "metrics_area": {
-            "text": "316 万热度",
+            "text": "792 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -588522,7 +588540,7 @@
             "url": "https://www.zhihu.com/question/2117224982627591986"
           }
         },
-        "attached_info": "CkkI95zuv52Kws5fEAMaCTEyMjMxODE4NyDM2pLZBjAAOFVABnITMjExNzIyNDk4MjYyNzU5MTk4NngAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoI1+aJh5iOqKEZEAMaCTEyMjMxODE4NyDM2pLZBjAAOLsCQAFyEzIxMTcyMjQ5ODI2Mjc1OTE5ODZ4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -588530,6 +588548,12 @@
           "rank": 7,
           "heat_text": "316 万热度",
           "heat_value": 3160000
+        },
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 2,
+          "heat_text": "792 万热度",
+          "heat_value": 7920000
         }
       ]
     },
@@ -588538,23 +588562,18 @@
       "title": "大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？",
       "url": "https://www.zhihu.com/question/2117358192044926339",
       "first_seen": "2026-12-19 12:03:12 +0800",
-      "last_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
       "first_rank": 8,
-      "latest_rank": 8,
-      "latest_heat_text": "239 万热度",
-      "latest_heat_value": 2390000,
+      "latest_rank": 7,
+      "latest_heat_text": "212 万热度",
+      "latest_heat_value": 2120000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "7_1797652992.614975",
+        "id": "6_1797680018.882027",
         "card_id": "Q_2117358192044926339",
-        "card_label": {
-          "type": "hot",
-          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
-          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
-        },
         "feed_specific": {
-          "answer_count": 53
+          "answer_count": 102
         },
         "target": {
           "title_area": {
@@ -588564,10 +588583,10 @@
             "text": "升学读研，是我国高层次人才自主培养体系中的关键一环。 2027 年全国硕士研究生招生初试时间为 2026 年 12 月 19 日至 20 日。据统计，2027 年全国硕士研究生招生考试报名人数为 347 万。 近日，教育部印发《关于做好 2027 届全国普通高校毕业生就业工作的通知》，要求稳定扩大升学招录规模。扩大硕士研究生招生规模，笔试成绩 2027 年 1 月底前发布。做好专升本和第二学士学位招录工作，专升本考试 4 月底前完成，第二学士学位招录 7 月底前完成。 随着高等教育发展和经济社会对高层次人才需求的增加，研究生招生规模进入持续增长阶段。 其中，根据教育部办公厅《关于统筹全日制和非全日制研究生管理工作的通知》（教研厅﹝ 2016 ﹞ 2 号）有关要求，2017 年研究生招生、在校生指标口径发生变化，招生包含全日制和非全日制研究生；在校生包含全日制、非全日制研究生和在职人员攻读硕士学位学生。考虑到口径一致，以 2017 年数据作为基数来看，第一财经记者梳理发现，从 2017 年到 2025 年，硕士研究生招生增长了 71.25%。 据公开报道，复旦大学、浙江大学、中国人民大学、华中科技大学、中南大学、华南理工大学、中国农业大学、北京师范大学等 16 所 985 高校 2027 年的研究生拟招生名额都有所增加。研究生扩招名额更多向理工农医类专业以及国家急需紧缺学科倾斜。 随着研究生的持续扩招，不少研究型大学已经出现本研倒挂的现象，即研究生数量超过本科生数量。12 月 14 日，「复旦研究生新生 1.3 万是本科三倍」登上微博热搜。据复旦大学公开迎新数据，2026 级研究生新生 13664 人，本科新生约 5100 人，研本比约 2.68:1。 此外，北京航空航天大学 2026 级本科新生为 4307 人，研究生新生约 1 万人。南京大学 2026 级本科新生 4431 人，研究生新生 9560 人。山东大学 2025 年研究生录取人数首次超过本科生。目前，绝大多数「985」的研究生新生都超过本科新生。 随着时代发展和社会进步，社会对高学历人才的需求不断增加，越来越多的人渴望得到更高水平的教育，招生规模的扩大也是大势所趋。研究生招生或在校人数高于本科生的现象，在科研实力较强、硕士点和博士点多的研究型高校中已经颇为常见。 高等教育管理数据研究机构麦可思研究分析，对比数据可见，本科毕业生通过读研实现学历提升，能够进一步改善就业质量，获得更高经济回报和就业满意度。而且对于大学生而言，读研带来的不仅是学历层次的提升，还可能包括专业知识深化、职业选择范围扩大以及进入更高层次岗位的机会。当然，读研的时间成本也不容忽视，学历提升能否转化为实际职业收益，还取决于专业方向、培养质量和个人发展路径。 麦可思数据显示，对部分学科而言，读研不只是个人对更高学历的追求，而是已经成为职业发展的现实需要。例如，医学领域部分临床及专业技术岗位对学历和专业训练有较高要求。2025 届读研的医学本科生中，58% 因为职业发展需要选择继续深造。工学中的部分科研、技术研发岗位，也往往需要研究生阶段更深入的专业训练。2025 届读研的工学本科生中，48% 因为就业前景好决定继续深造。从企业招聘需求来看，技术密集型产业对研究生学历的需求较为突出。尤其是人工智能、集成电路等新兴产业的部分岗位，对高学历人才提出了较高要求。347 万人明天考研 大多数 985 高校已本研倒挂"
           },
           "image_area": {
-            "url": "https://pica.zhimg.com/50/v2-c899aeb36d94602c2a13c70a508ed862_b.jpg"
+            "url": "https://picx.zhimg.com/80/v2-4073449e6514d865eb1c16317cf33730_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "239 万热度",
+            "text": "212 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -588582,7 +588601,7 @@
             "url": "https://www.zhihu.com/question/2117358192044926339"
           }
         },
-        "attached_info": "CkoI95zuv52Kws5fEAMaCTEyMjMyNDE5NSDb0pTZBjAAOJ4BQAdyEzIxMTczNTgxOTIwNDQ5MjYzMzl4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI1+aJh5iOqKEZEAMaCTEyMjMyNDE5NSDb0pTZBjAAOKMDQAZyEzIxMTczNTgxOTIwNDQ5MjYzMzl4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -588590,6 +588609,12 @@
           "rank": 8,
           "heat_text": "239 万热度",
           "heat_value": 2390000
+        },
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 7,
+          "heat_text": "212 万热度",
+          "heat_value": 2120000
         }
       ]
     },
@@ -588904,18 +588929,23 @@
       "title": "服务器 DDR5 内存现货价格较峰值下跌近四成，为啥装电脑买内存还是这么贵？现在继续当「等等党」吗？",
       "url": "https://www.zhihu.com/question/2116897274458661401",
       "first_seen": "2026-12-19 12:03:12 +0800",
-      "last_seen": "2026-12-19 12:03:12 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
       "first_rank": 17,
-      "latest_rank": 17,
-      "latest_heat_text": "97 万热度",
-      "latest_heat_value": 970000,
+      "latest_rank": 14,
+      "latest_heat_text": "132 万热度",
+      "latest_heat_value": 1320000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "16_1797652992.623438",
+        "id": "13_1797680018.889004",
         "card_id": "Q_2116897274458661401",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
         "feed_specific": {
-          "answer_count": 17
+          "answer_count": 31
         },
         "target": {
           "title_area": {
@@ -588928,7 +588958,7 @@
             "url": "https://picx.zhimg.com/50/v2-802e7cc427d71a8ae91171ca8b0b0d0b_b.jpg"
           },
           "metrics_area": {
-            "text": "97 万热度",
+            "text": "132 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -588943,7 +588973,7 @@
             "url": "https://www.zhihu.com/question/2116897274458661401"
           }
         },
-        "attached_info": "CkkI95zuv52Kws5fEAMaCTEyMjMwOTQwNiCY+I3ZBjAAOB9AEHITMjExNjg5NzI3NDQ1ODY2MTQwMXgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMjMwOTQwNiCY+I3ZBjAAOH1ADXITMjExNjg5NzI3NDQ1ODY2MTQwMXgAqgEJYmlsbGJvYXJk0gEA"
       },
       "history": [
         {
@@ -588951,6 +588981,12 @@
           "rank": 17,
           "heat_text": "97 万热度",
           "heat_value": 970000
+        },
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 14,
+          "heat_text": "132 万热度",
+          "heat_value": 1320000
         }
       ]
     },
@@ -589362,6 +589398,1351 @@
           "rank": 27,
           "heat_text": "59 万热度",
           "heat_value": 590000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117004512871446450",
+      "title": "博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？",
+      "url": "https://www.zhihu.com/question/2117004512871446450",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 3,
+      "latest_rank": 3,
+      "latest_heat_text": "504 万热度",
+      "latest_heat_value": 5040000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "2_1797680018.875971",
+        "card_id": "Q_2117004512871446450",
+        "feed_specific": {
+          "answer_count": 64
+        },
+        "target": {
+          "title_area": {
+            "text": "博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？"
+          },
+          "excerpt_area": {
+            "text": "西安警方通报「网民发布向甘肃灾区捐款 100 万元截图，实际仅捐 0.1 元」：宋某某已被依法予以行政拘留"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-7b981dfb27698723169673add9c38bb5_1440w.png"
+          },
+          "metrics_area": {
+            "text": "504 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117004512871446450"
+          }
+        },
+        "attached_info": "CkoI1+aJh5iOqKEZEAMaCTEyMjMxNDE4MyD3v4/ZBjAAOOQBQAJyEzIxMTcwMDQ1MTI4NzE0NDY0NTB4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 3,
+          "heat_text": "504 万热度",
+          "heat_value": 5040000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116853954965522362",
+      "title": "正常城市通勤，一个月 400-500 的油费，有必要换电车吗？",
+      "url": "https://www.zhihu.com/question/2116853954965522362",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 5,
+      "latest_rank": 5,
+      "latest_heat_text": "309 万热度",
+      "latest_heat_value": 3090000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "4_1797680018.878747",
+        "card_id": "Q_2116853954965522362",
+        "feed_specific": {
+          "answer_count": 63
+        },
+        "target": {
+          "title_area": {
+            "text": "正常城市通勤，一个月 400-500 的油费，有必要换电车吗？"
+          },
+          "excerpt_area": {
+            "text": "我现在开油车每日市区内通勤十几二十公里左右，每月油费 400-500 元。 家里还有一辆备用的 15 年的逸动，大概能卖个五六千左右，我想把它卖了，换一个二手的小五菱迷你，看懂车帝便宜的价格大概 1.5 万左右，每日城市通勤十几二十公里，不出远门完全够用。 这样每月能省下 400 的油费，出远门就开我现在的油车，通勤开小电车，值得换吗？ 要换的话，一万的车钱差价，保险小五菱可能还贵个三五百吧，得两三年的油费才能补平车子的差价。"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/80/v2-22d805103fc52b51d8fd6d0fa001c6cb_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "309 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116853954965522362"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMjMwNzIwNyDAp43ZBjAAOFlABHITMjExNjg1Mzk1NDk2NTUyMjM2MngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 5,
+          "heat_text": "309 万热度",
+          "heat_value": 3090000
+        }
+      ]
+    },
+    {
+      "key": "Q_2115244752308270598",
+      "title": "如何评价网友爆料「赵一鸣零食」责成门店员工自掏腰包买下店内未售完的临期商品？",
+      "url": "https://www.zhihu.com/question/2115244752308270598",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 6,
+      "latest_rank": 6,
+      "latest_heat_text": "228 万热度",
+      "latest_heat_value": 2280000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "5_1797680018.879585",
+        "card_id": "Q_2115244752308270598",
+        "feed_specific": {
+          "answer_count": 83
+        },
+        "target": {
+          "title_area": {
+            "text": "如何评价网友爆料「赵一鸣零食」责成门店员工自掏腰包买下店内未售完的临期商品？"
+          },
+          "excerpt_area": {
+            "text": "12 月 10 日，一名在江苏「赵一鸣零食」门店打工的网友发帖吐槽，称店内临期商品如果卖不完，老板便要求员工自己掏腰包买下。 据发帖员工透露，其每月工资仅三千多元且不包吃住，每天在店内超额工作却还要拿自己的工资买店里卖不出去的临期商品，导致一个月下来根本存不到钱，甚至吃饭都得向朋友借钱。 评论区引发众多网友共鸣与吐槽：「付费上班具象化了」、「别说零食店了，我在药店上班，临期药品也要我们店员承担，而且工资也很低」。"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-1be8af4376664d4fa43f8fcf1e994d82.png"
+          },
+          "metrics_area": {
+            "text": "228 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2115244752308270598"
+          }
+        },
+        "attached_info": "CkoI1+aJh5iOqKEZEAMaCTEyMjI2MzI2MyCQ8vXYBjAAON0BQAVyEzIxMTUyNDQ3NTIzMDgyNzA1OTh4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 6,
+          "heat_text": "228 万热度",
+          "heat_value": 2280000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117653478730490865",
+      "title": "如何评价 2027 考研英语一、英语二难度？你认为哪个部分最难？",
+      "url": "https://www.zhihu.com/question/2117653478730490865",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 8,
+      "latest_rank": 8,
+      "latest_heat_text": "208 万热度",
+      "latest_heat_value": 2080000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "7_1797680018.884318",
+        "card_id": "Q_2117653478730490865",
+        "feed_specific": {
+          "answer_count": 21
+        },
+        "target": {
+          "title_area": {
+            "text": "如何评价 2027 考研英语一、英语二难度？你认为哪个部分最难？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/v2-a69c600b55ffd2b71b67baea7adbfe6c.jpg?source=57bbeac9"
+          },
+          "metrics_area": {
+            "text": "208 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117653478730490865"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMjMzMTEwMSDd+JjZBjAAODpAB3ITMjExNzY1MzQ3ODczMDQ5MDg2NXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 8,
+          "heat_text": "208 万热度",
+          "heat_value": 2080000
+        }
+      ]
+    },
+    {
+      "key": "Q_2095250067158463978",
+      "title": "给古代军队每人每天一瓶 550 毫升的矿泉水、一罐红牛、一桶泡面，三选一哪项能对军队的加成更大？",
+      "url": "https://www.zhihu.com/question/2095250067158463978",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 9,
+      "latest_rank": 9,
+      "latest_heat_text": "196 万热度",
+      "latest_heat_value": 1960000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "8_1797680018.884662",
+        "card_id": "Q_2095250067158463978",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 61
+        },
+        "target": {
+          "title_area": {
+            "text": "给古代军队每人每天一瓶 550 毫升的矿泉水、一罐红牛、一桶泡面，三选一哪项能对军队的加成更大？"
+          },
+          "excerpt_area": {
+            "text": "为传送性质，在原有基础上增加，不需要随身携带，全军选项统一 矿泉水瓶，红牛罐，泡面桶可以作为副产品可保留重复使用 泡面就是最常规的红烧牛肉面级的泡面"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/80/v2-583b847074099b392f65cfb0c84c8d18_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "196 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2095250067158463978"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMTY5NjU0NSCP99LWBjAAOFhACHITMjA5NTI1MDA2NzE1ODQ2Mzk3OHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 9,
+          "heat_text": "196 万热度",
+          "heat_value": 1960000
+        }
+      ]
+    },
+    {
+      "key": "Q_2113663642373837377",
+      "title": "为什么有些人存款已经有 50 万了，买一杯 20 元的奶茶还是要犹豫半天？",
+      "url": "https://www.zhihu.com/question/2113663642373837377",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 10,
+      "latest_rank": 10,
+      "latest_heat_text": "184 万热度",
+      "latest_heat_value": 1840000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "9_1797680018.885083",
+        "card_id": "Q_2113663642373837377",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 211
+        },
+        "target": {
+          "title_area": {
+            "text": "为什么有些人存款已经有 50 万了，买一杯 20 元的奶茶还是要犹豫半天？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-158dabfbdcbfe5a0806e3d4f2ff2971e.png"
+          },
+          "metrics_area": {
+            "text": "184 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2113663642373837377"
+          }
+        },
+        "attached_info": "CkoI1+aJh5iOqKEZEAMaCTEyMjIxNjk4MiCK8d7YBjAAOJ4CQAlyEzIxMTM2NjM2NDIzNzM4MzczNzd4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 10,
+          "heat_text": "184 万热度",
+          "heat_value": 1840000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117404292034343238",
+      "title": "如何评价 Gemini Helium(氦)？",
+      "url": "https://www.zhihu.com/question/2117404292034343238",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 11,
+      "latest_rank": 11,
+      "latest_heat_text": "175 万热度",
+      "latest_heat_value": 1750000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "10_1797680018.886642",
+        "card_id": "Q_2117404292034343238",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 79
+        },
+        "target": {
+          "title_area": {
+            "text": "如何评价 Gemini Helium(氦)？"
+          },
+          "excerpt_area": {
+            "text": "Google 于当地时间 2026 年 12 月 18 日 (周五) 发布了该模型, 取代先前发布的 Gemini 4 Hydrogen(氢). 这被认为是继 Argon(氩), Carbon(碳), Hydrogen(氢), Neon(氖) 后, Gemini 4 家族的第五位."
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/50/v2-da6c2bd0b12db884670f9caa15f21245_b.jpg"
+          },
+          "metrics_area": {
+            "text": "175 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117404292034343238"
+          }
+        },
+        "attached_info": "CkoI1+aJh5iOqKEZEAMaCTEyMjMyNTMyNiDKqJXZBjAAOOMBQApyEzIxMTc0MDQyOTIwMzQzNDMyMzh4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 11,
+          "heat_text": "175 万热度",
+          "heat_value": 1750000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116337123406123530",
+      "title": "Linus 怒批 Linux 纵容超长文件名，提议设文件名 1KB 上限，该方案落地难度有多大？",
+      "url": "https://www.zhihu.com/question/2116337123406123530",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 12,
+      "latest_rank": 12,
+      "latest_heat_text": "167 万热度",
+      "latest_heat_value": 1670000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "11_1797680018.887101",
+        "card_id": "Q_2116337123406123530",
+        "feed_specific": {
+          "answer_count": 34
+        },
+        "target": {
+          "title_area": {
+            "text": "Linus 怒批 Linux 纵容超长文件名，提议设文件名 1KB 上限，该方案落地难度有多大？"
+          },
+          "excerpt_area": {
+            "text": "CSDN 整理 | 郑丽媛 出品 | CSDN（ID：CSDNnews） 你有没有想过，一个文件名究竟能有多长？255 个字符？还是 1000 个字符？如果有人偏偏给文件起了一个长到离谱的名字，操作系统又该怎么办？ 最近，Linux 之父 Linus Torvalds 就被这样的问题引起了注意。 事情起因于一批针对 FUSE（用户空间文件系统）的 Linux 内核补丁。这些补丁原本只是为了修复目录列表中遇到超长文件名时的问题，没想到 Linus 在审查相关代码时，却提出了一个更直接的建议： Linux 应该在内核层面真正限制文件名和目录名的长度，没必要继续接受那些现实中几乎用不到的超长命名。 早就规定了 255 字节，为什么 Linux 还会遇到超长文件名？ 这次讨论的直接导火索，是 Linux 7.4-rc7 合并的一批 FUSE 修复补丁。 FUSE 是 Linux 中一种特殊的文件系统机制，全称为 Filesystem in Userspace，即用户空间文件系统。与传统文件系统主要在内核中实现不同，FUSE 允许开发者在用户空间编写文件系统程序，再通过内核提供的接口与系统交互。 这让开发者能更灵活地实现各种文件系统，例如一些远程存储、虚拟文件系统等。 而此次合并的补丁，主要涉及两个方面：一是调整 FUSE 的目录读取请求，让其能容纳最大的目录项；二是增加测试用例，专门检查目录中存在超长文件名时的读取情况。 也正是在处理这些特殊情况时，Linus 注意到了一个问题：Linux 内核似乎对文件名长度过于宽容了。其实 Linux 并不是没有相关规定，内核早已在 Linux/limits.h 中定义了： #define NAME_MAX 255 意思是，单个文件名或目录名组成部分（path component）的长度，通常以 255 字节为上限。 连文件名都要管了！linus 怒批 Linux 纵容「垃圾命名」：该设个 1kb 上限了"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-26cc5e959cf34b482965afedf5282ef6.png"
+          },
+          "metrics_area": {
+            "text": "167 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116337123406123530"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMjI5NDMyMyDp5IXZBjAAOGxAC3ITMjExNjMzNzEyMzQwNjEyMzUzMHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 12,
+          "heat_text": "167 万热度",
+          "heat_value": 1670000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117419187467559323",
+      "title": "如何评价 Anthropic 公司发布的编程语言 Rattle？",
+      "url": "https://www.zhihu.com/question/2117419187467559323",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 15,
+      "latest_rank": 15,
+      "latest_heat_text": "122 万热度",
+      "latest_heat_value": 1220000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "14_1797680018.889634",
+        "card_id": "Q_2117419187467559323",
+        "feed_specific": {
+          "answer_count": 101
+        },
+        "target": {
+          "title_area": {
+            "text": "如何评价 Anthropic 公司发布的编程语言 Rattle？"
+          },
+          "excerpt_area": {
+            "text": "如题 项目地址"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-f4f9ebf6c56c5cb811351d60c82b0dd0_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "122 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117419187467559323"
+          }
+        },
+        "attached_info": "CkoI1+aJh5iOqKEZEAMaCTEyMjMyNTU5NSCqxJXZBjAAONEEQA5yEzIxMTc0MTkxODc0Njc1NTkzMjN4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 15,
+          "heat_text": "122 万热度",
+          "heat_value": 1220000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116642261735949983",
+      "title": "为什么王力宏这种六边形战士都会在婚恋上翻车？",
+      "url": "https://www.zhihu.com/question/2116642261735949983",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 16,
+      "latest_rank": 16,
+      "latest_heat_text": "120 万热度",
+      "latest_heat_value": 1200000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "15_1797680018.890370",
+        "card_id": "Q_2116642261735949983",
+        "feed_specific": {
+          "answer_count": 57
+        },
+        "target": {
+          "title_area": {
+            "text": "为什么王力宏这种六边形战士都会在婚恋上翻车？"
+          },
+          "excerpt_area": {
+            "text": "这种六边形战士不应该可遇不可求，应该被更好的珍惜握住才对吧，为啥也会在男女关系婚恋上吃瘪？"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-389ab6f4d836fac56b1adc84e6368234_1440w.webp?source=7e7ef6e2&needBackground=1"
+          },
+          "metrics_area": {
+            "text": "120 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116642261735949983"
+          }
+        },
+        "attached_info": "CkoI1+aJh5iOqKEZEAMaCTEyMjMwMzQ3MSCYnYrZBjAAOJ0BQA9yEzIxMTY2NDIyNjE3MzU5NDk5ODN4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 16,
+          "heat_text": "120 万热度",
+          "heat_value": 1200000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116960411773882659",
+      "title": "小学生把「我重生了」写进作文，怎样看待这一现象？短剧对未成年人的生活可能有怎样的影响？",
+      "url": "https://www.zhihu.com/question/2116960411773882659",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 17,
+      "latest_rank": 17,
+      "latest_heat_text": "118 万热度",
+      "latest_heat_value": 1180000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "16_1797680018.890756",
+        "card_id": "Q_2116960411773882659",
+        "feed_specific": {
+          "answer_count": 23
+        },
+        "target": {
+          "title_area": {
+            "text": "小学生把「我重生了」写进作文，怎样看待这一现象？短剧对未成年人的生活可能有怎样的影响？"
+          },
+          "excerpt_area": {
+            "text": "「我重生了，重生在了我十八岁那年…」这不是网络小说的开头，而是眼下一些小学生作文的第一句。 当短剧以 8.51 亿用户、日均观看超 2 小时的规模席卷成人世界，它正沿着更隐蔽的路径渗入未成年人：有 10 岁学生趁监管空档通宵追更到凌晨五点，有 4 岁女童在 AI 短剧里被露骨台词冲击，如今还有印着「重生」「霸总」的纸质短剧「钻进」了小学生的书包。 凌晨五点，电脑才关。熬了一夜的，是个 10 岁的四年级小姑娘。那晚家里没人管，她顺着平台榜单一路往下刷，「逆袭少奶奶」这类爽文短剧，一部接一部。 小梁向记者讲述了妹妹的经历。妹妹从三年级开始接触短剧，家里对电子产品一直有管控，只在周末、节假日，或作业完成不错时才限量允许使用。平时她看短剧的频次并不高，可一次监管空档，就把这类短剧对未成年人的诱惑力暴露了出来。 「我是偶然发现妹妹偷偷看短剧的。那天晚上十二点，我催她睡觉，第二天查电脑使用记录才看到，屏幕一直开到清晨五点，她整整看了一整晚，当时我特别震惊。」小梁说。 广东一位家长向记者回忆，孩子在一旁刷视频时，他突然听到一句台词：「摸摸我的腹肌，你要不要男人。」核实后发现，这段内容来自一部 AI 短剧。这位家长说，平日里大多由老人帮忙照看孩子，哄孩子时常会把手机交给她，管控相对宽松。孩子常在抖音刷视频，平时多看动画片、益智内容，但算法偶尔也会推送短剧。到了周末，孩子有时一口气能刷两三个小时。家里也曾试过卸载软件、没收手机，但收效不大。小学生把「我重生了」写进作文，短剧正沿着更隐蔽的路径渗入未成年人"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/80/v2-27793d9a18aa5c0a4a2b0b8c78dd12ec_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "118 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116960411773882659"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMjMxMjY5OCDl7Y7ZBjAAOCdAEHITMjExNjk2MDQxMTc3Mzg4MjY1OXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 17,
+          "heat_text": "118 万热度",
+          "heat_value": 1180000
+        }
+      ]
+    },
+    {
+      "key": "Q_2115052613112813529",
+      "title": "为什么聊天时「反复追问细节」会让人不舒服？",
+      "url": "https://www.zhihu.com/question/2115052613112813529",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 18,
+      "latest_rank": 18,
+      "latest_heat_text": "113 万热度",
+      "latest_heat_value": 1130000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "17_1797680018.892765",
+        "card_id": "Q_2115052613112813529",
+        "feed_specific": {
+          "answer_count": 24
+        },
+        "target": {
+          "title_area": {
+            "text": "为什么聊天时「反复追问细节」会让人不舒服？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-a16ca76752ea882cb90a1c8e1ef5a133_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "113 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2115052613112813529"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMjI1NjgyOCCejPPYBjAAOE9AEXITMjExNTA1MjYxMzExMjgxMzUyOXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 18,
+          "heat_text": "113 万热度",
+          "heat_value": 1130000
+        }
+      ]
+    },
+    {
+      "key": "Q_2115451059653158350",
+      "title": "各位 gpt6.3Astra 用的顺手吗？",
+      "url": "https://www.zhihu.com/question/2115451059653158350",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 19,
+      "latest_rank": 19,
+      "latest_heat_text": "95 万热度",
+      "latest_heat_value": 950000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "18_1797680018.892983",
+        "card_id": "Q_2115451059653158350",
+        "feed_specific": {
+          "answer_count": 22
+        },
+        "target": {
+          "title_area": {
+            "text": "各位 gpt6.3Astra 用的顺手吗？"
+          },
+          "excerpt_area": {
+            "text": "昨天更新的 6.3 不知道各位用的怎么样 我目前唯一的直觉是额度确实很耐用了 为此有一个重置卡 过期都浪费了 目前具体的代码质量还需要对比 但直觉上的测试更加细腻了 (不知道是不是以前一直不敢开 ultra）"
+          },
+          "image_area": {
+            "url": "https://pic3.zhimg.com/50/v2-0be1db2dc45fb9db736fc62e32bf1118_b.jpg"
+          },
+          "metrics_area": {
+            "text": "95 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2115451059653158350"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMjI2NzM2MyCz8vjYBjAAOEBAEnITMjExNTQ1MTA1OTY1MzE1ODM1MHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 19,
+          "heat_text": "95 万热度",
+          "heat_value": 950000
+        }
+      ]
+    },
+    {
+      "key": "Q_2046140028510852985",
+      "title": "为什么寄生生物普遍都很丑？",
+      "url": "https://www.zhihu.com/question/2046140028510852985",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 20,
+      "latest_rank": 20,
+      "latest_heat_text": "88 万热度",
+      "latest_heat_value": 880000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "19_1797680018.893358",
+        "card_id": "Q_2046140028510852985",
+        "feed_specific": {
+          "answer_count": 32
+        },
+        "target": {
+          "title_area": {
+            "text": "为什么寄生生物普遍都很丑？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-87bc3e3155b272f4d933b1921c8345b9_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "88 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2046140028510852985"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTExOTgxODY4MiDGpIjRBjAAOFtAE3ITMjA0NjE0MDAyODUxMDg1Mjk4NXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 20,
+          "heat_text": "88 万热度",
+          "heat_value": 880000
+        }
+      ]
+    },
+    {
+      "key": "Q_453577141",
+      "title": "《武林外传》里的展护卫到底是不是太监？",
+      "url": "https://www.zhihu.com/question/453577141",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 21,
+      "latest_rank": 21,
+      "latest_heat_text": "81 万热度",
+      "latest_heat_value": 810000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "20_1797680018.893696",
+        "card_id": "Q_453577141",
+        "card_label": {
+          "type": "new",
+          "icon": "https://pic2.zhimg.com/80/v2-a4b0b52b561281109c51e4957cb20130_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-10ef6526c602e55a8c606e46aa0cc586_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 27
+        },
+        "target": {
+          "title_area": {
+            "text": "《武林外传》里的展护卫到底是不是太监？"
+          },
+          "excerpt_area": {
+            "text": "有没有可能，他其实是想拒绝无双，所以编了个谎言。"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/50/v2-91f1fa149b630f0981a8c336cf65bf74_b.jpg"
+          },
+          "metrics_area": {
+            "text": "81 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/453577141"
+          }
+        },
+        "attached_info": "Cj4I1+aJh5iOqKEZEAMaCDYzMDc0NDkxINiqu4MGMAA4PkAUcgk0NTM1NzcxNDF4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 21,
+          "heat_text": "81 万热度",
+          "heat_value": 810000
+        }
+      ]
+    },
+    {
+      "key": "Q_47593029",
+      "title": "法国大餐或者上档次的餐饮为什么都只有那么一点，能吃饱吗？",
+      "url": "https://www.zhihu.com/question/47593029",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 22,
+      "latest_rank": 22,
+      "latest_heat_text": "77 万热度",
+      "latest_heat_value": 770000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "21_1797680018.894331",
+        "card_id": "Q_47593029",
+        "feed_specific": {
+          "answer_count": 17
+        },
+        "target": {
+          "title_area": {
+            "text": "法国大餐或者上档次的餐饮为什么都只有那么一点，能吃饱吗？"
+          },
+          "excerpt_area": {
+            "text": "如题，或者说各大餐之中有哪些流程或礼仪规矩？咱们中式的大餐礼仪是啥？"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/80/v2-f790374a83bc89e2ae18d8b70c094450_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "77 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/47593029"
+          }
+        },
+        "attached_info": "Cj0I1+aJh5iOqKEZEAMaCDExMjUyMjUzIOvumLsFMAA4NkAVcgg0NzU5MzAyOXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 22,
+          "heat_text": "77 万热度",
+          "heat_value": 770000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116090977890977578",
+      "title": "为什么现在很多 90 后，00 后对领导缺乏敬畏之心？",
+      "url": "https://www.zhihu.com/question/2116090977890977578",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 23,
+      "latest_rank": 23,
+      "latest_heat_text": "74 万热度",
+      "latest_heat_value": 740000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "22_1797680018.894654",
+        "card_id": "Q_2116090977890977578",
+        "feed_specific": {
+          "answer_count": 92
+        },
+        "target": {
+          "title_area": {
+            "text": "为什么现在很多 90 后，00 后对领导缺乏敬畏之心？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-15c9885c2487fb2333d49b0005fa6ae6_qhd.jpg?source=57bbeac9"
+          },
+          "metrics_area": {
+            "text": "74 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116090977890977578"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMjI4MzA1NyCsmoLZBjAAOH9AFnITMjExNjA5MDk3Nzg5MDk3NzU3OHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 23,
+          "heat_text": "74 万热度",
+          "heat_value": 740000
+        }
+      ]
+    },
+    {
+      "key": "Q_531952426",
+      "title": "谭嗣同为什么非要求死?",
+      "url": "https://www.zhihu.com/question/531952426",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 24,
+      "latest_rank": 24,
+      "latest_heat_text": "74 万热度",
+      "latest_heat_value": 740000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "23_1797680018.894884",
+        "card_id": "Q_531952426",
+        "card_label": {
+          "type": "new",
+          "icon": "https://pic2.zhimg.com/80/v2-a4b0b52b561281109c51e4957cb20130_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-10ef6526c602e55a8c606e46aa0cc586_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 29
+        },
+        "target": {
+          "title_area": {
+            "text": "谭嗣同为什么非要求死?"
+          },
+          "excerpt_area": {
+            "text": "明明可以逃，明明有逃的机会，为什么要一心求死，留取有用之身，继续革命事业不可以么，"
+          },
+          "image_area": {
+            "url": ""
+          },
+          "metrics_area": {
+            "text": "74 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/531952426"
+          }
+        },
+        "attached_info": "Cj4I1+aJh5iOqKEZEAMaCDgwNDkzNTU0IK/34ZMGMAA4OEAXcgk1MzE5NTI0MjZ4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 24,
+          "heat_text": "74 万热度",
+          "heat_value": 740000
+        }
+      ]
+    },
+    {
+      "key": "Q_2112614278733873265",
+      "title": "硬件已经预装好了，座椅加热、部分智驾功能还要付费订阅，这种模式合理吗？",
+      "url": "https://www.zhihu.com/question/2112614278733873265",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 25,
+      "latest_rank": 25,
+      "latest_heat_text": "65 万热度",
+      "latest_heat_value": 650000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "24_1797680018.895296",
+        "card_id": "Q_2112614278733873265",
+        "feed_specific": {
+          "answer_count": 40
+        },
+        "target": {
+          "title_area": {
+            "text": "硬件已经预装好了，座椅加热、部分智驾功能还要付费订阅，这种模式合理吗？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pic4.zhimg.com/80/v2-9ed9189ba88f28d546396e9caf0ea65d_1440w.webp"
+          },
+          "metrics_area": {
+            "text": "65 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2112614278733873265"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMjE4NzE4OSC+zs/YBjAAODpAGHITMjExMjYxNDI3ODczMzg3MzI2NXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 25,
+          "heat_text": "65 万热度",
+          "heat_value": 650000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117381841929889363",
+      "title": "宗馥莉旗下新品牌「哈兜兜 」已投产，你看好吗？",
+      "url": "https://www.zhihu.com/question/2117381841929889363",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 26,
+      "latest_rank": 26,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "25_1797680018.895505",
+        "card_id": "Q_2117381841929889363",
+        "feed_specific": {
+          "answer_count": 78
+        },
+        "target": {
+          "title_area": {
+            "text": "宗馥莉旗下新品牌「哈兜兜 」已投产，你看好吗？"
+          },
+          "excerpt_area": {
+            "text": "宗馥莉为娃哈哈商标问题准备的「后手」，已经走下了生产线。 12 月 18 日，据界面新闻报道，记者了解到，宗馥莉控制的宏胜饮料集团已经生产出一款名为「哈兜兜」的饮料。 从界面新闻获得的产品图片来看，「哈兜兜」是一款常温营养酸奶饮品，瓶型与娃哈哈旗下的「爽歪歪」类似，由宏胜所控制的韶关恒枫饮料有限公司生产。目前，这款产品尚未在电商平台及商超渠道上市。 这也是宏胜筹划已久的新品牌首次露出产品真容。 宏胜明年销售目标超 300 亿元 计划使用「哈兜兜」「呦 yo 快线」等商标 12 月 10 日至 12 日，宏胜饮料集团在浙江杭州召开 2026 年度总结大会。11 日晚间，宏胜集团微信公众号发文称，宏胜集团召开 2026 年度总结表彰大会。从微信公众号披露的图片来看，宏胜集团董事长宗馥莉一头长发，身着紫色上衣，在现场为员工与供应商颁奖。 宏胜在会上提出 2027 年销售目标为 300 多亿元，并披露了 38 款现代渠道新品的推进进度，计划使用「哈兜兜」「呦 yo 快线」等商标。 中国商标网信息显示，上述两枚商标均已于 2025 年 10 月获准注册。其中，「哈兜兜」的申请人为杭州宏振投资有限公司，该公司由宏胜总裁宗馥莉 100% 持股；「呦 yo 快线」的申请人则为宏胜。 在公众号文章中，宏胜集团披露，高速水线、大包装水线项目如期落地。今年以来，多项产线新项目从图纸走向稳定运行，多品类、小批量、快切换的柔性生产能力逐步成为现实。 同时，宏胜集团还透露，新的一年，宏胜集团把重心放在三件体系之事上：一是夯实基本盘、做强增量，深化直营模式与终端建设，把资源向贡献度高、成长性好的区域和品类集中；二是推动「标准 + 数字 + 知识」三位一体管理升级，沉淀管理资产与运营规则；三是构建质量与成本协同的供应链体系，与核心供应商建立更稳定的协同关系。 不过，一名娃哈哈经销商并不看好「哈兜兜」之类的新品。他告诉界面新闻，产品品牌不被消费者认可，政策再好也不敢做。 娃哈哈大幅降薪 有员工到手月薪仅 8.61 元 就在宏胜为明年的新品上市做准备之际，已经停产一个多月的娃哈哈下沙基地，员工们正为上个月的工资奔波。 12 月 18 日，界面新闻从多个信源了解到，娃哈哈下沙基地一名员工拿到了 8.61 元的实发工资。该名员工的工资明细显示，发放月为 12 月，应发工资 2780 元，扣款合计 2771.39 元，本月实发工资为 8.61 元。 另有娃哈哈集团员工证实，12 月 17 日是娃哈哈下沙基地 11 月工资的发放日。上述员工为工伤员工，到手工资低至个位数的情况相对特殊，但也有不少员工的实发工资只有四五百元。 一名员工表示，集团从 10 月份开始普遍降薪，其中仍与娃哈哈集团签订劳动合同的员工受到的影响更大，下沙基地的降幅尤其明显。 12 月 18 日，该基地几十名员工冒雨前往基地负责人办公室讨薪，但未能得到有效解答。 作为参照，自 2026 年 1 月 1 日起，杭州市区月最低工资标准为 2660 元。上述员工的应发工资仅比当地最低工资标准高出 120 元，而这 120 元来自餐补。 在过去两年间，始终在商标等问题上与大股东杭州上城区文商旅投资控股集团有限公司（以下简称「上城文旅投」）无法达成长期共识，宗馥莉开始「腾笼换鸟」： 目前，「娃哈哈」系列商标仍归属于杭州娃哈哈集团有限公司，而宗馥莉控制的宏胜体系长期承担着娃哈哈产品的生产和销售业务。两者虽然在过去很长一段时间内保持着紧密的经营关系，但分属不同的法律主体，宏胜体系使用「娃哈哈」品牌开展生产经营，需要有相应的商标授权及合作安排。 2025 年 2 月，娃哈哈集团曾披露，387 件「娃哈哈」系列商标正在申请转让至杭州娃哈哈食品有限公司，但截至目前，相关转让仍未完成。 如今，商标授权也成了部分娃哈哈员工维权的切入点。 一名娃哈哈集团员工向界面新闻透露，「娃哈哈商标授权尚未谈妥，宏胜现在生产就可能属于违规生产，所以我们都在打电话给市场监督局举报这件事。」 2024 年下半年，娃哈哈部分员工被要求终止与娃哈哈集团的劳动合同，转而与宗馥莉控制的宏胜饮料集团签约。在这场持续了两年多的劳动关系调整中，员工原先享有的部分福利和持股分红权益也发生了变化。一名劳动合同仍保留在娃哈哈集团的员工表示，2024 年，自己拿到的分红只有往年的一半，2025 年分红直接取消，今年也不抱希望。「我们基地的集团合同工从原先的 40 多个减少到现在的 10 个。」他说。 与娃哈哈下沙基地的冷清形成对比的是，属于宏胜体系的海宁娃哈哈基地目前仍在开工生产。 但即便宏胜已经有了「哈兜兜」，它眼下的生意仍然离不开「娃哈哈」这块招牌。 值得注意的是，目前根据工商登记显示，娃哈哈集团的股权分为三部分：杭州上城区文商旅投资控股集团有限公司持有 46% 股份；宗馥莉持有 29.4% 股份，杭州娃哈哈集团有限公司基层工会联合委员会（职工持股会）持有 24.6% 股份。 2018 年在宗庆后的主持下，娃哈哈对员工进行了一次大规模的股权回购。员工股以 3 倍价格被职工持股会全部回购，转为「干股」，也就是不持有股份，但可继续享受这些股份的分红权益。娃哈哈的员工和外界都不清楚这一次股权回购后，职工持股会究竟还有没有员工，实际是什么情况。 对此，娃哈哈集团方面去年 8 月曾书面回复媒体称，"
+          },
+          "image_area": {
+            "url": "https://pic4.zhimg.com/v2-db390b8870c7d899e23592031fa4dc73_1440w.jpg"
+          },
+          "metrics_area": {
+            "text": "59 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117381841929889363"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMjMyNDc3MCDi/pTZBjAAOF1AGXITMjExNzM4MTg0MTkyOTg4OTM2M3gAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 26,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116079363766670821",
+      "title": "为什么人一定要运动？",
+      "url": "https://www.zhihu.com/question/2116079363766670821",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 27,
+      "latest_rank": 27,
+      "latest_heat_text": "58 万热度",
+      "latest_heat_value": 580000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "26_1797680018.901667",
+        "card_id": "Q_2116079363766670821",
+        "feed_specific": {
+          "answer_count": 27
+        },
+        "target": {
+          "title_area": {
+            "text": "为什么人一定要运动？"
+          },
+          "excerpt_area": {
+            "text": "人为什么要运动？不只是为了瘦，更是唤醒身体。气血流通，筋骨舒展，精力慢慢回升，身心才会安稳舒展。"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/50/v2-8853d71efde18920f175c1b897c86ef2_720w.jpg?source=1940ef5c"
+          },
+          "metrics_area": {
+            "text": "58 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116079363766670821"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMjI4Mjc5NyDbhILZBjAAOE9AGnITMjExNjA3OTM2Mzc2NjY3MDgyMXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 27,
+          "heat_text": "58 万热度",
+          "heat_value": 580000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117407727135756664",
+      "title": "抛开工资不谈，你上班是为了什么？",
+      "url": "https://www.zhihu.com/question/2117407727135756664",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 28,
+      "latest_rank": 28,
+      "latest_heat_text": "58 万热度",
+      "latest_heat_value": 580000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "27_1797680018.902105",
+        "card_id": "Q_2117407727135756664",
+        "feed_specific": {
+          "answer_count": 56
+        },
+        "target": {
+          "title_area": {
+            "text": "抛开工资不谈，你上班是为了什么？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/80/v2-781f9c77d175634e00510f63f0aba17b_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "58 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117407727135756664"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMjMyNTQyNCD9rpXZBjAAOElAG3ITMjExNzQwNzcyNzEzNTc1NjY2NHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 28,
+          "heat_text": "58 万热度",
+          "heat_value": 580000
+        }
+      ]
+    },
+    {
+      "key": "Q_2108548348428949460",
+      "title": "《凡人修仙传》动漫 205 集观众满意吗？",
+      "url": "https://www.zhihu.com/question/2108548348428949460",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 29,
+      "latest_rank": 29,
+      "latest_heat_text": "57 万热度",
+      "latest_heat_value": 570000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "28_1797680018.902532",
+        "card_id": "Q_2108548348428949460",
+        "feed_specific": {
+          "answer_count": 54
+        },
+        "target": {
+          "title_area": {
+            "text": "《凡人修仙传》动漫 205 集观众满意吗？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/50/v2-91af69b52accc0943d6e06f41ed7c3df_b.jpg"
+          },
+          "metrics_area": {
+            "text": "57 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2108548348428949460"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMjA2MzY1MCCNuZTYBjAAOEVAHHITMjEwODU0ODM0ODQyODk0OTQ2MHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 29,
+          "heat_text": "57 万热度",
+          "heat_value": 570000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116295283046999441",
+      "title": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？",
+      "url": "https://www.zhihu.com/question/2116295283046999441",
+      "first_seen": "2026-12-19 19:33:39 +0800",
+      "last_seen": "2026-12-19 19:33:39 +0800",
+      "first_rank": 30,
+      "latest_rank": 30,
+      "latest_heat_text": "56 万热度",
+      "latest_heat_value": 560000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "29_1797680018.902828",
+        "card_id": "Q_2116295283046999441",
+        "feed_specific": {
+          "answer_count": 14
+        },
+        "target": {
+          "title_area": {
+            "text": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？"
+          },
+          "excerpt_area": {
+            "text": "[视频]"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/80/v2-10fe4cf979e42717fd7a4a8ea99e9bfa_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "56 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116295283046999441"
+          }
+        },
+        "attached_info": "CkkI1+aJh5iOqKEZEAMaCTEyMjI5MzM4OCDyloXZBjAAOClAHXITMjExNjI5NTI4MzA0Njk5OTQ0MXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-19 19:33:39 +0800",
+          "rank": 30,
+          "heat_text": "56 万热度",
+          "heat_value": 560000
         }
       ]
     }
