@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21 22:24:18 +0800",
+  "generated_at": "2026-12-22 06:24:01 +0800",
   "totals": {
-    "day_count": 261,
-    "topic_record_count": 15690,
-    "unique_topic_count": 13155,
-    "history_point_count": 24060,
-    "v2_file_count": 136,
+    "day_count": 262,
+    "topic_record_count": 15720,
+    "unique_topic_count": 13167,
+    "history_point_count": 24090,
+    "v2_file_count": 137,
     "legacy_file_count": 125
   },
   "top_heat_points": [
@@ -2459,6 +2459,15 @@
       "history_point_count": 120,
       "top_topic_title": "哈尔滨病猪事件 60 人被采取刑事强制措施，后续将如何调查？涉事者面临哪些责任？",
       "top_topic_url": "https://www.zhihu.com/question/2118024555562399668"
+    },
+    {
+      "date": "2026-12-22",
+      "total_heat_value": 46900000,
+      "max_heat_value": 7250000,
+      "topic_count": 30,
+      "history_point_count": 30,
+      "top_topic_title": "DeepSeek 将向普通用户开放付费，按量计费、不必包月，如何看待此事？",
+      "top_topic_url": "https://www.zhihu.com/question/2118435357071091566"
     }
   ]
 }
