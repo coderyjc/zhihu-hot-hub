@@ -1,7 +1,7 @@
 {
   "version": 2,
   "scope": "global",
-  "updated_at": "2026-12-22 21:34:44 +0800",
+  "updated_at": "2026-12-23 04:41:57 +0800",
   "items": [
     {
       "key": "Q_2058959918087018226",
@@ -43453,18 +43453,18 @@
       "title": "为什么印度小吃摊的卫生看起来那么糟，很多国人去吃了闹肚子，可是印度人却不受影响？",
       "url": "https://www.zhihu.com/question/2060535612919363451",
       "first_seen": "2026-07-19 10:43:03 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 5,
-      "latest_rank": 9,
-      "latest_heat_text": "266 万热度",
-      "latest_heat_value": 2660000,
+      "latest_rank": 8,
+      "latest_heat_text": "172 万热度",
+      "latest_heat_value": 1720000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "8_1797946484.20252",
+        "id": "7_1797972117.636672",
         "card_id": "Q_2060535612919363451",
         "feed_specific": {
-          "answer_count": 403
+          "answer_count": 426
         },
         "target": {
           "title_area": {
@@ -43477,7 +43477,7 @@
             "url": "https://pic1.zhimg.com/80/v2-2268f25f8bd9db5af91e604ab9d06f88_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "266 万热度",
+            "text": "172 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -43492,7 +43492,7 @@
             "url": "https://www.zhihu.com/question/2060535612919363451"
           }
         },
-        "attached_info": "CkoInvv2h6vrwdI+EAMaCTEyMDQ2NTQyNyC14tnSBjAAOLgGQAhyEzIwNjA1MzU2MTI5MTkzNjM0NTF4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMDQ2NTQyNyC14tnSBjAAOIUHQAdyEzIwNjA1MzU2MTI5MTkzNjM0NTF4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -43524,6 +43524,12 @@
           "rank": 9,
           "heat_text": "266 万热度",
           "heat_value": 2660000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 8,
+          "heat_text": "172 万热度",
+          "heat_value": 1720000
         }
       ]
     },
@@ -596357,18 +596363,18 @@
       "title": "为什么现在越来越少宣传老师这个职业是「园丁」「蜡烛」了？",
       "url": "https://www.zhihu.com/question/2082119602633552920",
       "first_seen": "2026-12-21 12:13:59 +0800",
-      "last_seen": "2026-12-22 06:24:00 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 4,
-      "latest_rank": 26,
-      "latest_heat_text": "72 万热度",
-      "latest_heat_value": 720000,
+      "latest_rank": 28,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "25_1797891839.866130",
+        "id": "27_1797972117.656710",
         "card_id": "Q_2082119602633552920",
         "feed_specific": {
-          "answer_count": 521
+          "answer_count": 602
         },
         "target": {
           "title_area": {
@@ -596381,7 +596387,7 @@
             "url": "https://picx.zhimg.com/v2-87b972b568a972793b0b657a8b52a6cb.png"
           },
           "metrics_area": {
-            "text": "72 万热度",
+            "text": "59 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -596396,7 +596402,7 @@
             "url": "https://www.zhihu.com/question/2082119602633552920"
           }
         },
-        "attached_info": "CkoItf2mqvKf0qhOEAMaCTEyMTMwMjgyNSDd7ZPVBjAAOMEGQBlyEzIwODIxMTk2MDI2MzM1NTI5MjB4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMTMwMjgyNSDd7ZPVBjAAOL8HQBtyEzIwODIxMTk2MDI2MzM1NTI5MjB4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -596416,6 +596422,12 @@
           "rank": 26,
           "heat_text": "72 万热度",
           "heat_value": 720000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 28,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
         }
       ]
     },
@@ -598907,18 +598919,18 @@
       "title": "安卓厂商开始治理 App 内存占用，荣耀、 OPPO「公平运存机制」获中国信通院认证，能解决内存痛点吗？",
       "url": "https://www.zhihu.com/question/2116896762359308320",
       "first_seen": "2026-12-21 22:24:16 +0800",
-      "last_seen": "2026-12-22 06:24:00 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 23,
-      "latest_rank": 18,
-      "latest_heat_text": "91 万热度",
-      "latest_heat_value": 910000,
+      "latest_rank": 29,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "17_1797891839.861014",
+        "id": "28_1797972117.656982",
         "card_id": "Q_2116896762359308320",
         "feed_specific": {
-          "answer_count": 35
+          "answer_count": 56
         },
         "target": {
           "title_area": {
@@ -598931,7 +598943,7 @@
             "url": "https://pica.zhimg.com/80/v2-4f79d29fbd92be3d2bbcf3182895a353_720w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "91 万热度",
+            "text": "59 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -598946,7 +598958,7 @@
             "url": "https://www.zhihu.com/question/2116896762359308320"
           }
         },
-        "attached_info": "CkkItf2mqvKf0qhOEAMaCTEyMjMwOTM5OCCe943ZBjAAOFxAEXITMjExNjg5Njc2MjM1OTMwODMyMHgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjMwOTM5OCCe943ZBjAAOIQBQBxyEzIxMTY4OTY3NjIzNTkzMDgzMjB4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -598960,6 +598972,12 @@
           "rank": 18,
           "heat_text": "91 万热度",
           "heat_value": 910000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 29,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
         }
       ]
     },
@@ -599940,31 +599958,31 @@
       "title": "如何看待广东女孩黄嫒嫒上岸五线城市黑龙江鹤岗气象台工作？",
       "url": "https://www.zhihu.com/question/2118478785238648681",
       "first_seen": "2026-12-22 13:44:29 +0800",
-      "last_seen": "2026-12-22 13:44:29 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 1,
-      "latest_rank": 1,
-      "latest_heat_text": "1463 万热度",
-      "latest_heat_value": 14630000,
+      "latest_rank": 10,
+      "latest_heat_text": "144 万热度",
+      "latest_heat_value": 1440000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "0_1797918269.131415",
+        "id": "9_1797972117.638436",
         "card_id": "Q_2118478785238648681",
         "feed_specific": {
-          "answer_count": 414
+          "answer_count": 744
         },
         "target": {
           "title_area": {
             "text": "如何看待广东女孩黄嫒嫒上岸五线城市黑龙江鹤岗气象台工作？"
           },
           "excerpt_area": {
-            "text": "黄嫒嫒出生于 1998 年，老家在揭阳普宁。她毕业于广东海洋大学应用气象学专业，2022 年通过事业单位招考，来到鹤岗市气象台，成为一名气象预报员，至今已在这座北疆小城工作了四年。 谈起当初为什么选择鹤岗，她的回答简单而实在。当时，当地气象部门恰好招录与自己专业对口的岗位，她报名参试、成功入围，便收拾行囊，一路向北，奔赴千里之外的岗位。 家人的理解与支持，是她远行的底气。家中共有四个孩子，黄嫒嫒排行老三，上有一兄一姐，下有一个弟弟。父母十分开明，支持她到外面闯一闯、增长阅历，这份体谅让她能够安心在异乡立足、把心思放在本职工作上。 从温润潮湿的粤东，来到冬日漫长严寒的鹤岗，气候是她最初面对的一道难关。黄嫒嫒坦言，刚来时很不适应，北方刺骨的寒意让她一度难以习惯。日子一年年过去，四季轮转，她慢慢摸清了北疆的气候节奏，也渐渐融入了这里的生活。如今，她已能从容面对鹤岗漫长的寒冬，日复一日守在预报岗位上，研判天气、监测云雨雪霜，把每一次预警信息及时传递出去。 视频走红后，评论区里挤满了善意的调侃与真诚的祝愿。有人打趣：「厉害厉害，这南方土豆扛得住冻吗？」也有网友接话科普：「冷知识，南方人比北方人扛冻。」更多人感慨她的勇气：「为了一份工作跑了几千公里，也真拼！」"
+            "text": "黄嫒嫒出生于 1998 年，老家在揭阳普宁。她毕业于广东海洋大学应用气象学专业，2022 年通过事业单位招考，来到鹤岗市气象台，成为一名气象预报员，至今已在这座北疆小城工作了四年。 谈起当初为什么选择鹤岗，她的回答简单而实在。当时，当地气象部门恰好招录与自己专业对口的岗位，她报名参试、成功入围，便收拾行囊，一路向北，奔赴千里之外的岗位。 家人的理解与支持，是她远行的底气。家中共有四个孩子，黄嫒嫒排行老三，上有一兄一姐，下有一个弟弟。父母十分开明，支持她到外面闯一闯、增长阅历，这份体谅让她能够安心在异乡立足、把心思放在本职工作上。 从温润潮湿的粤东，来到冬日漫长严寒的鹤岗，气候是她最初面对的一道难关。黄嫒嫒坦言，刚来时很不适应，北方刺骨的寒意让她一度难以习惯。日子一年年过去，四季轮转，她慢慢摸清了北疆的气候节奏，也渐渐融入了这里的生活。如今，她已能从容面对鹤岗漫长的寒冬，日复一日守在预报岗位上，研判天气、监测云雨雪霜，把每一次预警信息及时传递出去。 视频走红后，评论区里挤满了善意的调侃与真诚的祝愿。有人打趣：「厉害厉害，这南方土豆扛得住冻吗？」也有网友接话科普：「冷知识，南方人比北方人扛冻。」更多人感慨她的勇气：「为了一份工作跑了几千公里，也真拼！」 黄嫒嫒（1998 年生），从广东揭阳考到黑龙江鹤岗，成为气象预报员 _ 工作 _ 潮汕 _ 网友黄嫒嫒（1998 年生），从广东揭阳考到黑龙江鹤岗，成为气象预报员"
           },
           "image_area": {
             "url": "https://picx.zhimg.com/v2-0381c826c91a17e4c4c27eeff2a2a381.png"
           },
           "metrics_area": {
-            "text": "1463 万热度",
+            "text": "144 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -599979,7 +599997,7 @@
             "url": "https://www.zhihu.com/question/2118478785238648681"
           }
         },
-        "attached_info": "CkoIobSH08fgq90xEAMaCTEyMjM1MzQ1OCD9+aTZBjAAOLAGQAByEzIxMTg0Nzg3ODUyMzg2NDg2ODF4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjM1MzQ1OCD9+aTZBjAAOLYNQAlyEzIxMTg0Nzg3ODUyMzg2NDg2ODF4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -599987,6 +600005,12 @@
           "rank": 1,
           "heat_text": "1463 万热度",
           "heat_value": 14630000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 10,
+          "heat_text": "144 万热度",
+          "heat_value": 1440000
         }
       ]
     },
@@ -600681,18 +600705,18 @@
       "title": "曝一汽车品牌方向盘加热功能仅提供两次试用机会，永久使用需要额外付费，是真的吗？这合理吗？",
       "url": "https://www.zhihu.com/question/2118421792759079598",
       "first_seen": "2026-12-22 13:44:29 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 15,
-      "latest_rank": 7,
-      "latest_heat_text": "283 万热度",
-      "latest_heat_value": 2830000,
+      "latest_rank": 20,
+      "latest_heat_text": "83 万热度",
+      "latest_heat_value": 830000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "6_1797946484.18847",
+        "id": "19_1797972117.649397",
         "card_id": "Q_2118421792759079598",
         "feed_specific": {
-          "answer_count": 129
+          "answer_count": 152
         },
         "target": {
           "title_area": {
@@ -600705,7 +600729,7 @@
             "url": "https://pic4.zhimg.com/v2-d0062841939c64d172b94dbab8251d05_1440w.png"
           },
           "metrics_area": {
-            "text": "283 万热度",
+            "text": "83 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -600720,7 +600744,7 @@
             "url": "https://www.zhihu.com/question/2118421792759079598"
           }
         },
-        "attached_info": "CkoInvv2h6vrwdI+EAMaCTEyMjM1MTg5OSDpj6TZBjAAOPcBQAZyEzIxMTg0MjE3OTI3NTkwNzk1OTh4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjM1MTg5OSDpj6TZBjAAOKsCQBNyEzIxMTg0MjE3OTI3NTkwNzk1OTh4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -600734,6 +600758,12 @@
           "rank": 7,
           "heat_text": "283 万热度",
           "heat_value": 2830000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 20,
+          "heat_text": "83 万热度",
+          "heat_value": 830000
         }
       ]
     },
@@ -601357,18 +601387,18 @@
       "title": "中国「大睡理论」走红海外科技圈，从投资自己的角度看，这个理论靠谱吗？",
       "url": "https://www.zhihu.com/question/2118650321845219351",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 1,
-      "latest_rank": 1,
-      "latest_heat_text": "1615 万热度",
-      "latest_heat_value": 16150000,
+      "latest_rank": 3,
+      "latest_heat_text": "417 万热度",
+      "latest_heat_value": 4170000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "0_1797946484.8332",
+        "id": "2_1797972117.628146",
         "card_id": "Q_2118650321845219351",
         "feed_specific": {
-          "answer_count": 273
+          "answer_count": 384
         },
         "target": {
           "title_area": {
@@ -601381,7 +601411,7 @@
             "url": "https://picx.zhimg.com/v2-c519532aa825466c40d581e529c8d932.png"
           },
           "metrics_area": {
-            "text": "1615 万热度",
+            "text": "417 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -601396,7 +601426,7 @@
             "url": "https://www.zhihu.com/question/2118650321845219351"
           }
         },
-        "attached_info": "CkoInvv2h6vrwdI+EAMaCTEyMjM1NTc1MSC/uafZBjAAOKsJQAByEzIxMTg2NTAzMjE4NDUyMTkzNTF4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjM1NTc1MSC/uafZBjAAOPMOQAJyEzIxMTg2NTAzMjE4NDUyMTkzNTF4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -601404,6 +601434,12 @@
           "rank": 1,
           "heat_text": "1615 万热度",
           "heat_value": 16150000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 3,
+          "heat_text": "417 万热度",
+          "heat_value": 4170000
         }
       ]
     },
@@ -601412,18 +601448,23 @@
       "title": "京东集团决定向追觅科技注资，如何看待双方的合作？京东入局能解决追觅面临的问题吗？",
       "url": "https://www.zhihu.com/question/2118691188056384048",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 2,
-      "latest_rank": 2,
-      "latest_heat_text": "1031 万热度",
-      "latest_heat_value": 10310000,
+      "latest_rank": 4,
+      "latest_heat_text": "313 万热度",
+      "latest_heat_value": 3130000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "1_1797946484.9774",
+        "id": "3_1797972117.629682",
         "card_id": "Q_2118691188056384048",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
         "feed_specific": {
-          "answer_count": 152
+          "answer_count": 235
         },
         "target": {
           "title_area": {
@@ -601436,7 +601477,7 @@
             "url": "https://picx.zhimg.com/v2-cedb9eac473dd55e237fa095ec0ece2a.png"
           },
           "metrics_area": {
-            "text": "1031 万热度",
+            "text": "313 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -601451,7 +601492,7 @@
             "url": "https://www.zhihu.com/question/2118691188056384048"
           }
         },
-        "attached_info": "CkoInvv2h6vrwdI+EAMaCTEyMjM1ODIyMiDOhajZBjAAOO0CQAFyEzIxMTg2OTExODgwNTYzODQwNDh4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjM1ODIyMiDOhajZBjAAOOoEQANyEzIxMTg2OTExODgwNTYzODQwNDh4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -601459,6 +601500,12 @@
           "rank": 2,
           "heat_text": "1031 万热度",
           "heat_value": 10310000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 4,
+          "heat_text": "313 万热度",
+          "heat_value": 3130000
         }
       ]
     },
@@ -601467,18 +601514,23 @@
       "title": "沈阳一影院飘出史诗级脚臭味，电影一度中场暂停全场寻大臭脚，脚臭真能这么严重吗？有没有可能是其他异味？",
       "url": "https://www.zhihu.com/question/2118725537506124944",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 3,
-      "latest_rank": 3,
-      "latest_heat_text": "519 万热度",
-      "latest_heat_value": 5190000,
+      "latest_rank": 1,
+      "latest_heat_text": "884 万热度",
+      "latest_heat_value": 8840000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "2_1797946484.12999",
+        "id": "0_1797972117.625254",
         "card_id": "Q_2118725537506124944",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
         "feed_specific": {
-          "answer_count": 66
+          "answer_count": 138
         },
         "target": {
           "title_area": {
@@ -601491,7 +601543,7 @@
             "url": "https://picx.zhimg.com/v2-db8242f0b66ba70abfb9b03d4c049b80.png"
           },
           "metrics_area": {
-            "text": "519 万热度",
+            "text": "884 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -601506,7 +601558,7 @@
             "url": "https://www.zhihu.com/question/2118725537506124944"
           }
         },
-        "attached_info": "CkoInvv2h6vrwdI+EAMaCTEyMjM1OTIyMSDMxajZBjAAOK4BQAJyEzIxMTg3MjU1Mzc1MDYxMjQ5NDR4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjM1OTIyMSDMxajZBjAAOIYDQAByEzIxMTg3MjU1Mzc1MDYxMjQ5NDR4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -601514,6 +601566,12 @@
           "rank": 3,
           "heat_text": "519 万热度",
           "heat_value": 5190000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 1,
+          "heat_text": "884 万热度",
+          "heat_value": 8840000
         }
       ]
     },
@@ -601522,18 +601580,18 @@
       "title": "浏阳一烟花厂爆炸致 38 人死事故调查报告公布，事故直接原因系作业人员违章操作，哪些信息值得关注？",
       "url": "https://www.zhihu.com/question/2118754013613253505",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 4,
-      "latest_rank": 4,
-      "latest_heat_text": "378 万热度",
-      "latest_heat_value": 3780000,
+      "latest_rank": 2,
+      "latest_heat_text": "641 万热度",
+      "latest_heat_value": 6410000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "3_1797946484.14098",
+        "id": "1_1797972117.626500",
         "card_id": "Q_2118754013613253505",
         "feed_specific": {
-          "answer_count": 41
+          "answer_count": 92
         },
         "target": {
           "title_area": {
@@ -601546,7 +601604,7 @@
             "url": "https://pic4.zhimg.com/50/v2-98df82cd78ae75907ac1452d08b3ddc1_b.jpg"
           },
           "metrics_area": {
-            "text": "378 万热度",
+            "text": "641 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -601561,7 +601619,7 @@
             "url": "https://www.zhihu.com/question/2118754013613253505"
           }
         },
-        "attached_info": "CkkInvv2h6vrwdI+EAMaCTEyMjM2MDc5NiDR+qjZBjAAOHVAA3ITMjExODc1NDAxMzYxMzI1MzUwNXgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjM2MDc5NiDR+qjZBjAAON4CQAFyEzIxMTg3NTQwMTM2MTMyNTM1MDV4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -601569,6 +601627,12 @@
           "rank": 4,
           "heat_text": "378 万热度",
           "heat_value": 3780000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 2,
+          "heat_text": "641 万热度",
+          "heat_value": 6410000
         }
       ]
     },
@@ -601577,18 +601641,23 @@
       "title": "如何看待比亚迪「西安号」4472 台新车运抵西班牙港口，卸货 6 天后遭遇风暴海浪侵袭起火受损严重？",
       "url": "https://www.zhihu.com/question/2118424947232093620",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 5,
-      "latest_rank": 5,
-      "latest_heat_text": "361 万热度",
-      "latest_heat_value": 3610000,
+      "latest_rank": 6,
+      "latest_heat_text": "246 万热度",
+      "latest_heat_value": 2460000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "4_1797946484.15953",
+        "id": "5_1797972117.633256",
         "card_id": "Q_2118424947232093620",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
         "feed_specific": {
-          "answer_count": 47
+          "answer_count": 78
         },
         "target": {
           "title_area": {
@@ -601601,7 +601670,7 @@
             "url": "https://picx.zhimg.com/80/v2-d468966e8dfb84f097e0a563e9237874_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "361 万热度",
+            "text": "246 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -601616,7 +601685,7 @@
             "url": "https://www.zhihu.com/question/2118424947232093620"
           }
         },
-        "attached_info": "CkoInvv2h6vrwdI+EAMaCTEyMjM1MjA1MyDZlaTZBjAAOJwBQARyEzIxMTg0MjQ5NDcyMzIwOTM2MjB4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjM1MjA1MyDZlaTZBjAAOIoCQAVyEzIxMTg0MjQ5NDcyMzIwOTM2MjB4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -601624,6 +601693,12 @@
           "rank": 5,
           "heat_text": "361 万热度",
           "heat_value": 3610000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 6,
+          "heat_text": "246 万热度",
+          "heat_value": 2460000
         }
       ]
     },
@@ -601632,15 +601707,15 @@
       "title": "西安庞大乐欣集团 41 名员工替公司贷款 5000 万，公司负责人失联后，员工被银行追债，这些债务该如何处理？",
       "url": "https://www.zhihu.com/question/2118660103784158077",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 6,
-      "latest_rank": 6,
-      "latest_heat_text": "318 万热度",
-      "latest_heat_value": 3180000,
+      "latest_rank": 11,
+      "latest_heat_text": "140 万热度",
+      "latest_heat_value": 1400000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "5_1797946484.18096",
+        "id": "10_1797972117.639641",
         "card_id": "Q_2118660103784158077",
         "card_label": {
           "type": "hot",
@@ -601648,7 +601723,7 @@
           "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
         },
         "feed_specific": {
-          "answer_count": 122
+          "answer_count": 161
         },
         "target": {
           "title_area": {
@@ -601661,7 +601736,7 @@
             "url": "https://picx.zhimg.com/v2-2a6996a8b65d77bee2550ff2d320e3a3.png"
           },
           "metrics_area": {
-            "text": "318 万热度",
+            "text": "140 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -601676,7 +601751,7 @@
             "url": "https://www.zhihu.com/question/2118660103784158077"
           }
         },
-        "attached_info": "CkoInvv2h6vrwdI+EAMaCTEyMjM1NjA4OCDby6fZBjAAOL0CQAVyEzIxMTg2NjAxMDM3ODQxNTgwNzd4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjM1NjA4OCDby6fZBjAAOOMDQApyEzIxMTg2NjAxMDM3ODQxNTgwNzd4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -601684,6 +601759,12 @@
           "rank": 6,
           "heat_text": "318 万热度",
           "heat_value": 3180000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 11,
+          "heat_text": "140 万热度",
+          "heat_value": 1400000
         }
       ]
     },
@@ -601692,18 +601773,23 @@
       "title": "如何看待许昕在直播中要找官方封网友号，并表示「被普通老百姓这么贬低」「上海队有几个成绩比我好的」？",
       "url": "https://www.zhihu.com/question/2118675376893456434",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 8,
-      "latest_rank": 8,
-      "latest_heat_text": "272 万热度",
-      "latest_heat_value": 2720000,
+      "latest_rank": 15,
+      "latest_heat_text": "107 万热度",
+      "latest_heat_value": 1070000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "7_1797946484.19696",
+        "id": "14_1797972117.644723",
         "card_id": "Q_2118675376893456434",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
         "feed_specific": {
-          "answer_count": 252
+          "answer_count": 321
         },
         "target": {
           "title_area": {
@@ -601716,7 +601802,7 @@
             "url": "https://pica.zhimg.com/v2-d25b7a06e363484076fc469fec3a8094.png"
           },
           "metrics_area": {
-            "text": "272 万热度",
+            "text": "107 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -601731,7 +601817,7 @@
             "url": "https://www.zhihu.com/question/2118675376893456434"
           }
         },
-        "attached_info": "CkoInvv2h6vrwdI+EAMaCTEyMjM1NzIwNSCU6KfZBjAAOKsDQAdyEzIxMTg2NzUzNzY4OTM0NTY0MzR4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjM1NzIwNSCU6KfZBjAAOLYEQA5yEzIxMTg2NzUzNzY4OTM0NTY0MzR4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -601739,6 +601825,12 @@
           "rank": 8,
           "heat_text": "272 万热度",
           "heat_value": 2720000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 15,
+          "heat_text": "107 万热度",
+          "heat_value": 1070000
         }
       ]
     },
@@ -601747,18 +601839,18 @@
       "title": "女子租房要求必须安静，入住第二天被鸟吵醒，起诉中介要求赔偿被法院驳回，如何从法律角度解读？",
       "url": "https://www.zhihu.com/question/2118403106509738491",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 10,
-      "latest_rank": 10,
-      "latest_heat_text": "260 万热度",
-      "latest_heat_value": 2600000,
+      "latest_rank": 17,
+      "latest_heat_text": "98 万热度",
+      "latest_heat_value": 980000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "9_1797946484.20557",
+        "id": "16_1797972117.646655",
         "card_id": "Q_2118403106509738491",
         "feed_specific": {
-          "answer_count": 50
+          "answer_count": 66
         },
         "target": {
           "title_area": {
@@ -601771,7 +601863,7 @@
             "url": "https://pic4.zhimg.com/50/v2-c8496334295459c6a59fe2116f4a9ff5_b.jpg"
           },
           "metrics_area": {
-            "text": "260 万热度",
+            "text": "98 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -601786,7 +601878,7 @@
             "url": "https://www.zhihu.com/question/2118403106509738491"
           }
         },
-        "attached_info": "CkkInvv2h6vrwdI+EAMaCTEyMjM1MTAyMCCC7aPZBjAAOFxACXITMjExODQwMzEwNjUwOTczODQ5MXgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjM1MTAyMCCC7aPZBjAAOJcBQBByEzIxMTg0MDMxMDY1MDk3Mzg0OTF4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -601794,6 +601886,12 @@
           "rank": 10,
           "heat_text": "260 万热度",
           "heat_value": 2600000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 17,
+          "heat_text": "98 万热度",
+          "heat_value": 980000
         }
       ]
     },
@@ -601802,18 +601900,18 @@
       "title": "内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动，以色列政局可能如何变动？",
       "url": "https://www.zhihu.com/question/2118284675613587222",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 11,
-      "latest_rank": 11,
-      "latest_heat_text": "228 万热度",
-      "latest_heat_value": 2280000,
+      "latest_rank": 14,
+      "latest_heat_text": "115 万热度",
+      "latest_heat_value": 1150000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "10_1797946484.21593",
+        "id": "13_1797972117.643700",
         "card_id": "Q_2118284675613587222",
         "feed_specific": {
-          "answer_count": 43
+          "answer_count": 56
         },
         "target": {
           "title_area": {
@@ -601826,7 +601924,7 @@
             "url": "https://pic1.zhimg.com/50/v2-9105bdb9a3da57422f8ee376c65c79c8_b.jpg"
           },
           "metrics_area": {
-            "text": "228 万热度",
+            "text": "115 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -601841,7 +601939,7 @@
             "url": "https://www.zhihu.com/question/2118284675613587222"
           }
         },
-        "attached_info": "CkkInvv2h6vrwdI+EAMaCTEyMjM0NTMyMSC2kKLZBjAAOHtACnITMjExODI4NDY3NTYxMzU4NzIyMngAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjM0NTMyMSC2kKLZBjAAOK4BQA1yEzIxMTgyODQ2NzU2MTM1ODcyMjJ4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -601849,6 +601947,12 @@
           "rank": 11,
           "heat_text": "228 万热度",
           "heat_value": 2280000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 14,
+          "heat_text": "115 万热度",
+          "heat_value": 1150000
         }
       ]
     },
@@ -601912,18 +602016,18 @@
       "title": "深圳一公立学校被曝要求教师统一着装、强制指定发型，不达标将通报，如何平衡校方管理与教师权益？",
       "url": "https://www.zhihu.com/question/2118637055458678140",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 13,
-      "latest_rank": 13,
-      "latest_heat_text": "128 万热度",
-      "latest_heat_value": 1280000,
+      "latest_rank": 12,
+      "latest_heat_text": "125 万热度",
+      "latest_heat_value": 1250000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "12_1797946484.22855",
+        "id": "11_1797972117.640784",
         "card_id": "Q_2118637055458678140",
         "feed_specific": {
-          "answer_count": 23
+          "answer_count": 69
         },
         "target": {
           "title_area": {
@@ -601936,7 +602040,7 @@
             "url": "https://picx.zhimg.com/v2-0fd520ee1fbb6539bd20e24fd551a93e.png"
           },
           "metrics_area": {
-            "text": "128 万热度",
+            "text": "125 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -601951,7 +602055,7 @@
             "url": "https://www.zhihu.com/question/2118637055458678140"
           }
         },
-        "attached_info": "CkkInvv2h6vrwdI+EAMaCTEyMjM1NTM2NiDkoKfZBjAAOCJADHITMjExODYzNzA1NTQ1ODY3ODE0MHgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjM1NTM2NiDkoKfZBjAAOIIBQAtyEzIxMTg2MzcwNTU0NTg2NzgxNDB4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -601959,6 +602063,12 @@
           "rank": 13,
           "heat_text": "128 万热度",
           "heat_value": 1280000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 12,
+          "heat_text": "125 万热度",
+          "heat_value": 1250000
         }
       ]
     },
@@ -601967,18 +602077,18 @@
       "title": "周雨在全锦赛中多次摔拍，被乒协以违反赛风赛纪处罚禁赛一年，对此你怎么看，量刑是否过于严厉？",
       "url": "https://www.zhihu.com/question/2118759437334795502",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 15,
-      "latest_rank": 15,
-      "latest_heat_text": "126 万热度",
-      "latest_heat_value": 1260000,
+      "latest_rank": 7,
+      "latest_heat_text": "175 万热度",
+      "latest_heat_value": 1750000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "14_1797946484.24179",
+        "id": "6_1797972117.635353",
         "card_id": "Q_2118759437334795502",
         "feed_specific": {
-          "answer_count": 29
+          "answer_count": 45
         },
         "target": {
           "title_area": {
@@ -601991,7 +602101,7 @@
             "url": "https://picx.zhimg.com/80/v2-41aa6aa277cb0e9feb00ba92c1811c01_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "126 万热度",
+            "text": "175 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -602006,7 +602116,7 @@
             "url": "https://www.zhihu.com/question/2118759437334795502"
           }
         },
-        "attached_info": "CkkInvv2h6vrwdI+EAMaCTEyMjM2MTI4NiDehKnZBjAAOCxADnITMjExODc1OTQzNzMzNDc5NTUwMngAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkkI4cqD/ZmY0rNgEAMaCTEyMjM2MTI4NiDehKnZBjAAOFpABnITMjExODc1OTQzNzMzNDc5NTUwMngAqgEJYmlsbGJvYXJk0gEA"
       },
       "history": [
         {
@@ -602014,6 +602124,12 @@
           "rank": 15,
           "heat_text": "126 万热度",
           "heat_value": 1260000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 7,
+          "heat_text": "175 万热度",
+          "heat_value": 1750000
         }
       ]
     },
@@ -602022,18 +602138,18 @@
       "title": "在 2026 年 12 月底，选 codex+ds flash 还是 dsh + ds flash？",
       "url": "https://www.zhihu.com/question/2117668594603578600",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 16,
-      "latest_rank": 16,
-      "latest_heat_text": "110 万热度",
-      "latest_heat_value": 1100000,
+      "latest_rank": 25,
+      "latest_heat_text": "70 万热度",
+      "latest_heat_value": 700000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "15_1797946484.24481",
+        "id": "24_1797972117.654470",
         "card_id": "Q_2117668594603578600",
         "feed_specific": {
-          "answer_count": 52
+          "answer_count": 68
         },
         "target": {
           "title_area": {
@@ -602046,7 +602162,7 @@
             "url": "https://pica.zhimg.com/v2-c011ac2b38ce6cf115b715ce838bb2d5.png"
           },
           "metrics_area": {
-            "text": "110 万热度",
+            "text": "70 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -602061,7 +602177,7 @@
             "url": "https://www.zhihu.com/question/2117668594603578600"
           }
         },
-        "attached_info": "CkoInvv2h6vrwdI+EAMaCTEyMjMzMTc5NiDxlJnZBjAAOIcBQA9yEzIxMTc2Njg1OTQ2MDM1Nzg2MDB4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjMzMTc5NiDxlJnZBjAAOOwBQBhyEzIxMTc2Njg1OTQ2MDM1Nzg2MDB4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -602069,6 +602185,12 @@
           "rank": 16,
           "heat_text": "110 万热度",
           "heat_value": 1100000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 25,
+          "heat_text": "70 万热度",
+          "heat_value": 700000
         }
       ]
     },
@@ -602077,18 +602199,18 @@
       "title": "博客园因滥发 170 万篇 AI 生成 GEO 软文被罚 100 万，这类信息污染该如何治理？",
       "url": "https://www.zhihu.com/question/2117893601418125503",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 17,
-      "latest_rank": 17,
-      "latest_heat_text": "106 万热度",
-      "latest_heat_value": 1060000,
+      "latest_rank": 13,
+      "latest_heat_text": "122 万热度",
+      "latest_heat_value": 1220000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "16_1797946484.24811",
+        "id": "12_1797972117.642250",
         "card_id": "Q_2117893601418125503",
         "feed_specific": {
-          "answer_count": 19
+          "answer_count": 35
         },
         "target": {
           "title_area": {
@@ -602101,7 +602223,7 @@
             "url": "https://picx.zhimg.com/v2-41e9b0fd3869491afebd7aa9b444f991.png"
           },
           "metrics_area": {
-            "text": "106 万热度",
+            "text": "122 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -602116,7 +602238,7 @@
             "url": "https://www.zhihu.com/question/2117893601418125503"
           }
         },
-        "attached_info": "CkkInvv2h6vrwdI+EAMaCTEyMjMzNTY5NiD/t5zZBjAAOC5AEHITMjExNzg5MzYwMTQxODEyNTUwM3gAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjMzNTY5NiD/t5zZBjAAOIQBQAxyEzIxMTc4OTM2MDE0MTgxMjU1MDN4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -602124,6 +602246,12 @@
           "rank": 17,
           "heat_text": "106 万热度",
           "heat_value": 1060000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 13,
+          "heat_text": "122 万热度",
+          "heat_value": 1220000
         }
       ]
     },
@@ -602132,18 +602260,18 @@
       "title": "苹果 Vision Pro 多个门店几个月卖不出一台，美国 99% 门店已无法到店取货，如何评价这一战略收缩？",
       "url": "https://www.zhihu.com/question/2116839731929665614",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 18,
-      "latest_rank": 18,
-      "latest_heat_text": "101 万热度",
-      "latest_heat_value": 1010000,
+      "latest_rank": 23,
+      "latest_heat_text": "76 万热度",
+      "latest_heat_value": 760000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "17_1797946484.25856",
+        "id": "22_1797972117.652159",
         "card_id": "Q_2116839731929665614",
         "feed_specific": {
-          "answer_count": 40
+          "answer_count": 51
         },
         "target": {
           "title_area": {
@@ -602156,7 +602284,7 @@
             "url": "https://pic1.zhimg.com/80/v2-f4f18125bf26f12626eb95cbb48371ed_720w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "101 万热度",
+            "text": "76 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -602171,7 +602299,7 @@
             "url": "https://www.zhihu.com/question/2116839731929665614"
           }
         },
-        "attached_info": "CkkInvv2h6vrwdI+EAMaCTEyMjMwNjUyOSCBjY3ZBjAAOFlAEXITMjExNjgzOTczMTkyOTY2NTYxNHgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjMwNjUyOSCBjY3ZBjAAOIEBQBZyEzIxMTY4Mzk3MzE5Mjk2NjU2MTR4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -602179,6 +602307,12 @@
           "rank": 18,
           "heat_text": "101 万热度",
           "heat_value": 1010000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 23,
+          "heat_text": "76 万热度",
+          "heat_value": 760000
         }
       ]
     },
@@ -602302,18 +602436,18 @@
       "title": "国宴为什么不能吃汤面？",
       "url": "https://www.zhihu.com/question/2039258144304583331",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 21,
-      "latest_rank": 21,
-      "latest_heat_text": "71 万热度",
-      "latest_heat_value": 710000,
+      "latest_rank": 19,
+      "latest_heat_text": "84 万热度",
+      "latest_heat_value": 840000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "20_1797946484.27326",
+        "id": "18_1797972117.648695",
         "card_id": "Q_2039258144304583331",
         "feed_specific": {
-          "answer_count": 564
+          "answer_count": 571
         },
         "target": {
           "title_area": {
@@ -602326,7 +602460,7 @@
             "url": "https://pica.zhimg.com/v2-3f09ede9a0a1fa678b52032e01751868.png"
           },
           "metrics_area": {
-            "text": "71 万热度",
+            "text": "84 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -602341,7 +602475,7 @@
             "url": "https://www.zhihu.com/question/2039258144304583331"
           }
         },
-        "attached_info": "CkoInvv2h6vrwdI+EAMaCTExOTUzNjk1MSCFkqTQBjAAOKsHQBRyEzIwMzkyNTgxNDQzMDQ1ODMzMzF4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTExOTUzNjk1MSCFkqTQBjAAONAHQBJyEzIwMzkyNTgxNDQzMDQ1ODMzMzF4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -602349,6 +602483,12 @@
           "rank": 21,
           "heat_text": "71 万热度",
           "heat_value": 710000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 19,
+          "heat_text": "84 万热度",
+          "heat_value": 840000
         }
       ]
     },
@@ -602532,23 +602672,18 @@
       "title": "装机确定要 32GB 内存，为以后升级到 64GB 留余地，该选单条 32GB 还是两条 16GB？",
       "url": "https://www.zhihu.com/question/2117783084733153530",
       "first_seen": "2026-12-22 21:34:44 +0800",
-      "last_seen": "2026-12-22 21:34:44 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
       "first_rank": 25,
-      "latest_rank": 25,
-      "latest_heat_text": "68 万热度",
-      "latest_heat_value": 680000,
+      "latest_rank": 22,
+      "latest_heat_text": "77 万热度",
+      "latest_heat_value": 770000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "24_1797946484.30414",
+        "id": "21_1797972117.651258",
         "card_id": "Q_2117783084733153530",
-        "card_label": {
-          "type": "new",
-          "icon": "https://pic2.zhimg.com/80/v2-a4b0b52b561281109c51e4957cb20130_1440w.png",
-          "night_icon": "https://pic3.zhimg.com/80/v2-10ef6526c602e55a8c606e46aa0cc586_1440w.png"
-        },
         "feed_specific": {
-          "answer_count": 22
+          "answer_count": 37
         },
         "target": {
           "title_area": {
@@ -602558,10 +602693,10 @@
             "text": "限定有空闲内存插槽、支持后续升级的台式机，目前用于办公和游戏，未来可能增加剪辑需求。单条 32GB 与两条 16GB，应该怎样衡量当前性能、以后加内存的兼容性和总成本？DDR4 、 DDR5 平台是否需要分别考虑？"
           },
           "image_area": {
-            "url": ""
+            "url": "https://pica.zhimg.com/v2-249fefe5599291719739c12413325fc9.png"
           },
           "metrics_area": {
-            "text": "68 万热度",
+            "text": "77 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -602576,7 +602711,7 @@
             "url": "https://www.zhihu.com/question/2117783084733153530"
           }
         },
-        "attached_info": "CkkInvv2h6vrwdI+EAMaCTEyMjMzNDk2MyCR6prZBjAAOB5AGHITMjExNzc4MzA4NDczMzE1MzUzMHgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkkI4cqD/ZmY0rNgEAMaCTEyMjMzNDk2MyCR6prZBjAAOE9AFXITMjExNzc4MzA4NDczMzE1MzUzMHgAqgEJYmlsbGJvYXJk0gEA"
       },
       "history": [
         {
@@ -602584,6 +602719,12 @@
           "rank": 25,
           "heat_text": "68 万热度",
           "heat_value": 680000
+        },
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 22,
+          "heat_text": "77 万热度",
+          "heat_value": 770000
         }
       ]
     },
@@ -602869,6 +603010,506 @@
           "rank": 30,
           "heat_text": "67 万热度",
           "heat_value": 670000
+        }
+      ]
+    },
+    {
+      "key": "Q_2115228937928307967",
+      "title": "美国 MATCH 法案对中芯国际的国内市场与产线稳定运行会构成什么实际影响？",
+      "url": "https://www.zhihu.com/question/2115228937928307967",
+      "first_seen": "2026-12-23 04:41:57 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
+      "first_rank": 5,
+      "latest_rank": 5,
+      "latest_heat_text": "248 万热度",
+      "latest_heat_value": 2480000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "4_1797972117.632282",
+        "card_id": "Q_2115228937928307967",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 58
+        },
+        "target": {
+          "title_area": {
+            "text": "美国 MATCH 法案对中芯国际的国内市场与产线稳定运行会构成什么实际影响？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": ""
+          },
+          "metrics_area": {
+            "text": "248 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2115228937928307967"
+          }
+        },
+        "attached_info": "CkoI4cqD/ZmY0rNgEAMaCTEyMjI2MjkzOCDV1PXYBjAAOKQBQARyEzIxMTUyMjg5Mzc5MjgzMDc5Njd4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 5,
+          "heat_text": "248 万热度",
+          "heat_value": 2480000
+        }
+      ]
+    },
+    {
+      "key": "Q_339405615",
+      "title": "你为什么喜欢一代蜘蛛侠（托比马奎尔）?",
+      "url": "https://www.zhihu.com/question/339405615",
+      "first_seen": "2026-12-23 04:41:57 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
+      "first_rank": 9,
+      "latest_rank": 9,
+      "latest_heat_text": "170 万热度",
+      "latest_heat_value": 1700000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "8_1797972117.637725",
+        "card_id": "Q_339405615",
+        "feed_specific": {
+          "answer_count": 113
+        },
+        "target": {
+          "title_area": {
+            "text": "你为什么喜欢一代蜘蛛侠（托比马奎尔）?"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/v2-198013c04ea14698502e96afc2ead47d.png"
+          },
+          "metrics_area": {
+            "text": "170 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/339405615"
+          }
+        },
+        "attached_info": "Cj8I4cqD/ZmY0rNgEAMaCDM3NzAwMzI2ILXfr+oFMAA4vgFACHIJMzM5NDA1NjE1eACqAQliaWxsYm9hcmTSAQA="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 9,
+          "heat_text": "170 万热度",
+          "heat_value": 1700000
+        }
+      ]
+    },
+    {
+      "key": "Q_2118649329435141534",
+      "title": "‌SpaceX 股票现已交到 920 万美国儿童手中‌，会形成卖压吗？",
+      "url": "https://www.zhihu.com/question/2118649329435141534",
+      "first_seen": "2026-12-23 04:41:57 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
+      "first_rank": 16,
+      "latest_rank": 16,
+      "latest_heat_text": "105 万热度",
+      "latest_heat_value": 1050000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "15_1797972117.645640",
+        "card_id": "Q_2118649329435141534",
+        "feed_specific": {
+          "answer_count": 16
+        },
+        "target": {
+          "title_area": {
+            "text": "‌SpaceX 股票现已交到 920 万美国儿童手中‌，会形成卖压吗？"
+          },
+          "excerpt_area": {
+            "text": "SpaceX 发布消息称，在我们「向每一位符合条件的美国儿童捐赠一股 SpaceX 股票」承诺下的首次分配中，SpaceX 现已将一股 A 类普通股存入截至 2026 年 12 月 17 日所有已认领的「特朗普账户」，共为‌920 万个账户‌提供资金。SpaceXCEO 埃隆·马斯克也做出了同样的捐赠，个人向上述每个账户额外捐出一股 SpaceX 股票。随着更多账户被认领，SpaceX 将追加捐赠。所有在‌2026 年 12 月 31 日‌及之前出生的儿童均有资格获得两股 SpaceX 股票，家庭可在‌2028 年 12 月‌前为子女认领账户。（财联社）‌SpaceX 股票现已交到 920 万美国儿童手中‌"
+          },
+          "image_area": {
+            "url": ""
+          },
+          "metrics_area": {
+            "text": "105 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2118649329435141534"
+          }
+        },
+        "attached_info": "CkkI4cqD/ZmY0rNgEAMaCTEyMjM1NTcyNSDSt6fZBjAAOBZAD3ITMjExODY0OTMyOTQzNTE0MTUzNHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 16,
+          "heat_text": "105 万热度",
+          "heat_value": 1050000
+        }
+      ]
+    },
+    {
+      "key": "Q_2118465902039545688",
+      "title": "流感季又到了，家里有老人和孩子，应该如何制定不同人群的防护策略？",
+      "url": "https://www.zhihu.com/question/2118465902039545688",
+      "first_seen": "2026-12-23 04:41:57 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
+      "first_rank": 18,
+      "latest_rank": 18,
+      "latest_heat_text": "87 万热度",
+      "latest_heat_value": 870000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "17_1797972117.647794",
+        "card_id": "Q_2118465902039545688",
+        "feed_specific": {
+          "answer_count": 26
+        },
+        "target": {
+          "title_area": {
+            "text": "流感季又到了，家里有老人和孩子，应该如何制定不同人群的防护策略？"
+          },
+          "excerpt_area": {
+            "text": "今年流感季又到了，对于上有老下有小的家庭来说，流感防护可不能一概而论。低龄儿童免疫系统尚未发育成熟，学龄儿童每天在学校、幼儿园等集体环境中活动，老人又需要警惕基础疾病带来的重症风险。 日常防护应该注意什么？如果家人已经密切接触了流感患者，还没出现症状时，应该如何科学应对？一旦感染，又该如何及时识别、合理用药，帮助不同年龄、不同健康状况的更好地应对流感？"
+          },
+          "image_area": {
+            "url": ""
+          },
+          "metrics_area": {
+            "text": "87 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2118465902039545688"
+          }
+        },
+        "attached_info": "CkkI4cqD/ZmY0rNgEAMaCTEyMjM1MzE3OCD+4aTZBjAAOD1AEXITMjExODQ2NTkwMjAzOTU0NTY4OHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 18,
+          "heat_text": "87 万热度",
+          "heat_value": 870000
+        }
+      ]
+    },
+    {
+      "key": "Q_1989269294417208596",
+      "title": "如何正确看待孩子的成绩？",
+      "url": "https://www.zhihu.com/question/1989269294417208596",
+      "first_seen": "2026-12-23 04:41:57 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
+      "first_rank": 21,
+      "latest_rank": 21,
+      "latest_heat_text": "80 万热度",
+      "latest_heat_value": 800000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "20_1797972117.650406",
+        "card_id": "Q_1989269294417208596",
+        "feed_specific": {
+          "answer_count": 33
+        },
+        "target": {
+          "title_area": {
+            "text": "如何正确看待孩子的成绩？"
+          },
+          "excerpt_area": {
+            "text": "在孩子上小学前，我就告诉自己做一个佛系的家长，但是当孩子上了小学后，当看到家校联系单上优秀的孩子中没有自家孩子时，真的很难受，怎么办？"
+          },
+          "image_area": {
+            "url": ""
+          },
+          "metrics_area": {
+            "text": "80 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/1989269294417208596"
+          }
+        },
+        "attached_info": "CkkI4cqD/ZmY0rNgEAMaCTExNzg5MzI5NiDG2szKBjAAOC9AFHITMTk4OTI2OTI5NDQxNzIwODU5NngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 21,
+          "heat_text": "80 万热度",
+          "heat_value": 800000
+        }
+      ]
+    },
+    {
+      "key": "Q_2118638205251670193",
+      "title": "鸣潮 4.0 版本开启，如何评价本次更新？",
+      "url": "https://www.zhihu.com/question/2118638205251670193",
+      "first_seen": "2026-12-23 04:41:57 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
+      "first_rank": 24,
+      "latest_rank": 24,
+      "latest_heat_text": "71 万热度",
+      "latest_heat_value": 710000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "23_1797972117.653101",
+        "card_id": "Q_2118638205251670193",
+        "feed_specific": {
+          "answer_count": 48
+        },
+        "target": {
+          "title_area": {
+            "text": "鸣潮 4.0 版本开启，如何评价本次更新？"
+          },
+          "excerpt_area": {
+            "text": "水军退退退！ 《鸣潮》4.0 版本「归于暮乡的旧痂」开启，如何评价本次版本更新？"
+          },
+          "image_area": {
+            "url": "https://pic3.zhimg.com/50/v2-38e57dde2ed640f49bfb1aaeba13fd82_b.jpg"
+          },
+          "metrics_area": {
+            "text": "71 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2118638205251670193"
+          }
+        },
+        "attached_info": "CkkI4cqD/ZmY0rNgEAMaCTEyMjM1NTQxNyD2oqfZBjAAOFhAF3ITMjExODYzODIwNTI1MTY3MDE5M3gAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 24,
+          "heat_text": "71 万热度",
+          "heat_value": 710000
+        }
+      ]
+    },
+    {
+      "key": "Q_1935533341643366829",
+      "title": "圆形的饺子皮除了包饺子还可以做什么？",
+      "url": "https://www.zhihu.com/question/1935533341643366829",
+      "first_seen": "2026-12-23 04:41:57 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
+      "first_rank": 26,
+      "latest_rank": 26,
+      "latest_heat_text": "66 万热度",
+      "latest_heat_value": 660000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "25_1797972117.654994",
+        "card_id": "Q_1935533341643366829",
+        "feed_specific": {
+          "answer_count": 27
+        },
+        "target": {
+          "title_area": {
+            "text": "圆形的饺子皮除了包饺子还可以做什么？"
+          },
+          "excerpt_area": {
+            "text": "买了一袋圆形的饺子皮，馅料包完了但是还剩很多饺子皮。 不想再继续拌馅料了，剩下的饺子皮还可以做什么？"
+          },
+          "image_area": {
+            "url": "https://pic4.zhimg.com/50/v2-ef9be7b415f06a8f42cfb2e1e3441061_b.jpg"
+          },
+          "metrics_area": {
+            "text": "66 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/1935533341643366829"
+          }
+        },
+        "attached_info": "CkkI4cqD/ZmY0rNgEAMaCTExNjA2NjY4OSDF377EBjAAOCFAGXITMTkzNTUzMzM0MTY0MzM2NjgyOXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 26,
+          "heat_text": "66 万热度",
+          "heat_value": 660000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117934553373356043",
+      "title": "《复仇者联盟 5：毁灭之日》几乎看不到普通平民，超级英雄的行动逻辑该怎么自洽？",
+      "url": "https://www.zhihu.com/question/2117934553373356043",
+      "first_seen": "2026-12-23 04:41:57 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
+      "first_rank": 27,
+      "latest_rank": 27,
+      "latest_heat_text": "63 万热度",
+      "latest_heat_value": 630000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "26_1797972117.655621",
+        "card_id": "Q_2117934553373356043",
+        "feed_specific": {
+          "answer_count": 20
+        },
+        "target": {
+          "title_area": {
+            "text": "《复仇者联盟 5：毁灭之日》几乎看不到普通平民，超级英雄的行动逻辑该怎么自洽？"
+          },
+          "excerpt_area": {
+            "text": "据外媒 GamesRadar+ 报道，近日有漫威粉丝发现，《复仇者联盟 5：毁灭之日》中存在一个相当诡异的细节，这种情况在漫威电影宇宙中还是头一回出现。 以下内容涉及《复仇者联盟 5：毁灭之日》的剧透，请谨慎阅读！ 有粉丝指出，影片中那些遭到毁灭的星球上几乎看不到任何普通人的身影，甚至连毁灭博士统治的拉脱维利亚也不例外。 考虑到多元宇宙碰撞带来的破坏，福斯版《X 战警》所在的宇宙以及托比·马奎尔版蜘蛛侠所在的宇宙人口锐减，倒也说得过去。然而，令人费解的是，这些地方竟然连一个平民、一名群演都看不到。 这也引出了一个颇为尴尬的问题：如果普通人早已全部丧生，那么超级英雄们究竟还在拯救谁？彼此吗？ 毁灭博士统治的拉脱维利亚同样显得空空荡荡，似乎整个国家除了毁灭博士本人和他那支阴森恐怖的军队外，再无其他人。纵观全片，观众能看到的普通民众基本就只有纳摩统治的塔洛坎王国居民，以及神奇四侠所在宇宙的居民。 目前，《复仇者联盟 5：毁灭之日》正在院线热映，续作《复仇者联盟 6：秘密战争》将于 2027 年 12 月 17 日上映。 复联 5 这一细节太诡异了！历史首次 漫威自己搞忘了?"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/50/v2-e0c295418539b9acb5283e73c755d017_b.jpg"
+          },
+          "metrics_area": {
+            "text": "63 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117934553373356043"
+          }
+        },
+        "attached_info": "CkkI4cqD/ZmY0rNgEAMaCTEyMjMzNjQ4MSCihJ3ZBjAAOCtAGnITMjExNzkzNDU1MzM3MzM1NjA0M3gAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 27,
+          "heat_text": "63 万热度",
+          "heat_value": 630000
+        }
+      ]
+    },
+    {
+      "key": "Q_2113317899406405869",
+      "title": "考完试后，你最想做的第一件事是什么？",
+      "url": "https://www.zhihu.com/question/2113317899406405869",
+      "first_seen": "2026-12-23 04:41:57 +0800",
+      "last_seen": "2026-12-23 04:41:57 +0800",
+      "first_rank": 30,
+      "latest_rank": 30,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "29_1797972117.657498",
+        "card_id": "Q_2113317899406405869",
+        "feed_specific": {
+          "answer_count": 23
+        },
+        "target": {
+          "title_area": {
+            "text": "考完试后，你最想做的第一件事是什么？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": ""
+          },
+          "metrics_area": {
+            "text": "59 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2113317899406405869"
+          }
+        },
+        "attached_info": "CkkI4cqD/ZmY0rNgEAMaCTEyMjIwNTMxMSCK7dnYBjAAOCJAHXITMjExMzMxNzg5OTQwNjQwNTg2OXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-23 04:41:57 +0800",
+          "rank": 30,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
         }
       ]
     }
