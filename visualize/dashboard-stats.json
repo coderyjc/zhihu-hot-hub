@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24 17:53:51 +0800",
+  "generated_at": "2026-12-25 02:21:44 +0800",
   "totals": {
-    "day_count": 264,
-    "topic_record_count": 15911,
-    "unique_topic_count": 13319,
-    "history_point_count": 24330,
-    "v2_file_count": 139,
+    "day_count": 265,
+    "topic_record_count": 15941,
+    "unique_topic_count": 13337,
+    "history_point_count": 24360,
+    "v2_file_count": 140,
     "legacy_file_count": 125
   },
   "top_heat_points": [
@@ -2486,6 +2486,15 @@
       "history_point_count": 90,
       "top_topic_title": "上海一大学生吐槽同学花 200 美金买 AI 会员一天做完 8 周作业，导致老师拉高评分标准，真的是 AI 的锅吗？",
       "top_topic_url": "https://www.zhihu.com/question/2119053101558785618"
+    },
+    {
+      "date": "2026-12-25",
+      "total_heat_value": 70420000,
+      "max_heat_value": 10560000,
+      "topic_count": 30,
+      "history_point_count": 30,
+      "top_topic_title": "如何评价孟加拉国官宣采购 20 架歼 -10？",
+      "top_topic_url": "https://www.zhihu.com/question/2119447316532876945"
     }
   ]
 }
