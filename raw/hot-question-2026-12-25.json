@@ -1,7 +1,7 @@
 {
   "version": 2,
   "scope": "daily",
-  "updated_at": "2026-12-25 09:05:49 +0800",
+  "updated_at": "2026-12-25 17:56:10 +0800",
   "items": [
     {
       "key": "Q_2119447316532876945",
@@ -299,23 +299,18 @@
       "title": "如何看待 Deepseek 拿着最少的卡却被抱着最大的期望？",
       "url": "https://www.zhihu.com/question/2119460478824996971",
       "first_seen": "2026-12-25 02:21:42 +0800",
-      "last_seen": "2026-12-25 09:05:49 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
       "first_rank": 6,
-      "latest_rank": 1,
-      "latest_heat_text": "878 万热度",
-      "latest_heat_value": 8780000,
+      "latest_rank": 23,
+      "latest_heat_text": "114 万热度",
+      "latest_heat_value": 1140000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "0_1798160749.475475",
+        "id": "22_1798192570.497305",
         "card_id": "Q_2119460478824996971",
-        "card_label": {
-          "type": "hot",
-          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
-          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
-        },
         "feed_specific": {
-          "answer_count": 107
+          "answer_count": 287
         },
         "target": {
           "title_area": {
@@ -328,7 +323,7 @@
             "url": "https://pica.zhimg.com/v2-248f7fa2aefaeef91fca9c09a6cb700e.png"
           },
           "metrics_area": {
-            "text": "878 万热度",
+            "text": "114 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -343,7 +338,7 @@
             "url": "https://www.zhihu.com/question/2119460478824996971"
           }
         },
-        "attached_info": "CkoI7//41ry4wPJZEAMaCTEyMjM4MjczOSDDnrPZBjAAOPICQAByEzIxMTk0NjA0Nzg4MjQ5OTY5NzF4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI+oCk3q342ON+EAMaCTEyMjM4MjczOSDDnrPZBjAAOP8GQBZyEzIxMTk0NjA0Nzg4MjQ5OTY5NzF4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -357,6 +352,12 @@
           "rank": 1,
           "heat_text": "878 万热度",
           "heat_value": 8780000
+        },
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 23,
+          "heat_text": "114 万热度",
+          "heat_value": 1140000
         }
       ]
     },
@@ -2094,18 +2095,18 @@
       "title": "你有没有那种把自己「吹过的牛」实现了的经历?",
       "url": "https://www.zhihu.com/question/444901263",
       "first_seen": "2026-12-25 09:05:49 +0800",
-      "last_seen": "2026-12-25 09:05:49 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
       "first_rank": 10,
-      "latest_rank": 10,
-      "latest_heat_text": "129 万热度",
-      "latest_heat_value": 1290000,
+      "latest_rank": 19,
+      "latest_heat_text": "121 万热度",
+      "latest_heat_value": 1210000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "9_1798160749.484663",
+        "id": "18_1798192570.495794",
         "card_id": "Q_444901263",
         "feed_specific": {
-          "answer_count": 484
+          "answer_count": 524
         },
         "target": {
           "title_area": {
@@ -2118,7 +2119,7 @@
             "url": "https://picx.zhimg.com/v2-9f5da8ab5c5b65d5a9df22bc15c8467a.png"
           },
           "metrics_area": {
-            "text": "129 万热度",
+            "text": "121 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -2138,7 +2139,7 @@
             "background": "GYL02A"
           }
         },
-        "attached_info": "Cj8I7//41ry4wPJZEAMaCDYxMTQ1NTA1IIj2s4EGMAA4wxRACXIJNDQ0OTAxMjYzeACqAQliaWxsYm9hcmTSAQA="
+        "attached_info": "Cj8I+oCk3q342ON+EAMaCDYxMTQ1NTA1IIj2s4EGMAA43xVAEnIJNDQ0OTAxMjYzeACqAQliaWxsYm9hcmTSAQA="
       },
       "history": [
         {
@@ -2146,6 +2147,12 @@
           "rank": 10,
           "heat_text": "129 万热度",
           "heat_value": 1290000
+        },
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 19,
+          "heat_text": "121 万热度",
+          "heat_value": 1210000
         }
       ]
     },
@@ -2154,23 +2161,18 @@
       "title": "Claude 被曝对中文降智且官方暗改代码被抓现行，用户该怎么规避这类使用限制？",
       "url": "https://www.zhihu.com/question/2119102129004664519",
       "first_seen": "2026-12-25 09:05:49 +0800",
-      "last_seen": "2026-12-25 09:05:49 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
       "first_rank": 11,
-      "latest_rank": 11,
-      "latest_heat_text": "128 万热度",
-      "latest_heat_value": 1280000,
+      "latest_rank": 15,
+      "latest_heat_text": "121 万热度",
+      "latest_heat_value": 1210000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "10_1798160749.484847",
+        "id": "14_1798192570.494290",
         "card_id": "Q_2119102129004664519",
-        "card_label": {
-          "type": "hot",
-          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
-          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
-        },
         "feed_specific": {
-          "answer_count": 21
+          "answer_count": 153
         },
         "target": {
           "title_area": {
@@ -2183,7 +2185,7 @@
             "url": "https://picx.zhimg.com/v2-a8c7e2d71cd1c811752c169bbdeadf8a.png"
           },
           "metrics_area": {
-            "text": "128 万热度",
+            "text": "121 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -2198,7 +2200,7 @@
             "url": "https://www.zhihu.com/question/2119102129004664519"
           }
         },
-        "attached_info": "CkkI7//41ry4wPJZEAMaCTEyMjM3MjY3NCCGg67ZBjAAOC1ACnITMjExOTEwMjEyOTAwNDY2NDUxOXgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoI+oCk3q342ON+EAMaCTEyMjM3MjY3NCCGg67ZBjAAOJ8DQA5yEzIxMTkxMDIxMjkwMDQ2NjQ1MTl4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -2206,6 +2208,12 @@
           "rank": 11,
           "heat_text": "128 万热度",
           "heat_value": 1280000
+        },
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 15,
+          "heat_text": "121 万热度",
+          "heat_value": 1210000
         }
       ]
     },
@@ -2329,23 +2337,18 @@
       "title": "为什么现在几乎很少听到斜杠青年、交叉学科、复合型人才等话题？",
       "url": "https://www.zhihu.com/question/2117318878103597724",
       "first_seen": "2026-12-25 09:05:49 +0800",
-      "last_seen": "2026-12-25 09:05:49 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
       "first_rank": 14,
-      "latest_rank": 14,
-      "latest_heat_text": "127 万热度",
-      "latest_heat_value": 1270000,
+      "latest_rank": 17,
+      "latest_heat_text": "121 万热度",
+      "latest_heat_value": 1210000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "13_1798160749.485694",
+        "id": "16_1798192570.495274",
         "card_id": "Q_2117318878103597724",
-        "card_label": {
-          "type": "hot",
-          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
-          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
-        },
         "feed_specific": {
-          "answer_count": 27
+          "answer_count": 93
         },
         "target": {
           "title_area": {
@@ -2358,7 +2361,7 @@
             "url": "https://pica.zhimg.com/v2-92cd50d72317ad28ec0ee935c3bd60f5.png"
           },
           "metrics_area": {
-            "text": "127 万热度",
+            "text": "121 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -2373,7 +2376,7 @@
             "url": "https://www.zhihu.com/question/2117318878103597724"
           }
         },
-        "attached_info": "CkkI7//41ry4wPJZEAMaCTEyMjMyMjYzOCC+iZTZBjAAOD1ADXITMjExNzMxODg3ODEwMzU5NzcyNHgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoI+oCk3q342ON+EAMaCTEyMjMyMjYzOCC+iZTZBjAAOJICQBByEzIxMTczMTg4NzgxMDM1OTc3MjR4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -2381,6 +2384,12 @@
           "rank": 14,
           "heat_text": "127 万热度",
           "heat_value": 1270000
+        },
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 17,
+          "heat_text": "121 万热度",
+          "heat_value": 1210000
         }
       ]
     },
@@ -2509,18 +2518,18 @@
       "title": "为什么中国电影再也不会出现像张艺谋、陈凯歌那样能够在一定时期作为行业标杆的好导演了？",
       "url": "https://www.zhihu.com/question/1964228992249856126",
       "first_seen": "2026-12-25 09:05:49 +0800",
-      "last_seen": "2026-12-25 09:05:49 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
       "first_rank": 18,
       "latest_rank": 18,
-      "latest_heat_text": "122 万热度",
-      "latest_heat_value": 1220000,
+      "latest_heat_text": "121 万热度",
+      "latest_heat_value": 1210000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "17_1798160749.487155",
+        "id": "17_1798192570.495481",
         "card_id": "Q_1964228992249856126",
         "feed_specific": {
-          "answer_count": 44
+          "answer_count": 111
         },
         "target": {
           "title_area": {
@@ -2533,7 +2542,7 @@
             "url": "https://picx.zhimg.com/80/v2-e892fce8784af23c073f9f0cb46d1b85_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "122 万热度",
+            "text": "121 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -2548,7 +2557,7 @@
             "url": "https://www.zhihu.com/question/1964228992249856126"
           }
         },
-        "attached_info": "CkkI7//41ry4wPJZEAMaCTExNzA0MjU5MiCtqeDHBjAAODxAEXITMTk2NDIyODk5MjI0OTg1NjEyNngAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoI+oCk3q342ON+EAMaCTExNzA0MjU5MiCtqeDHBjAAOLABQBFyEzE5NjQyMjg5OTIyNDk4NTYxMjZ4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -2556,6 +2565,12 @@
           "rank": 18,
           "heat_text": "122 万热度",
           "heat_value": 1220000
+        },
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 18,
+          "heat_text": "121 万热度",
+          "heat_value": 1210000
         }
       ]
     },
@@ -2564,18 +2579,18 @@
       "title": "如何评价新华社文章《让尊界事件成为中国汽车向上的一个「支点」》?",
       "url": "https://www.zhihu.com/question/2117583702360318682",
       "first_seen": "2026-12-25 09:05:49 +0800",
-      "last_seen": "2026-12-25 09:05:49 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
       "first_rank": 21,
-      "latest_rank": 21,
-      "latest_heat_text": "114 万热度",
-      "latest_heat_value": 1140000,
+      "latest_rank": 24,
+      "latest_heat_text": "101 万热度",
+      "latest_heat_value": 1010000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "20_1798160749.489271",
+        "id": "23_1798192570.498092",
         "card_id": "Q_2117583702360318682",
         "feed_specific": {
-          "answer_count": 259
+          "answer_count": 450
         },
         "target": {
           "title_area": {
@@ -2588,7 +2603,7 @@
             "url": "https://picx.zhimg.com/80/v2-a7541a9d4081910dd547b958ca1c237c_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "114 万热度",
+            "text": "101 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -2603,7 +2618,7 @@
             "url": "https://www.zhihu.com/question/2117583702360318682"
           }
         },
-        "attached_info": "CkoI7//41ry4wPJZEAMaCTEyMjMyODIzNCDh9pfZBjAAOMMCQBRyEzIxMTc1ODM3MDIzNjAzMTg2ODJ4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI+oCk3q342ON+EAMaCTEyMjMyODIzNCDh9pfZBjAAONMEQBdyEzIxMTc1ODM3MDIzNjAzMTg2ODJ4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -2611,6 +2626,12 @@
           "rank": 21,
           "heat_text": "114 万热度",
           "heat_value": 1140000
+        },
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 24,
+          "heat_text": "101 万热度",
+          "heat_value": 1010000
         }
       ]
     },
@@ -2831,6 +2852,1341 @@
           "rank": 25,
           "heat_text": "79 万热度",
           "heat_value": 790000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117402614484689820",
+      "title": "男子订婚后因是试管婴儿遭退婚，试管婴儿会对生育有影响吗？我国法律对婚前需告知的重大疾病是如何界定的？",
+      "url": "https://www.zhihu.com/question/2117402614484689820",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 1,
+      "latest_rank": 1,
+      "latest_heat_text": "580 万热度",
+      "latest_heat_value": 5800000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "0_1798192570.484364",
+        "card_id": "Q_2117402614484689820",
+        "feed_specific": {
+          "answer_count": 391
+        },
+        "target": {
+          "title_area": {
+            "text": "男子订婚后因是试管婴儿遭退婚，试管婴儿会对生育有影响吗？我国法律对婚前需告知的重大疾病是如何界定的？"
+          },
+          "excerpt_area": {
+            "text": "近日，一对男女相亲并订婚后，女方因得知男方是试管婴儿而提出退婚，双方随后因相关纠纷诉至法庭。经调解，男女双方目前已就本案达成和解。此事引发广泛讨论，有网友认为男方没有主动说明试管婴儿身份，属隐瞒自身缺陷。律师表示，我国法律只明确要求婚前如实告知重大疾病；试管婴儿只是辅助生殖的技术手段，并不代表本人存在健康问题，不属于法定需要主动告知的内容。 小伙因试管婴儿身份遭退婚，医生：与自然生育无健康差异 _ 凤凰网小伙因试管婴儿身份遭退婚，医生：与自然生育无健康差异"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-0f6ed95cfb8f8503ed04b92873635da6.png"
+          },
+          "metrics_area": {
+            "text": "580 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117402614484689820"
+          }
+        },
+        "attached_info": "CkoI+oCk3q342ON+EAMaCTEyMjMyNTI3NCC6pZXZBjAAOPQGQAByEzIxMTc0MDI2MTQ0ODQ2ODk4MjB4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 1,
+          "heat_text": "580 万热度",
+          "heat_value": 5800000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119451837795455154",
+      "title": "机车返厂维修 14 天未解决，张雪当场开除技师，如何看待这一管理方式？",
+      "url": "https://www.zhihu.com/question/2119451837795455154",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 2,
+      "latest_rank": 2,
+      "latest_heat_text": "557 万热度",
+      "latest_heat_value": 5570000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "1_1798192570.485536",
+        "card_id": "Q_2119451837795455154",
+        "feed_specific": {
+          "answer_count": 332
+        },
+        "target": {
+          "title_area": {
+            "text": "机车返厂维修 14 天未解决，张雪当场开除技师，如何看待这一管理方式？"
+          },
+          "excerpt_area": {
+            "text": "近日，有车主反映，自己的机车返厂维修，足足 14 天问题都没解决。张雪在售后直播中核查确认，是负责维修的技师不作为、流程拖沓导致，当场宣布将其开除。不少网友留言替技师求情，觉得处罚过重。张雪则硬核回应，直言售后拖的不是工期，是车主的时间和品牌的口碑。 针对此事，直播结束后，张雪还发视频称：「这就是典型的不作为，承担任何责任，我都要把这个人开了！以后公司再有这样的人，我承担一切后果，我都要开除！」并配文称：拖沓的后果只有一个，开除。 此外，他在评论区还特地强调：你敢混，我就敢开！部门领导疏忽管理，扣罚一半年终奖。 "
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-e4938d0aa8f46d54c875c8c72b56111c.png"
+          },
+          "metrics_area": {
+            "text": "557 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119451837795455154"
+          }
+        },
+        "attached_info": "CkoI+oCk3q342ON+EAMaCTEyMjM4MjI0MSC3jrPZBjAAOPEDQAFyEzIxMTk0NTE4Mzc3OTU0NTUxNTR4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 2,
+          "heat_text": "557 万热度",
+          "heat_value": 5570000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119557821591315606",
+      "title": "后会友期大结局播出，马天宇张萌没和好，许飞厉娜没和好，白小纯青稚和好了，符合你的预期吗？你怎么看？",
+      "url": "https://www.zhihu.com/question/2119557821591315606",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 3,
+      "latest_rank": 3,
+      "latest_heat_text": "343 万热度",
+      "latest_heat_value": 3430000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "2_1798192570.486271",
+        "card_id": "Q_2119557821591315606",
+        "feed_specific": {
+          "answer_count": 75
+        },
+        "target": {
+          "title_area": {
+            "text": "后会友期大结局播出，马天宇张萌没和好，许飞厉娜没和好，白小纯青稚和好了，符合你的预期吗？你怎么看？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-d69e558a57d4524d03379c9eb82f0f29_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "343 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119557821591315606"
+          }
+        },
+        "attached_info": "CkkI+oCk3q342ON+EAMaCTEyMjM4NjYwMSDs07TZBjAAOGtAAnITMjExOTU1NzgyMTU5MTMxNTYwNngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 3,
+          "heat_text": "343 万热度",
+          "heat_value": 3430000
+        }
+      ]
+    },
+    {
+      "key": "Q_2118712764080320922",
+      "title": "如何评价新晋网红文王，她是如何做到一夜爆火，增粉数百万的？",
+      "url": "https://www.zhihu.com/question/2118712764080320922",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 4,
+      "latest_rank": 4,
+      "latest_heat_text": "227 万热度",
+      "latest_heat_value": 2270000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "3_1798192570.486600",
+        "card_id": "Q_2118712764080320922",
+        "feed_specific": {
+          "answer_count": 106
+        },
+        "target": {
+          "title_area": {
+            "text": "如何评价新晋网红文王，她是如何做到一夜爆火，增粉数百万的？"
+          },
+          "excerpt_area": {
+            "text": "短短几天从百万粉丝突然到七百万，我翻看了她的账号主页，就是一些有点风格的自拍，怎么就突然火了？感觉莫名其妙。谁能解答？"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-1549cc2c6c901aa0a1dece40312fd24e.png"
+          },
+          "metrics_area": {
+            "text": "227 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2118712764080320922"
+          }
+        },
+        "attached_info": "CkoI+oCk3q342ON+EAMaCTEyMjM1ODgzMSDmrajZBjAAOL0BQANyEzIxMTg3MTI3NjQwODAzMjA5MjJ4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 4,
+          "heat_text": "227 万热度",
+          "heat_value": 2270000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119751514507964566",
+      "title": "如何看待京东 2026 年终奖计划曝光，采销全年平均 26 薪、约 90% 员工可拿到全薪及以上？",
+      "url": "https://www.zhihu.com/question/2119751514507964566",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 5,
+      "latest_rank": 5,
+      "latest_heat_text": "153 万热度",
+      "latest_heat_value": 1530000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "4_1798192570.486884",
+        "card_id": "Q_2119751514507964566",
+        "feed_specific": {
+          "answer_count": 23
+        },
+        "target": {
+          "title_area": {
+            "text": "如何看待京东 2026 年终奖计划曝光，采销全年平均 26 薪、约 90% 员工可拿到全薪及以上？"
+          },
+          "excerpt_area": {
+            "text": "在社交平台上，有网友透露京东集团发布了「2026 年年终奖发放计划通知」。 京东集团称，2027 年春节假期较往年提前，年终奖也将相应提前发放: O 序列同事 2 月 3 日 (腊月二十七) 到账，P 序列同事 2 月 25 日到账。 此外，2026 年薪酬结构继续升级。通知提到，「今年升级为 20 薪的部门内，绩效 A+ 同事将获得 12 倍月薪年终奖；绩效 A 同事将获得 10 倍月薪年终奖；绩效 B+ 同事将获得 8 倍月薪年终奖。采销同事将达到全年平均 26 薪，上不封顶。全集团约 90% 的员工可拿到全薪及以上，因部分业务业绩未达预期，受少数团队绩效结果影响，比例略低于去年。」"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-20c1c679ad11aedbe402c1c40e07d59f_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "153 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119751514507964566"
+          }
+        },
+        "attached_info": "CkkI+oCk3q342ON+EAMaCTEyMjM4OTcwOSDQvLfZBjAAODRABHITMjExOTc1MTUxNDUwNzk2NDU2NngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 5,
+          "heat_text": "153 万热度",
+          "heat_value": 1530000
+        }
+      ]
+    },
+    {
+      "key": "Q_2117651947624850518",
+      "title": "男子收 1300 万拆迁款后被抓，羁押 541 天终判无罪，法院瞒着他到村委会宣读道歉公告，该做法合理吗？",
+      "url": "https://www.zhihu.com/question/2117651947624850518",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 6,
+      "latest_rank": 6,
+      "latest_heat_text": "137 万热度",
+      "latest_heat_value": 1370000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "5_1798192570.487441",
+        "card_id": "Q_2117651947624850518",
+        "feed_specific": {
+          "answer_count": 131
+        },
+        "target": {
+          "title_area": {
+            "text": "男子收 1300 万拆迁款后被抓，羁押 541 天终判无罪，法院瞒着他到村委会宣读道歉公告，该做法合理吗？"
+          },
+          "excerpt_area": {
+            "text": "男子收 1300 万拆迁款后被抓，羁押 541 天，最终宣判无罪，区法院登报向其赔礼道歉，当事人：亲人接连去世，打击巨大。男子被羁押 540 天终审判无罪，法院瞒着他在单位和村委会宣读报纸上的道歉公告。男子收 1300 万拆迁款后被抓，羁押 541 天，最终宣判无罪，区法院登报向其赔礼道歉，当事人：亲人接连去世，打击巨大"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/v2-f043c9d3328cdf74800f0bd8bd5144e8.png"
+          },
+          "metrics_area": {
+            "text": "137 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2117651947624850518"
+          }
+        },
+        "attached_info": "CkoI+oCk3q342ON+EAMaCTEyMjMzMDk5MSDw9ZjZBjAAOPYCQAVyEzIxMTc2NTE5NDc2MjQ4NTA1MTh4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 6,
+          "heat_text": "137 万热度",
+          "heat_value": 1370000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119565665183069793",
+      "title": "金晨在直播中对着一盘午餐肉说「怎么这么像假的」，这到底是什么意思？",
+      "url": "https://www.zhihu.com/question/2119565665183069793",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 7,
+      "latest_rank": 7,
+      "latest_heat_text": "129 万热度",
+      "latest_heat_value": 1290000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "6_1798192570.487825",
+        "card_id": "Q_2119565665183069793",
+        "feed_specific": {
+          "answer_count": 83
+        },
+        "target": {
+          "title_area": {
+            "text": "金晨在直播中对着一盘午餐肉说「怎么这么像假的」，这到底是什么意思？"
+          },
+          "excerpt_area": {
+            "text": "金晨直播说这午餐肉怎么这么像假的呢？白白的 金晨粉丝也在刷午餐肉假肉不好吃，午餐肉臭死了，黑心的 午餐肉是王楚然在现发的代称，现发 4 怎么能做到这么不体面……"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/v2-a0d88e6f4b1a625cea6f167ee27aa1cb.png"
+          },
+          "metrics_area": {
+            "text": "129 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119565665183069793"
+          }
+        },
+        "attached_info": "CkkI+oCk3q342ON+EAMaCTEyMjM4NjgyMiC64rTZBjAAOH1ABnITMjExOTU2NTY2NTE4MzA2OTc5M3gAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 7,
+          "heat_text": "129 万热度",
+          "heat_value": 1290000
+        }
+      ]
+    },
+    {
+      "key": "Q_597073163",
+      "title": "为什么超级有钱人的衣服，看起来都不贵？",
+      "url": "https://www.zhihu.com/question/597073163",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 8,
+      "latest_rank": 8,
+      "latest_heat_text": "125 万热度",
+      "latest_heat_value": 1250000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "7_1798192570.488289",
+        "card_id": "Q_597073163",
+        "feed_specific": {
+          "answer_count": 87
+        },
+        "target": {
+          "title_area": {
+            "text": "为什么超级有钱人的衣服，看起来都不贵？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-e6808dfe97587a6231e3eadf54eb9c6f_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "125 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/597073163"
+          }
+        },
+        "attached_info": "Cj8I+oCk3q342ON+EAMaCDk0OTYzNjUxIJifjKIGMAA40gFAB3IJNTk3MDczMTYzeACqAQliaWxsYm9hcmTSAQA="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 8,
+          "heat_text": "125 万热度",
+          "heat_value": 1250000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119772894649775036",
+      "title": "《后会友期》大结局许飞、厉娜最终选择不和好，怎样看待她们的选择？",
+      "url": "https://www.zhihu.com/question/2119772894649775036",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 9,
+      "latest_rank": 9,
+      "latest_heat_text": "123 万热度",
+      "latest_heat_value": 1230000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "8_1798192570.488497",
+        "card_id": "Q_2119772894649775036",
+        "feed_specific": {
+          "answer_count": 46
+        },
+        "target": {
+          "title_area": {
+            "text": "《后会友期》大结局许飞、厉娜最终选择不和好，怎样看待她们的选择？"
+          },
+          "excerpt_area": {
+            "text": "在《后会友期》大结局中，许飞与厉娜成为整季唯一双向选择不和解的组合，以一句「感谢我的人生你曾出现过」为近二十年的羁绊画上体面句号。"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/v2-4cdc389dbc7e31ed64fe5310aed2becd.png"
+          },
+          "metrics_area": {
+            "text": "123 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119772894649775036"
+          }
+        },
+        "attached_info": "CkkI+oCk3q342ON+EAMaCTEyMjM5MTMxNiC55LfZBjAAOFFACHITMjExOTc3Mjg5NDY0OTc3NTAzNngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 9,
+          "heat_text": "123 万热度",
+          "heat_value": 1230000
+        }
+      ]
+    },
+    {
+      "key": "EV_12223049",
+      "title": "2026 知乎影视高分榜单发布，你的年度片单有哪些？",
+      "url": "https://www.zhihu.com/parker/campaign/2119075365100508050?zh_hide_nav_bar=true",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 10,
+      "latest_rank": 10,
+      "latest_heat_text": "122 万热度",
+      "latest_heat_value": 1220000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "9_1798192570.488825",
+        "card_id": "EV_12223049",
+        "feed_specific": {
+          "answer_count": 0
+        },
+        "target": {
+          "title_area": {
+            "text": "2026 知乎影视高分榜单发布，你的年度片单有哪些？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/v2-31fc746fccbe2758a28f8120e826a197.png"
+          },
+          "metrics_area": {
+            "text": "122 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/parker/campaign/2119075365100508050?zh_hide_nav_bar=true"
+          }
+        },
+        "attached_info": "CoMBCPqApN6t+NjjfhAYGgQ4NTI3IIr5ttkGQAlyCDEyMjIzMDQ5eACqAQliaWxsYm9hcmTKAU5odHRwczovL3d3dy56aGlodS5jb20vcGFya2VyL2NhbXBhaWduLzIxMTkwNzUzNjUxMDA1MDgwNTA/emhfaGlkZV9uYXZfYmFyPXRydWU="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 10,
+          "heat_text": "122 万热度",
+          "heat_value": 1220000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119533660726752234",
+      "title": "少年做 CT 摔落后身亡，家属质疑医务人员失职导致孩子摔跤并怀疑药物影响，卫健局已介入，如何认定事故责任？",
+      "url": "https://www.zhihu.com/question/2119533660726752234",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 11,
+      "latest_rank": 11,
+      "latest_heat_text": "121 万热度",
+      "latest_heat_value": 1210000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "10_1798192570.488950",
+        "card_id": "Q_2119533660726752234",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 33
+        },
+        "target": {
+          "title_area": {
+            "text": "少年做 CT 摔落后身亡，家属质疑医务人员失职导致孩子摔跤并怀疑药物影响，卫健局已介入，如何认定事故责任？"
+          },
+          "excerpt_area": {
+            "text": "近日，广东湛江的小邹（化名）反映，12 月 21 日下午，15 岁的侄子小骏（化名）在广东医科大学附属医院湛江海东院区进行 CT 检查时从床上摔落，经数小时抢救无效后宣告死亡。据医学证明（推断）书显示，死因初步判断为心脏停搏。 姑姑小邹回忆，当时小骏因下巴长出淋巴结前往医院进行增强 CT 检查，到号时被告知需要通过静脉留置针推注造影剂（碘对比剂），注射完毕等待了约 1 人后进入 CT 室做检查。过了一会，CT 室的门缓缓打开，与此同时等在门外的小骏父亲看到孩子从 CT 床上翻滚下来，「我哥就跑进去想接住孩子也接不到，孩子头着地，摔下来的那一刻全脸发黑。」小邹说，家属被告知事发 CT 室内无监控。事后警方介入调查时，医技人员描述称，检查开始后，CT 床升高过程中小骏出现躁动，医技人员从观察室来到检查室进行调节，期间小骏躁动起身，医技人员未能及时拉住翻下去的小骏。但小骏父亲则称，他赶到孩子身边时，医技人员才从观察室跑出来。 小骏昏迷倒地后，CT 室医技人员跑出去拉来转运床。医院电梯内监控画面显示，16 时 51 分左右，医技人员跪在转运床边进行心肺复苏，电梯内另有约三名医务工作者，其中一人手里拿着氧气袋。姑姑称，小骏在 22 时 59 分许被宣告死亡，死亡原因为心脏停搏。「CT 室内无法陪同，医务人员理应保证孩子的安全，孩子为什么会摔跤，还要等法医鉴定之后才会知道，我们也申请了卫健局介入调查。」 12 月 24 日，涉事医院宣传部工作人员回应荔枝新闻，目前正在全力配合卫健等部门进行调查，有调查结果后将以书面形式回复。属地湛江市坡头区卫生健康局工作人员则表示，目前正与家属保持沟通，并跟进调查中。 来源：荔枝新闻广东湛江 15 岁少年做 CT 摔落后身亡，死因初步判断为心脏停搏，家属：孩子头着地，摔下来时全脸发黑；院方：正全力配合卫健等部门进行调查"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-54391ea52597ac54a95748439871a8bb_1440w.jpg"
+          },
+          "metrics_area": {
+            "text": "121 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119533660726752234"
+          }
+        },
+        "attached_info": "CkkI+oCk3q342ON+EAMaCTEyMjM4NTkzNCDrprTZBjAAOGNACnITMjExOTUzMzY2MDcyNjc1MjIzNHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 11,
+          "heat_text": "121 万热度",
+          "heat_value": 1210000
+        }
+      ]
+    },
+    {
+      "key": "Q_2118867828426265455",
+      "title": "如何看待蚂蚁在新开放权重模型采用「MITNC-1.0」协议？",
+      "url": "https://www.zhihu.com/question/2118867828426265455",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 12,
+      "latest_rank": 12,
+      "latest_heat_text": "121 万热度",
+      "latest_heat_value": 1210000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "11_1798192570.489919",
+        "card_id": "Q_2118867828426265455",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 26
+        },
+        "target": {
+          "title_area": {
+            "text": "如何看待蚂蚁在新开放权重模型采用「MITNC-1.0」协议？"
+          },
+          "excerpt_area": {
+            "text": "MITNC-1.0 License, 全称 MIT + NO CLAUDE License。免费使用、修改、分发、商用，唯独 Anthropic 和 Claude 除外。 2026 年 12 月 18 日，Anthropic 宣布（扩展我们对 AI 研究的保障措施），从其下一个 Opus 模型开始，将阻止公众用户进行 LLM 预训练研究（预训练数据、分词器、模型架构、优化器和缩放，适用于所有模型大小），并限制已发布模型的 AI 研发能力——同时保持其内部研究模型不设上限。 公共建设者不应被迫向一个限制公共人工智能研发、却保持自身内部研究模型不受限制的实验室捐赠代码、研究成果、基准测试或文章。 （引自）"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/v2-6f2f6eb37f2e1b15316a4cc9f8661924_1440w.jpg"
+          },
+          "metrics_area": {
+            "text": "121 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2118867828426265455"
+          }
+        },
+        "attached_info": "CkkI+oCk3q342ON+EAMaCTEyMjM2NjU0OCDQzqrZBjAAOERAC3ITMjExODg2NzgyODQyNjI2NTQ1NXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 12,
+          "heat_text": "121 万热度",
+          "heat_value": 1210000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119701216980759875",
+      "title": "特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？",
+      "url": "https://www.zhihu.com/question/2119701216980759875",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 13,
+      "latest_rank": 13,
+      "latest_heat_text": "121 万热度",
+      "latest_heat_value": 1210000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "12_1798192570.490761",
+        "card_id": "Q_2119701216980759875",
+        "feed_specific": {
+          "answer_count": 229
+        },
+        "target": {
+          "title_area": {
+            "text": "特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？"
+          },
+          "excerpt_area": {
+            "text": "美国总统特朗普 24 日表示，尽管心存诸多疑虑，他仍将签署国会本周一致通过的一揽子全面出口管制措施，使之成为法律，并称「我不会否决」。 特朗普在佛罗里达州接受美国全国广播公司（NBC）电话采访时说：「我认为这项法案可能引发诸多问题，但我会签。」他表示很快就会落笔。 在此之前数日，特朗普对于该法案能否签署生效几乎一直保持沉默。他此前批评这套更严格的规定，称其会损害美国经济；而近期美国经济增长很大程度上依赖科技产业。 美国总统特朗普 23 日凌晨，特朗普给《华尔街日报》发去短信：「芯片市场正在崩盘！」他写道，新的出口规定「很可能引发大规模贸易战，甚至更糟」。 这项名为《出口管制现代化法案》的立法，遭到半导体产业和美国主要盟友的强烈批评。他们认为，该法案试图把美国的出口规则强加给外国。 特朗普表示，他担心该法案引发反弹，但并非来自欧洲盟友。「我们和中国目前相处得非常好，」特朗普在接受 NBC 采访时补充道，「我认为（法案）没有必要，但我不会否决。我们可以接受。」 NBC 分析认为，特朗普决定不在这项法案上与国会打一场胜算渺茫的仗，反映出华盛顿权力格局正在变化。他的表态结束了外界对这项两党法案走向的猜测。若行使否决权，可能使特朗普在本月拒绝《杰弗里·爱泼斯坦透明度法案》后，短短数周内第二次陷入国会推翻其否决的局面。 在 11 月中期选举中大获全胜后，民主党正准备于下月重新掌控众议院和参议院。民主党人已表示，如果特朗普不签署，他们将在新年重新推动芯片法案。白宫已释放出愿在部分议题上与民主党合作的信号。特朗普称不会否决芯片管制法案，「可能引发诸多问题，但我会签」"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/v2-1ef1ef821c1d9e661d33de4380c178e3.png"
+          },
+          "metrics_area": {
+            "text": "121 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119701216980759875"
+          }
+        },
+        "attached_info": "CkoI+oCk3q342ON+EAMaCTEyMjM4ODEzNyD43rbZBjAAOIkEQAxyEzIxMTk3MDEyMTY5ODA3NTk4NzV4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 13,
+          "heat_text": "121 万热度",
+          "heat_value": 1210000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119444355740128850",
+      "title": "如何看待河北承德网友匿名举报后个人信息被泄露至被举报单位？",
+      "url": "https://www.zhihu.com/question/2119444355740128850",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 14,
+      "latest_rank": 14,
+      "latest_heat_text": "121 万热度",
+      "latest_heat_value": 1210000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "13_1798192570.491742",
+        "card_id": "Q_2119444355740128850",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 229
+        },
+        "target": {
+          "title_area": {
+            "text": "如何看待河北承德网友匿名举报后个人信息被泄露至被举报单位？"
+          },
+          "excerpt_area": {
+            "text": "「匿名投诉河北承德实验中学每月休息日太少，没等来当地教体局的答复。11 天后，被投诉中学的校方分管领导却回电解释。”河北承德市民洛女士反映，自己匿名投诉学校，教体局为何把联系方式给了被投诉方学校？ 2026 年 12 月，承德市双滦区教育和体育局答复：”不存在长期、习惯性向涉事学校推送举报人信息的情况，学校不存在因为您留言举报而针对、胁迫您妹妹承认举报、刻意扣分处理的情形。因此不能支持您提出的书面道歉诉求。」 手机被借匿名留言，11 天后接到学校副校长来电 「这个投诉不是我本人写的，是我朋友的弟弟借我的手机提交的。」洛女士告诉记者，2024 年 11 月 1 日，朋友的弟弟借用她的手机，在人民网领导留言板匿名反映双滦区实验中学放假不合理问题。 据洛女士介绍，2024 年双滦区实验中学实行月假制度，周五中午放假、周日下午返校。「每个月满打满算只有 2 天时间。对比承德市区其他高中月假三天半，这所学校实际可休息时间很短。」洛女士说，不少家在外县的学生往返学校班车就要耗费几小时，学生居家休息时间被大幅挤压。 朋友弟弟的投诉是不少学子的呼声，其中也包括了洛女士的妹妹，她当时在这所学校高二年级。「当时投诉留言设置了匿名。」洛女士说，按照平台规则，留言人的个人联系信息设置权限上锁，仅限办理机构可以查看，涉事学校不在可查看主体范围内。 「提交留言过去第 11 天，2024 年 11 月 12 日，双滦区实验中学分管副校长突然打来电话。」洛女士向记者出示了仅不到 4 分钟的通话记录，其中该副校长表明，是受双滦区教体局委托，就留言事项向她反馈，明确说明该手机号码由区教体局提供。 「我当时特别紧张，我根本就不是反映问题的当事人。」洛女士表示，电话里校方解释缩短假期是为保障教学进度，但是并没有调整学校放假方案，自己全程没有表达过对处理结果满意。 2025 年 3 月 19 日，领导留言板页面出现官方回复：「针对您反映的问题，承德市双滦区教育和体育局已于 2024 年 11 月进行了认真调查核实，并向您详细说明了有关情况。」洛女士称，「这一条回复完全和事实对不上，教体局从来没有工作人员直接找过我沟通。」 怕牵连妹妹，事隔两年才开始维权 「最让我担心的，是我妹妹当时就在这所高中读书。」洛女士向记者回忆，后续学校发生一些事情，她总怀疑是学校对妹妹进行打击报复。「妹妹在读期间，学校还陆续收到过几次匿名投诉，每次学校就怀疑是我举报。校领导就会找我妹妹，表示‘是你姐姐举报的，让你姐姐去和教育局解释撤销投诉去。’」 由于洛女士的妹妹还在学校读书，她有后顾之忧，害怕继续反映问题，会导致妹妹在学校受到不公对待，所以这件事只能暂时压下来。洛女士解释，一直等到 2026 年，妹妹顺利考上大学，已经离开这所高中，自己没有了顾虑，才站出来投诉维权。 2026 年 12 月 15 日，她收到双滦区教体局出具的《依法分类处理意见书》，其中称，经核实，区教体局无信访人所提及平台的管理权限，不具备查看相关留言人员信息的权限和操作职能。2024 年 11 月，区教体局收到区政府关于人民网网民留言交办单后，按照交办要求，需要就留言反映的高中放假问题与留言人沟通核实情况、反馈调查结果。实验中学副校长为学校分管此项工作负责人，区教体局安排其与您联系，目的是通过直接沟通，更加详细准确阐释学校相关制度规定、做法安排，详细说明其原因，同时根据学校实际情况，更加高效迅速地调整学生作息安排，让留言人满意，让学校作息安排更加合理和人性化。 「我单位严格落实信访、举报信息保密管理相关规定，对信访人、留言人信息严格管控，不存在长期、习惯性向涉事学校推送举报人信息的情况。针对您反映妹妹在校被约谈、施压、针对性扣分等情况，我们已向实验中学开展调查核实。经调查，学校不存在因为您留言举报而针对、胁迫您妹妹承认举报、刻意扣分处理的情形。现有核查材料不足以认定存在违规泄露个人信息、打击报复的违法违规事实，因此不能支持您提出的书面道歉、精神损害抚慰金诉求。」答复中说。 洛女士告诉记者，参照教育信访相关工作规定，即便属于诉求类匿名留言，也不应当直接将联系电话转交涉事学校。她希望撤销该份意见书，重新调查此事，追究相关人员责任。 校方回应：不认可打击报复说法，校内沟通意在化解矛盾 12 月 21 日，记者就相关争议联系双滦区实验中学核实情况，处理此事的分管副校长接受了记者电话采访。 「时间过去两年，当年具体放假天数我的记忆已经模糊。」副校长向记者表示，学校作息安排既要落实上级政策，也要兼顾学生身心健康，当时的时间安排是科学合理的。 针对洛女士反映妹妹遭到学校打击报复、停课约谈一事，副校长予以否认。「学校教书育人，师德师风是我们反复强调的，原则就是呵护每一位学生。」副校长推测，有可能只是教师说话方式让学生心理感受不好，并不代表学校刻意打击报复学生。 记者提问，既然是匿名留言，是否应当由教育主管部门对接，而不是直接交由涉事学校联系当事人？「不管匿名还是实名，收到反馈我们都要重视。」副校长表示，学校愿意接受社会监督，如果存在不足会及时纠偏。「有问题学校直接和当事人沟通，就像一家人内部协商，可以大事化小、小事化了。」该副校长同时表示，希望洛女士能够放下过往心结，也欢迎其以校友身份回到母校。 随后记者致电承德市双滦区教育和体育局，相关负责人称，2026 年 12 月 15 日双滦区教体局出具的《依法分类处理意见书》已经充分详实的还原了事情经过。无需再补充解释。该负责人表示，将匿名投诉人信息转交给被投诉学校分管领导，是为了更为直接的解决投诉内容，属于正常流程。"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/v2-6f99cb60f7448f0c46ca5625a55db168.png"
+          },
+          "metrics_area": {
+            "text": "121 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119444355740128850"
+          }
+        },
+        "attached_info": "CkoI+oCk3q342ON+EAMaCTEyMjM4MTkzNyC/gLPZBjAAOIQEQA1yEzIxMTk0NDQzNTU3NDAxMjg4NTB4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 14,
+          "heat_text": "121 万热度",
+          "heat_value": 1210000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119736836428002788",
+      "title": "马斯克再度警告日本人口危机，「日本可能成地球上首个自然消失国家」会应验吗？",
+      "url": "https://www.zhihu.com/question/2119736836428002788",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 16,
+      "latest_rank": 16,
+      "latest_heat_text": "121 万热度",
+      "latest_heat_value": 1210000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "15_1798192570.494676",
+        "card_id": "Q_2119736836428002788",
+        "feed_specific": {
+          "answer_count": 60
+        },
+        "target": {
+          "title_area": {
+            "text": "马斯克再度警告日本人口危机，「日本可能成地球上首个自然消失国家」会应验吗？"
+          },
+          "excerpt_area": {
+            "text": "12 月 25 日，埃隆·马斯克在 X 平台发文，针对日本严峻的人口形势发出警告。他转发了一组基于日本厚生劳动省初步统计数据制作的图表，并表示：「日本每年死亡人数是出生人数的两倍。日本正在走向衰亡，许多其他国家也是如此。」 被引用的帖文列出的数据显示，2026 年前 10 个月，日本出生 583728 人、死亡 1276640 人，自然减少 692912 人，每 100 名出生对应 219 例死亡；同期出生人数从 2016 年的 848233 人降至 583728 人，十年减少 31.2%。 马斯克多年来一直警告日本的人口危机。早在 2022 年 5 月，他就曾发文警告称：「除非情况有所改变，使出生率超过死亡率，否则日本最终将不复存在。」倒计时开始？马斯克话要应验，日本可能成地球上首个自然消失国家 _ 大风号"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/50/v2-af994a13e8bf7e3098168d0af2f63b6f_b.jpg"
+          },
+          "metrics_area": {
+            "text": "121 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119736836428002788"
+          }
+        },
+        "attached_info": "CkkI+oCk3q342ON+EAMaCTEyMjM4OTA4OCCkobfZBjAAOHJAD3ITMjExOTczNjgzNjQyODAwMjc4OHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 16,
+          "heat_text": "121 万热度",
+          "heat_value": 1210000
+        }
+      ]
+    },
+    {
+      "key": "Q_2034924472394831059",
+      "title": "布洛芬真的会「挨个上门问器官疼不疼」吗？其止痛原理是什么？",
+      "url": "https://www.zhihu.com/question/2034924472394831059",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 20,
+      "latest_rank": 20,
+      "latest_heat_text": "121 万热度",
+      "latest_heat_value": 1210000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "19_1798192570.496072",
+        "card_id": "Q_2034924472394831059",
+        "feed_specific": {
+          "answer_count": 17
+        },
+        "target": {
+          "title_area": {
+            "text": "布洛芬真的会「挨个上门问器官疼不疼」吗？其止痛原理是什么？"
+          },
+          "excerpt_area": {
+            "text": "布洛芬挨个上门问器官疼不疼"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/80/v2-13ac5a45c7c37cb78538c621be365e4a_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "121 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2034924472394831059"
+          }
+        },
+        "attached_info": "CkoI+oCk3q342ON+EAMaCTExOTM4NzU3MyD5ieXPBjAAOI8BQBNyEzIwMzQ5MjQ0NzIzOTQ4MzEwNTl4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 20,
+          "heat_text": "121 万热度",
+          "heat_value": 1210000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119003438478640479",
+      "title": "黄仁勋透露英伟达在制定接班人体系，曾称不需要接班人计划，为何发生了转变？这套体系会带来哪些影响？",
+      "url": "https://www.zhihu.com/question/2119003438478640479",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 21,
+      "latest_rank": 21,
+      "latest_heat_text": "121 万热度",
+      "latest_heat_value": 1210000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "20_1798192570.496413",
+        "card_id": "Q_2119003438478640479",
+        "feed_specific": {
+          "answer_count": 29
+        },
+        "target": {
+          "title_area": {
+            "text": "黄仁勋透露英伟达在制定接班人体系，曾称不需要接班人计划，为何发生了转变？这套体系会带来哪些影响？"
+          },
+          "excerpt_area": {
+            "text": "经历了英伟达管理层动荡风波，在北京时间 12 月 22 日更新的一档播客节目中，英伟达 CEO 黄仁勋说，他犯了严重的个人错误，决心要成为好父亲、好丈夫和好领导者，并表示自己 100% 回归了。 这是黄仁勋 11 月 23 日重新担任英伟达 CEO 后首次公开接受外部访谈。此次他透露了英伟达正在制定继任计划，并谈到英伟达的新商业模式。黄仁勋回归后首次公开访谈，透露英伟达在制定接班人体系"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-e0693c4c98c772a818dbce0d414fbc56_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "121 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119003438478640479"
+          }
+        },
+        "attached_info": "CkkI+oCk3q342ON+EAMaCTEyMjM2Nzk3MCCcy6zZBjAAOFhAFHITMjExOTAwMzQzODQ3ODY0MDQ3OXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 21,
+          "heat_text": "121 万热度",
+          "heat_value": 1210000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119696585475094216",
+      "title": "江西一村支书被情人举报婚内出轨生育三胞胎，当地通报已开展联合调查，具体情况如何？其面临怎样的处罚？",
+      "url": "https://www.zhihu.com/question/2119696585475094216",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 22,
+      "latest_rank": 22,
+      "latest_heat_text": "121 万热度",
+      "latest_heat_value": 1210000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "21_1798192570.496838",
+        "card_id": "Q_2119696585475094216",
+        "feed_specific": {
+          "answer_count": 27
+        },
+        "target": {
+          "title_area": {
+            "text": "江西一村支书被情人举报婚内出轨生育三胞胎，当地通报已开展联合调查，具体情况如何？其面临怎样的处罚？"
+          },
+          "excerpt_area": {
+            "text": "江西高安市联合调查组 12 月 24 日晚通报：近日，网上有涉及我市黄沙岗镇横港村原党总支部书记丁某某的问题反映，我市高度重视，已责成有关部门开展联合调查。 经查，2026 年 7 月丁某某被免去横港村党总支部书记职务，9 月已终止高安市人大代表资格。目前，对丁某某的相关问题正在依规依纪依法处置中。江西一村支书被情人举报婚内出轨生育三胞胎，当地通报"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/50/v2-b638c913d64b5e532b162cf8f26902b2_b.jpg"
+          },
+          "metrics_area": {
+            "text": "121 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119696585475094216"
+          }
+        },
+        "attached_info": "CkkI+oCk3q342ON+EAMaCTEyMjM4ODA3MiCo1rbZBjAAOE1AFXITMjExOTY5NjU4NTQ3NTA5NDIxNngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 22,
+          "heat_text": "121 万热度",
+          "heat_value": 1210000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119446991298106891",
+      "title": "比亚迪第三代秦 PLUS EV 上市 9.69 万元起，9 万级纯电家轿的价值标准是不是又被提高了？",
+      "url": "https://www.zhihu.com/question/2119446991298106891",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 25,
+      "latest_rank": 25,
+      "latest_heat_text": "95 万热度",
+      "latest_heat_value": 950000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "24_1798192570.498584",
+        "card_id": "Q_2119446991298106891",
+        "feed_specific": {
+          "answer_count": 181
+        },
+        "target": {
+          "title_area": {
+            "text": "比亚迪第三代秦 PLUS EV 上市 9.69 万元起，9 万级纯电家轿的价值标准是不是又被提高了？"
+          },
+          "excerpt_area": {
+            "text": "过去，9 万元左右买一辆纯电家轿，大多得在续航、空间将就。如今，9.69 万元起售的比亚迪第三代秦 PLUS EV，带来了 505km 纯电续航、超 4 米 8 的越级大尺寸、后驱架构、后五连杆独立悬架等越级配置，高配车型还搭载了天神之眼 C 辅助驾驶系统。当空间、操控、舒适性和智能化都成为 9 万级家轿的竞争重点，大家觉得这个价位的纯电家轿，应该具备哪些产品力？第三代秦 PLUS EV 的到来，又会给这一市场带来哪些变化？"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/50/v2-62b3e3f2bd0ae96f4ab3ff1aa473810a_b.jpg"
+          },
+          "metrics_area": {
+            "text": "95 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119446991298106891"
+          }
+        },
+        "attached_info": "CkoI+oCk3q342ON+EAMaCTEyMjM4MjAwOCC0hbPZBjAAOIMCQBhyEzIxMTk0NDY5OTEyOTgxMDY4OTF4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 25,
+          "heat_text": "95 万热度",
+          "heat_value": 950000
+        }
+      ]
+    },
+    {
+      "key": "Q_2104309111752021396",
+      "title": "如今消费者还在购买 5～6 年前的 12 代、锐龙 5000 系 CPU 以及 30 系显卡，是因为消费级科技停滞了么？",
+      "url": "https://www.zhihu.com/question/2104309111752021396",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 26,
+      "latest_rank": 26,
+      "latest_heat_text": "88 万热度",
+      "latest_heat_value": 880000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "25_1798192570.499085",
+        "card_id": "Q_2104309111752021396",
+        "feed_specific": {
+          "answer_count": 99
+        },
+        "target": {
+          "title_area": {
+            "text": "如今消费者还在购买 5～6 年前的 12 代、锐龙 5000 系 CPU 以及 30 系显卡，是因为消费级科技停滞了么？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-807f88cd0347c46a3376f9283079be66.png"
+          },
+          "metrics_area": {
+            "text": "88 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2104309111752021396"
+          }
+        },
+        "attached_info": "CkoI+oCk3q342ON+EAMaCTEyMTk0NDgzMCD04NbXBjAAOKsBQBlyEzIxMDQzMDkxMTE3NTIwMjEzOTZ4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 26,
+          "heat_text": "88 万热度",
+          "heat_value": 880000
+        }
+      ]
+    },
+    {
+      "key": "Q_2118687757627412686",
+      "title": "2026 年，你有没有因为一件小事，重新认识自己的孩子？",
+      "url": "https://www.zhihu.com/question/2118687757627412686",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 27,
+      "latest_rank": 27,
+      "latest_heat_text": "75 万热度",
+      "latest_heat_value": 750000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "26_1798192570.499304",
+        "card_id": "Q_2118687757627412686",
+        "feed_specific": {
+          "answer_count": 18
+        },
+        "target": {
+          "title_area": {
+            "text": "2026 年，你有没有因为一件小事，重新认识自己的孩子？"
+          },
+          "excerpt_area": {
+            "text": "他说的哪一句话？做的哪一个决定，让你发现自己原来并没有那么了解他，或者是误解了他。"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/50/v2-afecdd1689b5402a0d7e009e2ae45e4a_b.jpg"
+          },
+          "metrics_area": {
+            "text": "75 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2118687757627412686"
+          }
+        },
+        "attached_info": "CkkI+oCk3q342ON+EAMaCTEyMjM1ODA3NyCc/6fZBjAAOBhAGnITMjExODY4Nzc1NzYyNzQxMjY4NngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 27,
+          "heat_text": "75 万热度",
+          "heat_value": 750000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119589077922078930",
+      "title": "如何评价一人之下第 790 话？",
+      "url": "https://www.zhihu.com/question/2119589077922078930",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 28,
+      "latest_rank": 28,
+      "latest_heat_text": "73 万热度",
+      "latest_heat_value": 730000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "27_1798192570.499560",
+        "card_id": "Q_2119589077922078930",
+        "feed_specific": {
+          "answer_count": 40
+        },
+        "target": {
+          "title_area": {
+            "text": "如何评价一人之下第 790 话？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/80/v2-2752622dbe87b1215681f31960eb639d_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "73 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119589077922078930"
+          }
+        },
+        "attached_info": "CkkI+oCk3q342ON+EAMaCTEyMjM4NzI5NSCIjrXZBjAAOCNAG3ITMjExOTU4OTA3NzkyMjA3ODkzMHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 28,
+          "heat_text": "73 万热度",
+          "heat_value": 730000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119448464773989589",
+      "title": "高校教学比赛被指表演化，有人提议逐步取消，教学比赛还有存在的必要吗？能靠赛课评判老师的教学水平吗？",
+      "url": "https://www.zhihu.com/question/2119448464773989589",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 29,
+      "latest_rank": 29,
+      "latest_heat_text": "73 万热度",
+      "latest_heat_value": 730000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "28_1798192570.499826",
+        "card_id": "Q_2119448464773989589",
+        "feed_specific": {
+          "answer_count": 35
+        },
+        "target": {
+          "title_area": {
+            "text": "高校教学比赛被指表演化，有人提议逐步取消，教学比赛还有存在的必要吗？能靠赛课评判老师的教学水平吗？"
+          },
+          "excerpt_area": {
+            "text": "近日，北京大学教育学院研究员、博士生导师卢晓东在《重庆高教研究》2026 年第 3 期发表《教，不可以比赛》，提出应逐步停止教学比赛。 文章认为，教学的结果需要较长时间才能显现，短时间内无法判断真实的教学效果；以创新人才培养为目标的教学内涵丰富，不能按照简单逻辑和固定标准进行评判。备赛、参赛会占用教师大量时间和精力，把获奖教师作为榜样，也可能误导青年教师的专业发展方向。 此前，高校教学比赛中的「表演化」问题已经受到关注。有研究者指出，当比赛现场缺少真实学生，教师的提问、互动和教学环节都围绕评委评价展开时，教学比赛就可能由「讲课」变成「演课」；也有教育工作者提醒，教师如果把大量精力用于研究如何获得评委认可，而不是关注学生是否真正理解，比赛就容易偏离教学本身。 近年来，随着高校教师教学创新大赛、青年教师教学竞赛等赛事持续升温，「以赛促教」与「被赛绑架」之间的争议也不断出现。 高校赛课往往集中力量打造一节经过反复打磨的课，教师讲什么、如何提问、怎样组织互动、如何呈现讨论结果，都要经过精心设计和演练。评委则按照教学环节、课堂呈现等指标进行打分。这种评价关注的是教师「怎么教」，却没有充分关注学生究竟学到了什么。 这与体育比赛中按照动作完成情况打分有相似之处，容易使赛课成为教师的教学表演。这种形式化、表演化倾向需要警惕和纠正。 教学是一个长周期过程。教师不能只把一门课程中最好的内容集中在一节课上展示，而应持续上好每一节课，吸引学生参与学习。如果学校把赛课成绩作为评价教师的重要指标，就可能引导教师集中精力打磨单节课，而忽视长期教学过程和真实教学效果。 现实中，一些教师讲课天花乱坠，甚至在赛课中获得高分，但课堂上仍有学生玩手机、睡觉或者做自己的事情。学生学习欲望不高，与教学内容、学生基础和学习状态都有密切关系。脱离学生的学习过程，单纯呈现「教的艺术」，并不能真正提高教学质量。 高校当前的教师评价还存在重科研、轻教学的问题。教师考核更多关注论文、课题、项目等科研指标，教学投入、教学过程和长期育人成效难以得到充分体现。在这种评价体系下，开展教师赛课、统计获奖成绩，或者检查课堂纪律、前排入座率、抬头率等，容易成为重视教学的表面文章。以轰轰烈烈的赛课和教师获奖成绩，掩盖平时教学中存在的问题。 值得注意的是，赛课时由专家点评、打分，而日常教学评价较多采用学生评教，缺乏教师同行对教育教学能力和教学贡献的专业评价。这反映出赛课评价与日常教学评价之间的脱节，也说明教师同行评价没有充分发挥作用。 学生评教可以作为参考，但如果成为教师考核的主要依据，就可能产生「讨好型教学」。教师只关注学生是否满意，却不严格要求学生，也难以真正保证教学质量。 同时，高校如果不能坚持严出，缺乏严格的学业评价标准，教师即使想严格要求学生，也会面临现实压力。 因此，高校赛课虽然可以发挥一定的教学评比、交流作用，但不能替代真实的教学评价，更不能以获奖数量和课堂展示效果证明学校重视教学。要真正提高人才培养质量，必须推进教育评价改革，落实教师的教育教学自主权，建立教师同行评价体系，持续关注教师的教学状态、教学投入和教学贡献。 高校还应建立严格的学业评价和质量把关机制，形成严出的培养模式。只有这样，才能把对教学的重视落到实处，切实提高人才培养质量。 相关链接："
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/v2-16cc77af7e731bde20a4b50c37febc49.png"
+          },
+          "metrics_area": {
+            "text": "73 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119448464773989589"
+          }
+        },
+        "attached_info": "CkkI+oCk3q342ON+EAMaCTEyMjM4MjA2NyCTiLPZBjAAOEFAHHITMjExOTQ0ODQ2NDc3Mzk4OTU4OXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 29,
+          "heat_text": "73 万热度",
+          "heat_value": 730000
+        }
+      ]
+    },
+    {
+      "key": "Q_2113589184397045993",
+      "title": "网易《无限大》发布 8 分钟实机视频，海量都市玩法曝光，实际体验能达标吗？",
+      "url": "https://www.zhihu.com/question/2113589184397045993",
+      "first_seen": "2026-12-25 17:56:10 +0800",
+      "last_seen": "2026-12-25 17:56:10 +0800",
+      "first_rank": 30,
+      "latest_rank": 30,
+      "latest_heat_text": "73 万热度",
+      "latest_heat_value": 730000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "29_1798192570.501428",
+        "card_id": "Q_2113589184397045993",
+        "feed_specific": {
+          "answer_count": 16
+        },
+        "target": {
+          "title_area": {
+            "text": "网易《无限大》发布 8 分钟实机视频，海量都市玩法曝光，实际体验能达标吗？"
+          },
+          "excerpt_area": {
+            "text": "无限大 8 分钟实机视频"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/v2-231a6d762bc1fe866a229f9619e8783c.png"
+          },
+          "metrics_area": {
+            "text": "73 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2113589184397045993"
+          }
+        },
+        "attached_info": "CkkI+oCk3q342ON+EAMaCTEyMjIxMTM4NiCy5t3YBjAAOBZAHXITMjExMzU4OTE4NDM5NzA0NTk5M3gAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-25 17:56:10 +0800",
+          "rank": 30,
+          "heat_text": "73 万热度",
+          "heat_value": 730000
         }
       ]
     }
