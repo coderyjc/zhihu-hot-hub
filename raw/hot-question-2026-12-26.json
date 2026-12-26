@@ -1,7 +1,7 @@
 {
   "version": 2,
   "scope": "daily",
-  "updated_at": "2026-12-26 08:56:18 +0800",
+  "updated_at": "2026-12-26 17:28:33 +0800",
   "items": [
     {
       "key": "Q_2119907334008992310",
@@ -494,18 +494,18 @@
       "title": "薛记红薯因韩国游客追捧突然走红，但国内消费者仍吐槽其价格偏高，为啥同一款产品在中韩消费者眼中评价不同？",
       "url": "https://www.zhihu.com/question/2119554293661562872",
       "first_seen": "2026-12-26 02:23:13 +0800",
-      "last_seen": "2026-12-26 08:56:18 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
       "first_rank": 9,
-      "latest_rank": 5,
-      "latest_heat_text": "119 万热度",
-      "latest_heat_value": 1190000,
+      "latest_rank": 16,
+      "latest_heat_text": "87 万热度",
+      "latest_heat_value": 870000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "4_1798246578.385600",
+        "id": "15_1798277311.549527",
         "card_id": "Q_2119554293661562872",
         "feed_specific": {
-          "answer_count": 80
+          "answer_count": 124
         },
         "target": {
           "title_area": {
@@ -518,7 +518,7 @@
             "url": "https://pica.zhimg.com/80/v2-c3d19bdcfbd24a9fecff21ea9d60ea22_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "119 万热度",
+            "text": "87 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -533,7 +533,7 @@
             "url": "https://www.zhihu.com/question/2119554293661562872"
           }
         },
-        "attached_info": "CkoI3Yy58OCkgbk7EAMaCTEyMjM4NjU0MiCjzbTZBjAAOKwBQARyEzIxMTk1NTQyOTM2NjE1NjI4NzJ4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI6ObU9ILkjrwNEAMaCTEyMjM4NjU0MiCjzbTZBjAAOPsBQA9yEzIxMTk1NTQyOTM2NjE1NjI4NzJ4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -547,6 +547,12 @@
           "rank": 5,
           "heat_text": "119 万热度",
           "heat_value": 1190000
+        },
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 16,
+          "heat_text": "87 万热度",
+          "heat_value": 870000
         }
       ]
     },
@@ -616,18 +622,18 @@
       "title": "假如能带着无限额度的 GPT 6.3 Astra 穿越回 2013 年，普通人能实现财富自由吗？",
       "url": "https://www.zhihu.com/question/2118108867225834407",
       "first_seen": "2026-12-26 02:23:13 +0800",
-      "last_seen": "2026-12-26 08:56:18 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
       "first_rank": 11,
       "latest_rank": 23,
-      "latest_heat_text": "69 万热度",
-      "latest_heat_value": 690000,
+      "latest_heat_text": "72 万热度",
+      "latest_heat_value": 720000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "22_1798246578.398101",
+        "id": "22_1798277311.561766",
         "card_id": "Q_2118108867225834407",
         "feed_specific": {
-          "answer_count": 129
+          "answer_count": 192
         },
         "target": {
           "title_area": {
@@ -640,7 +646,7 @@
             "url": "https://pic1.zhimg.com/v2-80d7b2f2b9c86ecf8d943cae025b6eaa.jpg?source=57bbeac9"
           },
           "metrics_area": {
-            "text": "69 万热度",
+            "text": "72 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -655,7 +661,7 @@
             "url": "https://www.zhihu.com/question/2118108867225834407"
           }
         },
-        "attached_info": "CkoI3Yy58OCkgbk7EAMaCTEyMjM0MzA2MyD6yJ/ZBjAAOJoCQBZyEzIxMTgxMDg4NjcyMjU4MzQ0MDd4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI6ObU9ILkjrwNEAMaCTEyMjM0MzA2MyD6yJ/ZBjAAOJYDQBZyEzIxMTgxMDg4NjcyMjU4MzQ0MDd4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -669,6 +675,12 @@
           "rank": 23,
           "heat_text": "69 万热度",
           "heat_value": 690000
+        },
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 23,
+          "heat_text": "72 万热度",
+          "heat_value": 720000
         }
       ]
     },
@@ -804,18 +816,18 @@
       "title": "为什么充电宝标称 10000mAh，却连一台 4500mAh 的手机都充不满两次？",
       "url": "https://www.zhihu.com/question/2027084210247147995",
       "first_seen": "2026-12-26 02:23:13 +0800",
-      "last_seen": "2026-12-26 08:56:18 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
       "first_rank": 14,
-      "latest_rank": 26,
-      "latest_heat_text": "62 万热度",
-      "latest_heat_value": 620000,
+      "latest_rank": 27,
+      "latest_heat_text": "57 万热度",
+      "latest_heat_value": 570000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "25_1798246578.399319",
+        "id": "26_1798277311.568349",
         "card_id": "Q_2027084210247147995",
         "feed_specific": {
-          "answer_count": 48
+          "answer_count": 71
         },
         "target": {
           "title_area": {
@@ -828,7 +840,7 @@
             "url": "https://pic1.zhimg.com/50/v2-0d12a87b58143e8fc5af1086bb03f282_b.jpg"
           },
           "metrics_area": {
-            "text": "62 万热度",
+            "text": "57 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -843,7 +855,7 @@
             "url": "https://www.zhihu.com/question/2027084210247147995"
           }
         },
-        "attached_info": "CkkI3Yy58OCkgbk7EAMaCTExOTEyODkzMiCp/vLOBjAAOHtAGXITMjAyNzA4NDIxMDI0NzE0Nzk5NXgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkoI6ObU9ILkjrwNEAMaCTExOTEyODkzMiCp/vLOBjAAOL4BQBpyEzIwMjcwODQyMTAyNDcxNDc5OTV4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -857,6 +869,12 @@
           "rank": 26,
           "heat_text": "62 万热度",
           "heat_value": 620000
+        },
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 27,
+          "heat_text": "57 万热度",
+          "heat_value": 570000
         }
       ]
     },
@@ -1781,15 +1799,15 @@
       "title": "SpaceX 一员工病痛中轻生，其家属称其每周工作 80 小时无时间接受治疗，哪些信息值得关注？",
       "url": "https://www.zhihu.com/question/2119833953964253442",
       "first_seen": "2026-12-26 08:56:18 +0800",
-      "last_seen": "2026-12-26 08:56:18 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
       "first_rank": 3,
-      "latest_rank": 3,
-      "latest_heat_text": "200 万热度",
-      "latest_heat_value": 2000000,
+      "latest_rank": 1,
+      "latest_heat_text": "1146 万热度",
+      "latest_heat_value": 11460000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "2_1798246578.383573",
+        "id": "0_1798277311.531683",
         "card_id": "Q_2119833953964253442",
         "card_label": {
           "type": "hot",
@@ -1797,7 +1815,7 @@
           "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
         },
         "feed_specific": {
-          "answer_count": 74
+          "answer_count": 499
         },
         "target": {
           "title_area": {
@@ -1810,7 +1828,7 @@
             "url": "https://pica.zhimg.com/80/v2-436a19140414adb494fe88c549d08e7c_1440w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "200 万热度",
+            "text": "1146 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -1825,7 +1843,7 @@
             "url": "https://www.zhihu.com/question/2119833953964253442"
           }
         },
-        "attached_info": "CkoI3Yy58OCkgbk7EAMaCTEyMjM5MzcyOSCX1rjZBjAAOIYBQAJyEzIxMTk4MzM5NTM5NjQyNTM0NDJ4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoI6ObU9ILkjrwNEAMaCTEyMjM5MzcyOSCX1rjZBjAAOO4HQAByEzIxMTk4MzM5NTM5NjQyNTM0NDJ4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -1833,6 +1851,12 @@
           "rank": 3,
           "heat_text": "200 万热度",
           "heat_value": 2000000
+        },
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 1,
+          "heat_text": "1146 万热度",
+          "heat_value": 11460000
         }
       ]
     },
@@ -2261,18 +2285,18 @@
       "title": "有哪些动物冷知识？",
       "url": "https://www.zhihu.com/question/340063491",
       "first_seen": "2026-12-26 08:56:18 +0800",
-      "last_seen": "2026-12-26 08:56:18 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
       "first_rank": 18,
-      "latest_rank": 18,
-      "latest_heat_text": "79 万热度",
-      "latest_heat_value": 790000,
+      "latest_rank": 29,
+      "latest_heat_text": "55 万热度",
+      "latest_heat_value": 550000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "17_1798246578.396530",
+        "id": "28_1798277311.572054",
         "card_id": "Q_340063491",
         "feed_specific": {
-          "answer_count": 19
+          "answer_count": 25
         },
         "target": {
           "title_area": {
@@ -2285,7 +2309,7 @@
             "url": "https://pic3.zhimg.com/50/v2-ff47730fdb9b71dc01732f1ba786ef72_b.jpg"
           },
           "metrics_area": {
-            "text": "79 万热度",
+            "text": "55 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -2300,7 +2324,7 @@
             "url": "https://www.zhihu.com/question/340063491"
           }
         },
-        "attached_info": "Cj4I3Yy58OCkgbk7EAMaCDM3ODQ2NTc5IIqTw+oFMAA4OUARcgkzNDAwNjM0OTF4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "Cj4I6ObU9ILkjrwNEAMaCDM3ODQ2NTc5IIqTw+oFMAA4UUAccgkzNDAwNjM0OTF4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -2308,6 +2332,12 @@
           "rank": 18,
           "heat_text": "79 万热度",
           "heat_value": 790000
+        },
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 29,
+          "heat_text": "55 万热度",
+          "heat_value": 550000
         }
       ]
     },
@@ -2483,6 +2513,1421 @@
           "rank": 29,
           "heat_text": "58 万热度",
           "heat_value": 580000
+        }
+      ]
+    },
+    {
+      "key": "Q_2120075837743685781",
+      "title": "麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？",
+      "url": "https://www.zhihu.com/question/2120075837743685781",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 2,
+      "latest_rank": 2,
+      "latest_heat_text": "688 万热度",
+      "latest_heat_value": 6880000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "1_1798277311.534227",
+        "card_id": "Q_2120075837743685781",
+        "feed_specific": {
+          "answer_count": 43
+        },
+        "target": {
+          "title_area": {
+            "text": "麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？"
+          },
+          "excerpt_area": {
+            "text": "近日，有消费者反映河南市场的麦当劳餐厅暂停营业。对此，麦当劳中国对界面新闻表示，根据特许经营协议，麦当劳中国已启动终止河南迈乐加餐厅食品有限公司（以下简称「迈乐加」）特许经营权的程序。 「在相关部门的指导下，麦当劳中国正与迈乐加商讨通过资产回购将迈乐加经营的相关餐厅转为直营的方案。具体方案及过渡安排仍在商讨中。」该公司表示。 麦当劳中国称，过渡期间，迈乐加应按照协议约定维持相关餐厅正常、稳定运营，并作为独立经营主体，依法履行支付员工工资、结算供应商款项等义务。目前，迈乐加经营的部分麦当劳餐厅调整了营业时间或暂时关闭。该决定由迈乐加单方面作出。麦当劳中国回应河南餐厅暂停营业"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-2ff400b5eddddc8e535ab9824fd89478.png"
+          },
+          "metrics_area": {
+            "text": "688 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2120075837743685781"
+          }
+        },
+        "attached_info": "CkoI6ObU9ILkjrwNEAMaCTEyMjM5ODUzNCDcmLzZBjAAOL4BQAFyEzIxMjAwNzU4Mzc3NDM2ODU3ODF4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 2,
+          "heat_text": "688 万热度",
+          "heat_value": 6880000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119483626358300932",
+      "title": "华谊要拍 AI 电影《持械入唐》，此前已连续 8 年亏损，这样做是出于哪些考量？AI 电影能救华谊吗？",
+      "url": "https://www.zhihu.com/question/2119483626358300932",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 3,
+      "latest_rank": 3,
+      "latest_heat_text": "482 万热度",
+      "latest_heat_value": 4820000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "2_1798277311.534978",
+        "card_id": "Q_2119483626358300932",
+        "feed_specific": {
+          "answer_count": 190
+        },
+        "target": {
+          "title_area": {
+            "text": "华谊要拍 AI 电影《持械入唐》，此前已连续 8 年亏损，这样做是出于哪些考量？AI 电影能救华谊吗？"
+          },
+          "excerpt_area": {
+            "text": "12 月 23 日，创业板上市公司华谊兄弟（证券简称 ST 华谊）公告称，全资子公司华谊兄弟电影有限公司与张汉生、北京挖金客信息科技股份有限公司签署《片单合作协议》，三方约定项目总投资不低于 1500 万元、不超过 2000 万元，根据《狄仁杰》影视系列 IP 改编创作 AI 电影《狄仁杰之持械入唐》（暂定名）。 24 日，「持械入唐」登上热搜，引发热议。 有网友认为《狄仁杰之持械入唐》是在跟风，并且对华谊兄弟能否顺利制作这个项目报以怀疑态度。 根据公告协议约定，华谊电影负责的是该项目的 IP 授权、内容审核、发行、版权链确认，以及影视领域资源协调。 真正负责制作电影的是 AI 漫剧《持械入宋》总策划张汉生。 公告显示张汉生在收到华谊电影剧本和算力预付款后负责策划、制作、后期、交付，不参与项目投资、不承担相关费用；挖金客负责渠道分发及提供 AI 工具、算力等。 该事项经公司第七届董事会第 4 次会议 9 票同意审议通过，无需另行提交股东会审议，协议自签订之日起有效期 3 个月。 公告提示，项目后续制作能否达到预期以及对公司经营业绩的影响尚存在不确定性。 据悉，张汉生为 AI 漫剧《持械入宋》总策划，近期《持械入宋》成为标志性爆款短剧，它在 2 个月推出 10 季共 1000 集，第九季热度突破 8200 万，登顶红果 AI 剧榜单，而制作出该剧的核心成员基本都是跨界的非专业影视人士。 观察者网新潮观鱼栏目曾与《持械入宋》团队进行对话，总策划张汉生透露《持械入宋》每一季总算力成本差不多 10 万左右，不包括人力成本，团队自负盈亏。（此前报道：对话《持械入宋》主创团队：他们不认识彼此，却一起做出了 120 亿播放量） 网友之所以质疑华谊兄弟投拍《持械入宋》，原因还在于华谊兄弟已经连续 8 年亏损。据 21 世纪经济报报道，三季报显示，华谊兄弟期末现金及现金等价物余额仅剩 1958.31 万元。 而在 12 月 23 日晚间，华谊兄弟还披露了一份实际控制人股份被轮候冻结的公告。 公告称，公司近日通过中国证券登记结算有限责任公司深圳分公司系统查询获悉，实际控制人王忠军所持部分股份被轮候冻结，系其个人事项所致。其中，2026 年 12 月 21 日由广东省广州市中级人民法院委托轮候冻结 9520 万股，占其所持股份的 100％；2024 年 12 月 17 日由北京市第一中级人民法院委托轮候冻结 7041.84 万股。两笔合计约 1.66 亿股，轮候期限均为 36 个月。 公告特别风险提示，截至披露日，公司实际控制人累计被冻结股份数量占其所持公司股份比例超过 80％。同时，公司表示，本次股份被轮候冻结事项不会导致上市公司实际控制权或第一大股东发生变更，对上市公司生产经营、公司治理等方面不会产生重大影响，不存在业绩补偿义务履行情况。 12 月 24 日，ST 华谊股价持续走低，截至发稿已跌 4.5%。"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/50/v2-555e302fe6fc107fe66b1746b894b1ba_b.jpg"
+          },
+          "metrics_area": {
+            "text": "482 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119483626358300932"
+          }
+        },
+        "attached_info": "CkoI6ObU9ILkjrwNEAMaCTEyMjM4NDA3NSDSybPZBjAAOKgCQAJyEzIxMTk0ODM2MjYzNTgzMDA5MzJ4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 3,
+          "heat_text": "482 万热度",
+          "heat_value": 4820000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119826990555517875",
+      "title": "如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？",
+      "url": "https://www.zhihu.com/question/2119826990555517875",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 4,
+      "latest_rank": 4,
+      "latest_heat_text": "244 万热度",
+      "latest_heat_value": 2440000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "3_1798277311.536963",
+        "card_id": "Q_2119826990555517875",
+        "feed_specific": {
+          "answer_count": 39
+        },
+        "target": {
+          "title_area": {
+            "text": "如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？"
+          },
+          "excerpt_area": {
+            "text": "Fidian 对 DeepSWE 1.1 的评测结果进行独立验证，发现 DeepSeek V4.1 Flash (1214) 的官方通过率为 79.6%，但经 Oracle 验证后仅为 34.5%。官方判定通过的 89 个补丁中，有 60 个实际上未能解决任务。 相比之下，GPT-6.2 Astra 的通过率仅从 71.3% 降至 69.8%。 研究原文："
+          },
+          "image_area": {
+            "url": "https://pic4.zhimg.com/50/v2-f346b5861f9c6070f537f446bb8cd089_b.jpg"
+          },
+          "metrics_area": {
+            "text": "244 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119826990555517875"
+          }
+        },
+        "attached_info": "CkkI6ObU9ILkjrwNEAMaCTEyMjM5MzMzOCCbybjZBjAAOHNAA3ITMjExOTgyNjk5MDU1NTUxNzg3NXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 4,
+          "heat_text": "244 万热度",
+          "heat_value": 2440000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119983621339665916",
+      "title": "怎样看待《人类简史》作者预言 AI 两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？",
+      "url": "https://www.zhihu.com/question/2119983621339665916",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 5,
+      "latest_rank": 5,
+      "latest_heat_text": "191 万热度",
+      "latest_heat_value": 1910000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "4_1798277311.537646",
+        "card_id": "Q_2119983621339665916",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 51
+        },
+        "target": {
+          "title_area": {
+            "text": "怎样看待《人类简史》作者预言 AI 两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？"
+          },
+          "excerpt_area": {
+            "text": "席卷全球的巨作『人类简史』作者尤瓦尔·赫拉利的访谈。供参考他的若干观点： 硅谷巨头们宣称要造出神并让神给人类当奴隶的想法非常疯狂，因为历史上从未出现过低智力物种能拴住高智力物种替自己干活的先例…… 不能再拿蒸汽机、汽车或电力来自慰……AI 不是普通工具，因为蒸汽火车们不会聚在一起商量策划，更不会发明人类看不懂的语言…… AI 巨头们连彼此都信不过，却砸下数万亿美元指望全人类去信任机器。一旦人们把工作和核查权都交出去…… 未来 1 到 5 年只有两种结局：要么 AI 没吹得那么神、数万亿美元泡沫彻底破裂，要么真的超级智能降临、方向盘彻底滑出人类手中。"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-f3abfb24ef3fc0f58f2d8c0cef92aaf7.jpg?source=57bbeac9"
+          },
+          "metrics_area": {
+            "text": "191 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119983621339665916"
+          }
+        },
+        "attached_info": "CkoI6ObU9ILkjrwNEAMaCTEyMjM5NzgyOCD67LrZBjAAOK4BQARyEzIxMTk5ODM2MjEzMzk2NjU5MTZ4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 5,
+          "heat_text": "191 万热度",
+          "heat_value": 1910000
+        }
+      ]
+    },
+    {
+      "key": "Q_2102129179626050061",
+      "title": "目前你看过最夯的红果短剧是哪一部？",
+      "url": "https://www.zhihu.com/question/2102129179626050061",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 6,
+      "latest_rank": 6,
+      "latest_heat_text": "186 万热度",
+      "latest_heat_value": 1860000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "5_1798277311.538333",
+        "card_id": "Q_2102129179626050061",
+        "feed_specific": {
+          "answer_count": 78
+        },
+        "target": {
+          "title_area": {
+            "text": "目前你看过最夯的红果短剧是哪一部？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pic4.zhimg.com/50/v2-02a041f5b8b73858b86f515832fb73f3_b.jpg"
+          },
+          "metrics_area": {
+            "text": "186 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2102129179626050061"
+          }
+        },
+        "attached_info": "CkoI6ObU9ILkjrwNEAMaCTEyMTg4NTA0MiC8hLfXBjAAOOAEQAVyEzIxMDIxMjkxNzk2MjYwNTAwNjF4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 6,
+          "heat_text": "186 万热度",
+          "heat_value": 1860000
+        }
+      ]
+    },
+    {
+      "key": "Q_2120123009239356492",
+      "title": "2627 赛季 NBA 常规赛掘金 116:108 勇士，如何评价这场比赛？",
+      "url": "https://www.zhihu.com/question/2120123009239356492",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 7,
+      "latest_rank": 7,
+      "latest_heat_text": "127 万热度",
+      "latest_heat_value": 1270000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "6_1798277311.538603",
+        "card_id": "Q_2120123009239356492",
+        "feed_specific": {
+          "answer_count": 27
+        },
+        "target": {
+          "title_area": {
+            "text": "2627 赛季 NBA 常规赛掘金 116:108 勇士，如何评价这场比赛？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/80/v2-9138ea703f00f8c4e2d795173f3a344b_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "127 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2120123009239356492"
+          }
+        },
+        "attached_info": "CkkI6ObU9ILkjrwNEAMaCTEyMjQwMDEwNiDL8LzZBjAAOBlABnITMjEyMDEyMzAwOTIzOTM1NjQ5MngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 7,
+          "heat_text": "127 万热度",
+          "heat_value": 1270000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119730504316490898",
+      "title": "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？",
+      "url": "https://www.zhihu.com/question/2119730504316490898",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 8,
+      "latest_rank": 8,
+      "latest_heat_text": "125 万热度",
+      "latest_heat_value": 1250000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "7_1798277311.538849",
+        "card_id": "Q_2119730504316490898",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 119
+        },
+        "target": {
+          "title_area": {
+            "text": "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？"
+          },
+          "excerpt_area": {
+            "text": "特朗普称将在几周内决定是否对古巴采取军事行动 - 新华网"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/v2-7a51130d014f86d9c4e10b5ddee62f39.png"
+          },
+          "metrics_area": {
+            "text": "125 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119730504316490898"
+          }
+        },
+        "attached_info": "CkoI6ObU9ILkjrwNEAMaCTEyMjM4ODg5NSC+lbfZBjAAOJgCQAdyEzIxMTk3MzA1MDQzMTY0OTA4OTh4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 8,
+          "heat_text": "125 万热度",
+          "heat_value": 1250000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119462876658324999",
+      "title": "怎么看 Kimi K3.2 Flash 跑分追平 K3.1 Pro 和 MiniMax M4，部分编程能力反超？",
+      "url": "https://www.zhihu.com/question/2119462876658324999",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 9,
+      "latest_rank": 9,
+      "latest_heat_text": "123 万热度",
+      "latest_heat_value": 1230000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "8_1798277311.539179",
+        "card_id": "Q_2119462876658324999",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 17
+        },
+        "target": {
+          "title_area": {
+            "text": "怎么看 Kimi K3.2 Flash 跑分追平 K3.1 Pro 和 MiniMax M4，部分编程能力反超？"
+          },
+          "excerpt_area": {
+            "text": "12 月 22 日，月之暗面发布了首款小型模型 Kimi K3.2 Flash，结果第三方评测机构 Artificial Analysis 公布的成绩却有些出人意料。 在 AA 智能指数 v5.1 中，三款模型的成绩分别为：Kimi K3.2 Flash：43 分 Kimi K3.1 Pro：43 分 MiniMax M4：43 分 其中 K3.1 Pro 拥有 2.8 万亿参数，激活 1040 亿参数，MiniMax M4 拥有 2.74 万亿参数，激活 660 亿参数，而 K3.2 Flash 的具体参数规模尚未公布。 更有意思的是，在 Arena 网页开发排行榜上：Kimi K3.2 Flash 全球第 5MiniMax M4 全球第 17Kimi K3.1 Pro 全球第 26 与此同时，K3.2 Flash 的 API 输出价格仅为 K3.1 Pro 的 12%。 当然，Flash 也付出了代价，在 AA 首发评测中，它每个任务平均消耗 27.7 万输出 Token，是 K3.1 Pro 的 3.4 倍。 月之暗面也公开表示，Max 模式是他们尝试通过扩大推理时计算量（Inference-time Scaling）来突破小模型能力上限的一次探索。 那么，如果小模型可以通过多思考几倍的 Token，以更低的成本获得接近甚至超过万亿参数模型的表现，继续扩大模型参数规模的意义在哪里？ 尤其对于编程这种可以通过编译、运行、测试获得反馈的领域，Flash 级别的模型是否已经足够满足绝大多数开发需求？ 未来 AI 的发展方向，会不会从拼模型参数规模，逐渐转向拼推理效率和推理时计算量？ "
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/50/v2-c06b6537a82f700b0be9a150f2870469_b.jpg"
+          },
+          "metrics_area": {
+            "text": "123 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119462876658324999"
+          }
+        },
+        "attached_info": "CkkI6ObU9ILkjrwNEAMaCTEyMjM4Mjg4NyD/orPZBjAAOCtACHITMjExOTQ2Mjg3NjY1ODMyNDk5OXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 9,
+          "heat_text": "123 万热度",
+          "heat_value": 1230000
+        }
+      ]
+    },
+    {
+      "key": "Q_1954971259898159605",
+      "title": "每次都想对 DeepSeek 说谢谢是什么毛病？",
+      "url": "https://www.zhihu.com/question/1954971259898159605",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 10,
+      "latest_rank": 10,
+      "latest_heat_text": "118 万热度",
+      "latest_heat_value": 1180000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "9_1798277311.540469",
+        "card_id": "Q_1954971259898159605",
+        "feed_specific": {
+          "answer_count": 37
+        },
+        "target": {
+          "title_area": {
+            "text": "每次都想对 DeepSeek 说谢谢是什么毛病？"
+          },
+          "excerpt_area": {
+            "text": "感觉 ai 是第一个这么用心回答我问题的，每次长篇大论到我都不好意思，想说谢谢又感觉又什么地方不对"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-71875aea256266d6fa35c38632a1d01d_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "118 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/1954971259898159605"
+          }
+        },
+        "attached_info": "CkkI6ObU9ILkjrwNEAMaCTExNjczODYzMiC9zdnGBjAAOC1ACXITMTk1NDk3MTI1OTg5ODE1OTYwNXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 10,
+          "heat_text": "118 万热度",
+          "heat_value": 1180000
+        }
+      ]
+    },
+    {
+      "key": "Q_2120116604478551242",
+      "title": "湖南 22 岁乡镇女教师烧炭中毒身亡，家属质疑遭职场排挤，校方称不存在排挤和加重工作压力，具体是怎么回事？",
+      "url": "https://www.zhihu.com/question/2120116604478551242",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 11,
+      "latest_rank": 11,
+      "latest_heat_text": "116 万热度",
+      "latest_heat_value": 1160000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "10_1798277311.540748",
+        "card_id": "Q_2120116604478551242",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 21
+        },
+        "target": {
+          "title_area": {
+            "text": "湖南 22 岁乡镇女教师烧炭中毒身亡，家属质疑遭职场排挤，校方称不存在排挤和加重工作压力，具体是怎么回事？"
+          },
+          "excerpt_area": {
+            "text": "近日，湖南娄底市民陈艳反映，22 岁女儿小雨是当地某镇中心小学在编教师，5 月 6 日被发现在厕所因一氧化碳中毒身亡，警方鉴定为「自行燃炭造成」。 民警曾提供一份「遗书」，告知小雨轻生原因和失恋有关。但家属获得一些聊天记录显示，小雨疑似遭遇职场排挤和高压摊派任务，希望弄清楚小雨生前经历了什么。 12 月 25 日，一名被指排挤小雨的政教处教师告诉澎湃新闻，陈艳说法较为片面，她们没有排挤小雨。陈艳指认的「周五排课争议」，当时是政教处教师课比较多，于是政教处教师跟教导处反映能不能调整，但小雨不同意调课，希望早点下班，她也表示同意，最后那天周五没有调课。该教师表示，实际上学校对小雨关爱有加，比如小雨觉得有压力，学校还会帮小雨考虑。 校长告诉澎湃新闻，教导处根据工作需要正常排课，没有针对哪个人，不存在排挤和加重工作压力的情况，教育部门随时准备慰问家属。 陈艳提供一份「遗书」指认小立（化名）曾和小雨有过感情经历，记者致电小立了解情况，其拒绝接受采访。 澎湃新闻获取相关案件文件显示，今年 5 月底，警方调查认定小雨死因系急性一氧化碳中毒，不属于刑案；7 月份警方经审查认为没有犯罪事实，出具了不予立案通知书。 此外学校曾为小雨申请工亡但未获认定，当地人社局认为小雨死亡并非在工作岗位突发疾病死亡，不符合法定条件。湖南 22 岁乡镇女教师厕所烧炭中毒身亡，家属质疑遭职场排挤，校方：不存在排挤和加重工作压力"
+          },
+          "image_area": {
+            "url": "https://pic2.zhimg.com/50/v2-15a45f92c1f909c08275503d13ac74c5_b.jpg"
+          },
+          "metrics_area": {
+            "text": "116 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2120116604478551242"
+          }
+        },
+        "attached_info": "CkkI6ObU9ILkjrwNEAMaCTEyMjM5OTY1OCDU5LzZBjAAODJACnITMjEyMDExNjYwNDQ3ODU1MTI0MngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 11,
+          "heat_text": "116 万热度",
+          "heat_value": 1160000
+        }
+      ]
+    },
+    {
+      "key": "Q_2033307761728075474",
+      "title": "换个后视镜花了近 6000 元，为什么新能源车买得起修不起？",
+      "url": "https://www.zhihu.com/question/2033307761728075474",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 12,
+      "latest_rank": 12,
+      "latest_heat_text": "113 万热度",
+      "latest_heat_value": 1130000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "11_1798277311.541918",
+        "card_id": "Q_2033307761728075474",
+        "feed_specific": {
+          "answer_count": 132
+        },
+        "target": {
+          "title_area": {
+            "text": "换个后视镜花了近 6000 元，为什么新能源车买得起修不起？"
+          },
+          "excerpt_area": {
+            "text": "这是大家要都要面临的问题，你还会买电车吗？"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/80/v2-8d002eb89929d05e1d1a72759c2da002_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "113 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2033307761728075474"
+          }
+        },
+        "attached_info": "CkoI6ObU9ILkjrwNEAMaCTExOTM0MzIwNSDLxs3PBjAAOLcBQAtyEzIwMzMzMDc3NjE3MjgwNzU0NzR4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 12,
+          "heat_text": "113 万热度",
+          "heat_value": 1130000
+        }
+      ]
+    },
+    {
+      "key": "Q_2118334010631909682",
+      "title": "《柳叶刀》研究称奥司他韦对危重流感患者或增加死亡风险，普通患者还能吃吗？日常该如何安全使用奥司他韦？",
+      "url": "https://www.zhihu.com/question/2118334010631909682",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 13,
+      "latest_rank": 13,
+      "latest_heat_text": "93 万热度",
+      "latest_heat_value": 930000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "12_1798277311.542265",
+        "card_id": "Q_2118334010631909682",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 17
+        },
+        "target": {
+          "title_area": {
+            "text": "《柳叶刀》研究称奥司他韦对危重流感患者或增加死亡风险，普通患者还能吃吗？日常该如何安全使用奥司他韦？"
+          },
+          "excerpt_area": {
+            "text": "近日，发表于权威期刊《柳叶刀》的一项临床试验显示，常用抗流感药物奥司他韦有可能增加危重症流感患者的死亡风险，这一说法引发了社会的广泛关注。 本次研究共纳入了来自 18 个国家、 139 家医院的 442 名经实验室确诊的危重症流感患者。随访 90 天的数据显示，每 100 名接受奥司他韦治疗的流感危重症患者，会比未接受奥司他韦治疗的患者，多出 3 到 5 例死亡。另据媒体报道，该项目研究人员已与澳大利亚公共卫生部门合作，向全国发布建议，要求重症监护室停用奥司他韦。该国重症监护室流感患者使用奥司他韦治疗的比例，已经从 80% 下降到 10%。 奥司他韦会增加危重症死亡风险？医生回应 奥司他韦真的会增加危重症流感患者的死亡风险吗？首都医科大学附属北京佑安医院感染综合科主任医师李侗曾表示，对于这个结论专家们持怀疑态度。 李侗曾：专家们认为从它的药物机制上来讲，不应该会增加死亡的风险。因为整个研究入组病例人数比较少，所以可能会存在一些偏差。但至少我们看到，如果已经到了危重症，抗病毒治疗是不能让患者改变结局的。危重症的人的病因不是病毒本身的问题，是病毒诱发的过度免疫反应，或者患者基础病加重、继发其他感染等。所以就不仅仅是流感病毒的问题，一定是一个综合治疗。 普通患者服用奥司他韦会增加死亡风险吗？ 奥司他韦是流感预防和治疗比较普遍使用的抗病毒药物，很多人担心，如果危重症患者服用或会增加死亡风险，那么普通的流感患者服用会不会也有影响？ 北京大学人民医院呼吸与危重症医学科副主任 李冉：对于普通流感的患者，在合适的时机，规范使用奥司他韦获益是非常明确的。因此，大家完全不必要恐慌。对于重型、危重症的流感患者，如果流感病原学还是阳性，即使时间超过了 48 小时，我们也并不是说一刀切地放弃抗流感的治疗，医生还会综合这些患者的情况，来评估是否需要使用抗流感的药物。 这项研究的研究人员也特别强调，结论不适用于轻症以及门诊流感患者，奥司他韦依旧可以缩短轻症病人病程，现有针对普通患者的诊疗指引维持不变。试验入组患者大多为成年人，也还不清楚结论是否适用于低龄儿童、非危重住院流感病人。 奥司他韦研究引关注，普通患者还能吃吗？医生提醒用药注意"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-40f52ce82e2795093f866240afebc69d_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "93 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2118334010631909682"
+          }
+        },
+        "attached_info": "CkkI6ObU9ILkjrwNEAMaCTEyMjM0Nzk0NiCo7KLZBjAAOCFADHITMjExODMzNDAxMDYzMTkwOTY4MngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 13,
+          "heat_text": "93 万热度",
+          "heat_value": 930000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119855359393383466",
+      "title": "河南新野通报公立小学在编教师被举报「吃空饷」，称问题属实，涉事教师和学校将承担哪些责任？",
+      "url": "https://www.zhihu.com/question/2119855359393383466",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 14,
+      "latest_rank": 14,
+      "latest_heat_text": "89 万热度",
+      "latest_heat_value": 890000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "13_1798277311.544956",
+        "card_id": "Q_2119855359393383466",
+        "feed_specific": {
+          "answer_count": 73
+        },
+        "target": {
+          "title_area": {
+            "text": "河南新野通报公立小学在编教师被举报「吃空饷」，称问题属实，涉事教师和学校将承担哪些责任？"
+          },
+          "excerpt_area": {
+            "text": "新京报讯 12 月 25 日，新野县联合调查组发布情况说明，内容如下： 12 月 25 日，媒体报道新野县某公立小学在编教师孙某疑似「吃空饷」问题。经了解，之前新野县相关部门已收到相关举报并成立联合调查组启动调查。经核实，媒体报道的孙某不在岗问题属实。 目前，县联合调查组正对孙某及相关责任人依规依纪依法处置，对举报人反映的其他问题线索同步进行核查。 针对媒体报道情况，新野县举一反三，在全县教育系统开展「吃空饷」问题专项排查整治。 编辑 李忆林子公立小学在编教师被指疑似「吃空饷」，河南新野通报 据澎湃新闻此前报道，近日，潘女士反映，河南新野县某公立小学在编教师孙某疑似「吃空饷」，长期不在岗在新疆直播卖玉。 潘女士表示，「教师身份」系孙某自己在直播间大肆宣扬，自己进行了核实。 潘女士认为，自己是被她（孙某）诈骗的人。潘女士称，自己和闺蜜在她的和田玉直播间买了十几万的和田玉，还有好多石头，但她根本出不了和田玉证书。因此，她们就去南阳新野县教育局进行举报和核实，发现她确实是在编的公立小学的老师，因此怀疑她「吃空饷」。 公立小学在编教师被举报「吃空饷」，长期脱岗直播卖玉，官方通报"
+          },
+          "image_area": {
+            "url": "https://pic3.zhimg.com/v2-547416e9713bb7b4adb1e977a8c89e34_1440w.jpg"
+          },
+          "metrics_area": {
+            "text": "89 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119855359393383466"
+          }
+        },
+        "attached_info": "CkoI6ObU9ILkjrwNEAMaCTEyMjM5NDc5MSCG/rjZBjAAOMgBQA1yEzIxMTk4NTUzNTkzOTMzODM0NjZ4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 14,
+          "heat_text": "89 万热度",
+          "heat_value": 890000
+        }
+      ]
+    },
+    {
+      "key": "Q_335721751",
+      "title": "李隆基真的喜欢杨玉环嘛？",
+      "url": "https://www.zhihu.com/question/335721751",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 15,
+      "latest_rank": 15,
+      "latest_heat_text": "87 万热度",
+      "latest_heat_value": 870000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "14_1798277311.547589",
+        "card_id": "Q_335721751",
+        "feed_specific": {
+          "answer_count": 71
+        },
+        "target": {
+          "title_area": {
+            "text": "李隆基真的喜欢杨玉环嘛？"
+          },
+          "excerpt_area": {
+            "text": "为什么他还是杀死了杨玉环。他是为了顾全大局还是贪生怕死？"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-a0454fdef2ddc60ab56ad7a0a59c4e75.png"
+          },
+          "metrics_area": {
+            "text": "87 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/335721751"
+          }
+        },
+        "attached_info": "Cj8I6ObU9ILkjrwNEAMaCDM2ODgyMDI3IMjyxOkFMAA4hwJADnIJMzM1NzIxNzUxeACqAQliaWxsYm9hcmTSAQA="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 15,
+          "heat_text": "87 万热度",
+          "heat_value": 870000
+        }
+      ]
+    },
+    {
+      "key": "Q_2041938890223608810",
+      "title": "媒体称食用油开封近俩月就报废，是这样吗？如何判断家里的食用油还能不能吃？",
+      "url": "https://www.zhihu.com/question/2041938890223608810",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 17,
+      "latest_rank": 17,
+      "latest_heat_text": "86 万热度",
+      "latest_heat_value": 860000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "16_1798277311.555490",
+        "card_id": "Q_2041938890223608810",
+        "feed_specific": {
+          "answer_count": 19
+        },
+        "target": {
+          "title_area": {
+            "text": "媒体称食用油开封近俩月就报废，是这样吗？如何判断家里的食用油还能不能吃？"
+          },
+          "excerpt_area": {
+            "text": "食用油开封近俩月就报废？真别吃了！"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-0eddaf3dab0eb02cbd957eabfded17ad_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "86 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2041938890223608810"
+          }
+        },
+        "attached_info": "CkkI6ObU9ILkjrwNEAMaCTExOTY0OTE0MiCok8vQBjAAODRAEHITMjA0MTkzODg5MDIyMzYwODgxMHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 17,
+          "heat_text": "86 万热度",
+          "heat_value": 860000
+        }
+      ]
+    },
+    {
+      "key": "Q_2118805920406827852",
+      "title": "关于《复仇者联盟 5》你最想吐槽的是什么？",
+      "url": "https://www.zhihu.com/question/2118805920406827852",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 18,
+      "latest_rank": 18,
+      "latest_heat_text": "85 万热度",
+      "latest_heat_value": 850000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "17_1798277311.556817",
+        "card_id": "Q_2118805920406827852",
+        "card_label": {
+          "type": "new",
+          "icon": "https://pic2.zhimg.com/80/v2-a4b0b52b561281109c51e4957cb20130_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-10ef6526c602e55a8c606e46aa0cc586_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 38
+        },
+        "target": {
+          "title_area": {
+            "text": "关于《复仇者联盟 5》你最想吐槽的是什么？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-3f304479a4ecdfb93753fa7a37c4584e_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "85 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2118805920406827852"
+          }
+        },
+        "attached_info": "CkkI6ObU9ILkjrwNEAMaCTEyMjM2NTA5MSCo26nZBjAAOCRAEXITMjExODgwNTkyMDQwNjgyNzg1MngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 18,
+          "heat_text": "85 万热度",
+          "heat_value": 850000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119456476855132802",
+      "title": "国内 AI 普及率首次过半，当「会用 AI」成了职场基本盘，2027 年真正拉开差距的本事是什么？",
+      "url": "https://www.zhihu.com/question/2119456476855132802",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 19,
+      "latest_rank": 19,
+      "latest_heat_text": "79 万热度",
+      "latest_heat_value": 790000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "18_1798277311.557583",
+        "card_id": "Q_2119456476855132802",
+        "feed_specific": {
+          "answer_count": 20
+        },
+        "target": {
+          "title_area": {
+            "text": "国内 AI 普及率首次过半，当「会用 AI」成了职场基本盘，2027 年真正拉开差距的本事是什么？"
+          },
+          "excerpt_area": {
+            "text": "12 月 23 日 CNNIC 第 58 次报告显示，截至 2026 年 9 月我国生成式 AI 用户达 7.11 亿人、普及率达 50.6%"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-1425a96501ff089a0882c1eb7f2de773_r.jpg?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "79 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119456476855132802"
+          }
+        },
+        "attached_info": "CkkI6ObU9ILkjrwNEAMaCTEyMjM4MjUxMCCJl7PZBjAAOCdAEnITMjExOTQ1NjQ3Njg1NTEzMjgwMngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 19,
+          "heat_text": "79 万热度",
+          "heat_value": 790000
+        }
+      ]
+    },
+    {
+      "key": "Q_2118616987186349707",
+      "title": "父母跟子女聊天中觉得最困难的是什么？",
+      "url": "https://www.zhihu.com/question/2118616987186349707",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 20,
+      "latest_rank": 20,
+      "latest_heat_text": "72 万热度",
+      "latest_heat_value": 720000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "19_1798277311.558228",
+        "card_id": "Q_2118616987186349707",
+        "card_label": {
+          "type": "new",
+          "icon": "https://pic2.zhimg.com/80/v2-a4b0b52b561281109c51e4957cb20130_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-10ef6526c602e55a8c606e46aa0cc586_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 53
+        },
+        "target": {
+          "title_area": {
+            "text": "父母跟子女聊天中觉得最困难的是什么？"
+          },
+          "excerpt_area": {
+            "text": "忍不住教子女做人道理？ 忍不住批评子女？ 不想聊自己没兴趣或不懂的事？"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/80/v2-9f8aaa6d45d651b16ec7ee7885dcea13_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "72 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2118616987186349707"
+          }
+        },
+        "attached_info": "CkkI6ObU9ILkjrwNEAMaCTEyMjM1NDg4NSCz+6bZBjAAOFNAE3ITMjExODYxNjk4NzE4NjM0OTcwN3gAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 20,
+          "heat_text": "72 万热度",
+          "heat_value": 720000
+        }
+      ]
+    },
+    {
+      "key": "Q_2116126529935634486",
+      "title": "如何评价网络视频《绿皮车火了？错，它快完蛋了!》？你是否支持视频中博主的观点？",
+      "url": "https://www.zhihu.com/question/2116126529935634486",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 21,
+      "latest_rank": 21,
+      "latest_heat_text": "72 万热度",
+      "latest_heat_value": 720000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "20_1798277311.558916",
+        "card_id": "Q_2116126529935634486",
+        "feed_specific": {
+          "answer_count": 23
+        },
+        "target": {
+          "title_area": {
+            "text": "如何评价网络视频《绿皮车火了？错，它快完蛋了!》？你是否支持视频中博主的观点？"
+          },
+          "excerpt_area": {
+            "text": "济局小乐提问，请注意甄别。此人乃山东李占良是也！"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-b2652ef059cb4c4605335a72498c7f61_1440w.jpg"
+          },
+          "metrics_area": {
+            "text": "72 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2116126529935634486"
+          }
+        },
+        "attached_info": "CkkI6ObU9ILkjrwNEAMaCTEyMjI4NDIzNSDI3ILZBjAAOCtAFHITMjExNjEyNjUyOTkzNTYzNDQ4NngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 21,
+          "heat_text": "72 万热度",
+          "heat_value": 720000
+        }
+      ]
+    },
+    {
+      "key": "Q_2098792078750884114",
+      "title": "为什么减肥对大多数人而言无效？",
+      "url": "https://www.zhihu.com/question/2098792078750884114",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 22,
+      "latest_rank": 22,
+      "latest_heat_text": "72 万热度",
+      "latest_heat_value": 720000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "21_1798277311.560420",
+        "card_id": "Q_2098792078750884114",
+        "card_label": {
+          "type": "new",
+          "icon": "https://pic2.zhimg.com/80/v2-a4b0b52b561281109c51e4957cb20130_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-10ef6526c602e55a8c606e46aa0cc586_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 26
+        },
+        "target": {
+          "title_area": {
+            "text": "为什么减肥对大多数人而言无效？"
+          },
+          "excerpt_area": {
+            "text": "我最近在思考，减肥可能不只是能量控制的问题，还和心态、作息是否稳定有关。"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/80/v2-aadb4da956a4dc39144f3c671ff7d1ab_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "72 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2098792078750884114"
+          }
+        },
+        "attached_info": "CkkI6ObU9ILkjrwNEAMaCTEyMTc5MjkxNyDRvIbXBjAAOC9AFXITMjA5ODc5MjA3ODc1MDg4NDExNHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 22,
+          "heat_text": "72 万热度",
+          "heat_value": 720000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119531997949343398",
+      "title": "怎么看 OpenAI 首次披露 7 个未发布内部模型，2026 年模型能力指数增量是去年的 2.37 倍？",
+      "url": "https://www.zhihu.com/question/2119531997949343398",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 24,
+      "latest_rank": 24,
+      "latest_heat_text": "58 万热度",
+      "latest_heat_value": 580000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "23_1798277311.562821",
+        "card_id": "Q_2119531997949343398",
+        "feed_specific": {
+          "answer_count": 30
+        },
+        "target": {
+          "title_area": {
+            "text": "怎么看 OpenAI 首次披露 7 个未发布内部模型，2026 年模型能力指数增量是去年的 2.37 倍？"
+          },
+          "excerpt_area": {
+            "text": "12 月 23 日，OpenAI 更新了《研究加速报告》，首次将 7 个此前未公开的内部模型纳入 OpenAI 能力指数（OECI）的公开图表，其中有几个值得关注的信息：早在 11 月 9 日，OpenAI 内部就已经评估出一个综合得分超过 GPT-6.3 Astra 、接近 GPT-Ada 的模型，而当时 GPT-6.2 Astra 甚至还没发布。GPT-Ada 在 11 月 22 日就已经内部部署，比 GPT-6.3 Astra 还早了 9 天。2025 年全年模型能力指数增长了 9.4 分，而 2026 年前 11 个月就增长了 22.3 分。研究人员人均实验数量达到 2025 年的 2.83 倍，短短五周增长了约 68.5%。Codex 已经开始参与下一代模型预训练核心技术的创新，并提出了让研究方案真正奏效的修改建议。 更值得关注的是，OpenAI 表示，出于安全考虑以及保留人类对研发过程的理解能力，目前正在主动控制最强模型在内部研究中的部署节奏。 如何看待 OpenAI 此次披露的内部模型数据？目前 AI 实验室的真实技术水平与普通用户能够使用的模型之间，究竟存在多大的差距？ 随着 AI 开始参与下一代 AI 的核心技术研发，我们距离实现递归自我改进（RSI）还有多远？未来人类自身的理解和监督能力，会不会反过来成为 AI 发展的瓶颈？ "
+          },
+          "image_area": {
+            "url": "https://pic3.zhimg.com/50/v2-8f83d430b0f3a33cc021b12761a46b08_b.jpg"
+          },
+          "metrics_area": {
+            "text": "58 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119531997949343398"
+          }
+        },
+        "attached_info": "CkoI6ObU9ILkjrwNEAMaCTEyMjM4NTg4NiDfo7TZBjAAOJsBQBdyEzIxMTk1MzE5OTc5NDkzNDMzOTh4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 24,
+          "heat_text": "58 万热度",
+          "heat_value": 580000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119724684799431350",
+      "title": "钱永刚教授提出家长要先搞清孩子是不是读书的料，读书并非越多越好，该观点值得普通家庭借鉴吗？",
+      "url": "https://www.zhihu.com/question/2119724684799431350",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 25,
+      "latest_rank": 25,
+      "latest_heat_text": "58 万热度",
+      "latest_heat_value": 580000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "24_1798277311.564649",
+        "card_id": "Q_2119724684799431350",
+        "feed_specific": {
+          "answer_count": 201
+        },
+        "target": {
+          "title_area": {
+            "text": "钱永刚教授提出家长要先搞清孩子是不是读书的料，读书并非越多越好，该观点值得普通家庭借鉴吗？"
+          },
+          "excerpt_area": {
+            "text": "12 月 24 日，珠海市格力技工学校匠心讲堂特邀钱学森之子钱永刚教授倾情开讲。钱永刚谈到钱学森的成就时表示，钱学森拥有开阔广博的求知视野，能跨学科钻研付诸实践，再加上天赋过人，求学路上一直是大家眼中的学霸。 \" 钱学森为什么有这样的成就？我们实事求是地讲，他有天分，生下来脑子就好使，是个读书的料，这是贯穿在他一生的求学生涯中的！\" 钱永刚教授接受第一现场采访时谈到，家长要搞清楚孩子是不是读书的料，同时培养孩子对读书的兴趣。 \" 我觉得做父母的，要有本事引导孩子爱上读书。但读书也不是越多越好，我见过不少死读书的孩子，最后读得很僵化。小学一年级这个阶段，一方面是学知识，另一方面也是看看孩子适不适合读书，我们要实事求是看待自家孩子。\" 钱永刚说：\" 钱学森，还有那个年代一大批做出重大贡献的科学家，求学的时候，都会结合国家和社会的需求来规划自己，这样的选择还不止一次。就拿著名科学家钱伟长来说，他原本是文科生，语文、历史都考了满分，凭这个考入清华，当时物理只拿了 5 分，可后来却成了中国力学之父。\" 谈起家庭教育，钱永刚有这样的期待：\" 不管孩子以后从事什么，有几条底线要从小慢慢培养。第一，要爱读书；第二，要远离名利诱惑。知识学习固然必不可少，人文精神的培育同样重要。现在的教育，在精神培养这块多多少少有所欠缺，等后面再想着弥补，就为时已晚了。 钱学森之子钱永刚教授谈教育：首先要搞清楚孩子是不是读书的料，读书不是越多越好"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-97615ce729120bc9d2bb80d5ce462f9b.png"
+          },
+          "metrics_area": {
+            "text": "58 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119724684799431350"
+          }
+        },
+        "attached_info": "CkoI6ObU9ILkjrwNEAMaCTEyMjM4ODY5NSDTirfZBjAAOIMEQBhyEzIxMTk3MjQ2ODQ3OTk0MzEzNTB4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 25,
+          "heat_text": "58 万热度",
+          "heat_value": 580000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119825755605619453",
+      "title": "如何评价剧版《哈利·波特与魔法石》第二集《分院帽》？",
+      "url": "https://www.zhihu.com/question/2119825755605619453",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 26,
+      "latest_rank": 26,
+      "latest_heat_text": "57 万热度",
+      "latest_heat_value": 570000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "25_1798277311.566666",
+        "card_id": "Q_2119825755605619453",
+        "feed_specific": {
+          "answer_count": 49
+        },
+        "target": {
+          "title_area": {
+            "text": "如何评价剧版《哈利·波特与魔法石》第二集《分院帽》？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/80/v2-593c343253588700006be60a64dca72e_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "57 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119825755605619453"
+          }
+        },
+        "attached_info": "CkkI6ObU9ILkjrwNEAMaCTEyMjM5MzI0MiD0xrjZBjAAOGRAGXITMjExOTgyNTc1NTYwNTYxOTQ1M3gAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 26,
+          "heat_text": "57 万热度",
+          "heat_value": 570000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119093397734549107",
+      "title": "dota 中一方技能无 CD 不耗蓝，一方出门满级 6 神装，哪一边赢面更大？",
+      "url": "https://www.zhihu.com/question/2119093397734549107",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 28,
+      "latest_rank": 28,
+      "latest_heat_text": "56 万热度",
+      "latest_heat_value": 560000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "27_1798277311.569398",
+        "card_id": "Q_2119093397734549107",
+        "feed_specific": {
+          "answer_count": 100
+        },
+        "target": {
+          "title_area": {
+            "text": "dota 中一方技能无 CD 不耗蓝，一方出门满级 6 神装，哪一边赢面更大？"
+          },
+          "excerpt_area": {
+            "text": "dota 中一方技能无 CD 不耗蓝，一方出门满级 6 神装，哪一边赢面更大？"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/80/v2-df7d6b5dc309f2d30d9e940b32e5ab85_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "56 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119093397734549107"
+          }
+        },
+        "attached_info": "CkkI6ObU9ILkjrwNEAMaCTEyMjM3MjE1MCDk8q3ZBjAAOHJAG3ITMjExOTA5MzM5NzczNDU0OTEwN3gAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 28,
+          "heat_text": "56 万热度",
+          "heat_value": 560000
+        }
+      ]
+    },
+    {
+      "key": "Q_2118841398103502849",
+      "title": "字节跳动 23.32 亿元上海再拿地，规划建筑面积超 10 万㎡，字节为何再布局上海？此番大动作释放哪些信号？",
+      "url": "https://www.zhihu.com/question/2118841398103502849",
+      "first_seen": "2026-12-26 17:28:33 +0800",
+      "last_seen": "2026-12-26 17:28:33 +0800",
+      "first_rank": 30,
+      "latest_rank": 30,
+      "latest_heat_text": "55 万热度",
+      "latest_heat_value": 550000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "29_1798277311.574722",
+        "card_id": "Q_2118841398103502849",
+        "feed_specific": {
+          "answer_count": 123
+        },
+        "target": {
+          "title_area": {
+            "text": "字节跳动 23.32 亿元上海再拿地，规划建筑面积超 10 万㎡，字节为何再布局上海？此番大动作释放哪些信号？"
+          },
+          "excerpt_area": {
+            "text": "12 月 22 日消息，上海市土地交易事务中心显示，汇智观云（上海）科技有限公司 12 月 21 日以 23.32 亿元的价格，获得上海市徐汇区 WS5 单元 188S-R-1 、 188S-R-3 地块。 抖音集团（香港）有限公司持有北京字跳网络技术有限公司 100% 股权，而汇智观云（上海）科技有限公司为北京字跳网络技术有限公司全资子公司。 字节跳动 23.32 亿元上海徐汇再拿地，规划建筑面积超 10 万平方米 - IT 之家字节跳动 23.32 亿元上海徐汇再拿地，规划建筑面积超 10 万平方米"
+          },
+          "image_area": {
+            "url": "https://pic2.zhimg.com/50/v2-1a350c56d4c676601a46f56c91e1fde9_b.jpg"
+          },
+          "metrics_area": {
+            "text": "55 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2118841398103502849"
+          }
+        },
+        "attached_info": "CkoI6ObU9ILkjrwNEAMaCTEyMjM2NjAxNiCznarZBjAAONgDQB1yEzIxMTg4NDEzOTgxMDM1MDI4NDl4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-26 17:28:33 +0800",
+          "rank": 30,
+          "heat_text": "55 万热度",
+          "heat_value": 550000
         }
       ]
     }
