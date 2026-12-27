@@ -1,7 +1,7 @@
 {
   "version": 2,
   "scope": "global",
-  "updated_at": "2026-12-27 05:26:54 +0800",
+  "updated_at": "2026-12-27 12:35:55 +0800",
   "items": [
     {
       "key": "Q_2058959918087018226",
@@ -228239,23 +228239,18 @@
       "title": "花椒的味道那么奇怪，为什么古代最高级别的宠爱会叫「椒房之宠」呢？",
       "url": "https://www.zhihu.com/question/2045496595798553915",
       "first_seen": "2026-08-21 09:16:17 +0800",
-      "last_seen": "2026-08-21 23:32:33 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
       "first_rank": 12,
-      "latest_rank": 9,
-      "latest_heat_text": "116 万热度",
-      "latest_heat_value": 1160000,
+      "latest_rank": 15,
+      "latest_heat_text": "105 万热度",
+      "latest_heat_value": 1050000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "8_1787326352.739580",
+        "id": "14_1798346155.483894",
         "card_id": "Q_2045496595798553915",
-        "card_label": {
-          "type": "hot",
-          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
-          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
-        },
         "feed_specific": {
-          "answer_count": 55
+          "answer_count": 189
         },
         "target": {
           "title_area": {
@@ -228268,7 +228263,7 @@
             "url": "https://picx.zhimg.com/80/v2-31e303bde7d0755d9f1d9df69bf9ea29_720w.webp?source=1def8aca"
           },
           "metrics_area": {
-            "text": "116 万热度",
+            "text": "105 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -228283,7 +228278,7 @@
             "url": "https://www.zhihu.com/question/2045496595798553915"
           }
         },
-        "attached_info": "CkoIpMrtpoigvvglEAMaCTExOTc5NTczMCCH9v7QBjAAOIQCQAhyEzIwNDU0OTY1OTU3OTg1NTM5MTV4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoImYq438vRk+kLEAMaCTExOTc5NTczMCCH9v7QBjAAONwFQA5yEzIwNDU0OTY1OTU3OTg1NTM5MTV4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -228321,6 +228316,12 @@
           "rank": 9,
           "heat_text": "116 万热度",
           "heat_value": 1160000
+        },
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 15,
+          "heat_text": "105 万热度",
+          "heat_value": 1050000
         }
       ]
     },
@@ -609782,18 +609783,18 @@
       "title": "为什么国内视频网站都极力推广 pc 客户端，而 YouTube 却不那么做?",
       "url": "https://www.zhihu.com/question/23046068",
       "first_seen": "2026-12-25 02:21:42 +0800",
-      "last_seen": "2026-12-26 02:23:13 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
       "first_rank": 20,
-      "latest_rank": 24,
-      "latest_heat_text": "58 万热度",
-      "latest_heat_value": 580000,
+      "latest_rank": 29,
+      "latest_heat_text": "51 万热度",
+      "latest_heat_value": 510000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "23_1798222993.20243",
+        "id": "28_1798346155.491310",
         "card_id": "Q_23046068",
         "feed_specific": {
-          "answer_count": 62
+          "answer_count": 78
         },
         "target": {
           "title_area": {
@@ -609806,7 +609807,7 @@
             "url": "https://pica.zhimg.com/v2-aa3565f3e28cc137205fc61cc0b314af.png"
           },
           "metrics_area": {
-            "text": "58 万热度",
+            "text": "51 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -609821,7 +609822,7 @@
             "url": "https://www.zhihu.com/question/23046068"
           }
         },
-        "attached_info": "Cj0Iipyk67/llehtEAMaBzEzOTkyODggnoCNmQUwADibAkAXcggyMzA0NjA2OHgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "Cj0ImYq438vRk+kLEAMaBzEzOTkyODggnoCNmQUwADjgAkAccggyMzA0NjA2OHgAqgEJYmlsbGJvYXJk0gEA"
       },
       "history": [
         {
@@ -609841,6 +609842,12 @@
           "rank": 24,
           "heat_text": "58 万热度",
           "heat_value": 580000
+        },
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 29,
+          "heat_text": "51 万热度",
+          "heat_value": 510000
         }
       ]
     },
@@ -611146,18 +611153,18 @@
       "title": "哈利·波特和赫敏为何没有发展成恋人关系？",
       "url": "https://www.zhihu.com/question/2018300981130044310",
       "first_seen": "2026-12-25 09:05:49 +0800",
-      "last_seen": "2026-12-27 05:26:54 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
       "first_rank": 22,
-      "latest_rank": 30,
-      "latest_heat_text": "53 万热度",
-      "latest_heat_value": 530000,
+      "latest_rank": 28,
+      "latest_heat_text": "51 万热度",
+      "latest_heat_value": 510000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "29_1798320414.248873",
+        "id": "27_1798346155.491122",
         "card_id": "Q_2018300981130044310",
         "feed_specific": {
-          "answer_count": 94
+          "answer_count": 97
         },
         "target": {
           "title_area": {
@@ -611170,7 +611177,7 @@
             "url": "https://pica.zhimg.com/v2-e936fc715199527d29e8fe38a4aabc85.png"
           },
           "metrics_area": {
-            "text": "53 万热度",
+            "text": "51 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -611185,7 +611192,7 @@
             "url": "https://www.zhihu.com/question/2018300981130044310"
           }
         },
-        "attached_info": "CkoIjJib5+WAxLNPEAMaCTExODgzMDE1MCCklvPNBjAAOJMBQB1yEzIwMTgzMDA5ODExMzAwNDQzMTB4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoImYq438vRk+kLEAMaCTExODgzMDE1MCCklvPNBjAAOJsBQBtyEzIwMTgzMDA5ODExMzAwNDQzMTB4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -611199,6 +611206,12 @@
           "rank": 30,
           "heat_text": "53 万热度",
           "heat_value": 530000
+        },
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 28,
+          "heat_text": "51 万热度",
+          "heat_value": 510000
         }
       ]
     },
@@ -611207,18 +611220,18 @@
       "title": "不吃蛋白质真的无法合成肌肉吗？吃了米饭馒头不是一样有力气吗？",
       "url": "https://www.zhihu.com/question/2073728081160835821",
       "first_seen": "2026-12-25 09:05:49 +0800",
-      "last_seen": "2026-12-26 08:56:18 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
       "first_rank": 23,
-      "latest_rank": 29,
-      "latest_heat_text": "58 万热度",
-      "latest_heat_value": 580000,
+      "latest_rank": 26,
+      "latest_heat_text": "52 万热度",
+      "latest_heat_value": 520000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "28_1798246578.400096",
+        "id": "25_1798346155.490555",
         "card_id": "Q_2073728081160835821",
         "feed_specific": {
-          "answer_count": 78
+          "answer_count": 85
         },
         "target": {
           "title_area": {
@@ -611231,7 +611244,7 @@
             "url": "https://pic2.zhimg.com/50/v2-3a7da43ac5d4e3c80330871674d491b9_b.jpg"
           },
           "metrics_area": {
-            "text": "58 万热度",
+            "text": "52 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -611246,7 +611259,7 @@
             "url": "https://www.zhihu.com/question/2073728081160835821"
           }
         },
-        "attached_info": "CkoI3Yy58OCkgbk7EAMaCTEyMDk5NTY4MSCm35nUBjAAOM8BQBxyEzIwNzM3MjgwODExNjA4MzU4MjF4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoImYq438vRk+kLEAMaCTEyMDk5NTY4MSCm35nUBjAAOJ0CQBlyEzIwNzM3MjgwODExNjA4MzU4MjF4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -611260,6 +611273,12 @@
           "rank": 29,
           "heat_text": "58 万热度",
           "heat_value": 580000
+        },
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 26,
+          "heat_text": "52 万热度",
+          "heat_value": 520000
         }
       ]
     },
@@ -614166,23 +614185,18 @@
       "title": "黄健翔 12 月多次暗讽董路，董路直播回复「跟我多大仇」，如何看待此事？",
       "url": "https://www.zhihu.com/question/2119789079772525164",
       "first_seen": "2026-12-26 08:56:18 +0800",
-      "last_seen": "2026-12-26 08:56:18 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
       "first_rank": 7,
-      "latest_rank": 7,
-      "latest_heat_text": "102 万热度",
-      "latest_heat_value": 1020000,
+      "latest_rank": 27,
+      "latest_heat_text": "51 万热度",
+      "latest_heat_value": 510000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "6_1798246578.389538",
+        "id": "26_1798346155.490849",
         "card_id": "Q_2119789079772525164",
-        "card_label": {
-          "type": "hot",
-          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
-          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
-        },
         "feed_specific": {
-          "answer_count": 21
+          "answer_count": 57
         },
         "target": {
           "title_area": {
@@ -614195,7 +614209,7 @@
             "url": "https://picx.zhimg.com/v2-54e7ee4b8c88bd4630cc6785a9726959.png"
           },
           "metrics_area": {
-            "text": "102 万热度",
+            "text": "51 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -614210,7 +614224,7 @@
             "url": "https://www.zhihu.com/question/2119789079772525164"
           }
         },
-        "attached_info": "CkkI3Yy58OCkgbk7EAMaCTEyMjM5MTc2MiDMgrjZBjAAOBxABnITMjExOTc4OTA3OTc3MjUyNTE2NHgAqgEJYmlsbGJvYXJk0gEA"
+        "attached_info": "CkkImYq438vRk+kLEAMaCTEyMjM5MTc2MiDMgrjZBjAAOFRAGnITMjExOTc4OTA3OTc3MjUyNTE2NHgAqgEJYmlsbGJvYXJk0gEA"
       },
       "history": [
         {
@@ -614218,6 +614232,12 @@
           "rank": 7,
           "heat_text": "102 万热度",
           "heat_value": 1020000
+        },
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 27,
+          "heat_text": "51 万热度",
+          "heat_value": 510000
         }
       ]
     },
@@ -614770,23 +614790,18 @@
       "title": "如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？",
       "url": "https://www.zhihu.com/question/2119826990555517875",
       "first_seen": "2026-12-26 17:28:33 +0800",
-      "last_seen": "2026-12-27 05:26:54 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
       "first_rank": 4,
-      "latest_rank": 3,
-      "latest_heat_text": "91 万热度",
-      "latest_heat_value": 910000,
+      "latest_rank": 25,
+      "latest_heat_text": "52 万热度",
+      "latest_heat_value": 520000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "2_1798320414.233553",
+        "id": "24_1798346155.489909",
         "card_id": "Q_2119826990555517875",
-        "card_label": {
-          "type": "hot",
-          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
-          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
-        },
         "feed_specific": {
-          "answer_count": 126
+          "answer_count": 141
         },
         "target": {
           "title_area": {
@@ -614799,7 +614814,7 @@
             "url": "https://pic4.zhimg.com/50/v2-f346b5861f9c6070f537f446bb8cd089_b.jpg"
           },
           "metrics_area": {
-            "text": "91 万热度",
+            "text": "52 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -614814,7 +614829,7 @@
             "url": "https://www.zhihu.com/question/2119826990555517875"
           }
         },
-        "attached_info": "CkoIjJib5+WAxLNPEAMaCTEyMjM5MzMzOCCbybjZBjAAOLcDQAJyEzIxMTk4MjY5OTA1NTU1MTc4NzV4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoImYq438vRk+kLEAMaCTEyMjM5MzMzOCCbybjZBjAAOPkDQBhyEzIxMTk4MjY5OTA1NTU1MTc4NzV4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -614834,6 +614849,12 @@
           "rank": 3,
           "heat_text": "91 万热度",
           "heat_value": 910000
+        },
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 25,
+          "heat_text": "52 万热度",
+          "heat_value": 520000
         }
       ]
     },
@@ -614909,18 +614930,18 @@
       "title": "目前你看过最夯的红果短剧是哪一部？",
       "url": "https://www.zhihu.com/question/2102129179626050061",
       "first_seen": "2026-12-26 17:28:33 +0800",
-      "last_seen": "2026-12-27 05:26:54 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
       "first_rank": 6,
-      "latest_rank": 4,
-      "latest_heat_text": "75 万热度",
-      "latest_heat_value": 750000,
+      "latest_rank": 18,
+      "latest_heat_text": "77 万热度",
+      "latest_heat_value": 770000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "3_1798320414.234143",
+        "id": "17_1798346155.485360",
         "card_id": "Q_2102129179626050061",
         "feed_specific": {
-          "answer_count": 207
+          "answer_count": 258
         },
         "target": {
           "title_area": {
@@ -614933,7 +614954,7 @@
             "url": "https://pic4.zhimg.com/50/v2-02a041f5b8b73858b86f515832fb73f3_b.jpg"
           },
           "metrics_area": {
-            "text": "75 万热度",
+            "text": "77 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -614948,7 +614969,7 @@
             "url": "https://www.zhihu.com/question/2102129179626050061"
           }
         },
-        "attached_info": "CkoIjJib5+WAxLNPEAMaCTEyMTg4NTA0MiC8hLfXBjAAOKESQANyEzIxMDIxMjkxNzk2MjYwNTAwNjF4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoImYq438vRk+kLEAMaCTEyMTg4NTA0MiC8hLfXBjAAOOEWQBFyEzIxMDIxMjkxNzk2MjYwNTAwNjF4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -614968,6 +614989,12 @@
           "rank": 4,
           "heat_text": "75 万热度",
           "heat_value": 750000
+        },
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 18,
+          "heat_text": "77 万热度",
+          "heat_value": 770000
         }
       ]
     },
@@ -615224,18 +615251,18 @@
       "title": "湖南 22 岁乡镇女教师烧炭中毒身亡，家属质疑遭职场排挤，校方称不存在排挤和加重工作压力，具体是怎么回事？",
       "url": "https://www.zhihu.com/question/2120116604478551242",
       "first_seen": "2026-12-26 17:28:33 +0800",
-      "last_seen": "2026-12-27 05:26:54 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
       "first_rank": 11,
       "latest_rank": 21,
-      "latest_heat_text": "53 万热度",
-      "latest_heat_value": 530000,
+      "latest_heat_text": "55 万热度",
+      "latest_heat_value": 550000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "20_1798320414.243520",
+        "id": "20_1798346155.486604",
         "card_id": "Q_2120116604478551242",
         "feed_specific": {
-          "answer_count": 55
+          "answer_count": 78
         },
         "target": {
           "title_area": {
@@ -615248,7 +615275,7 @@
             "url": "https://pic2.zhimg.com/50/v2-15a45f92c1f909c08275503d13ac74c5_b.jpg"
           },
           "metrics_area": {
-            "text": "53 万热度",
+            "text": "55 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -615263,7 +615290,7 @@
             "url": "https://www.zhihu.com/question/2120116604478551242"
           }
         },
-        "attached_info": "CkoIjJib5+WAxLNPEAMaCTEyMjM5OTY1OCDU5LzZBjAAOL4BQBRyEzIxMjAxMTY2MDQ0Nzg1NTEyNDJ4AKoBCWJpbGxib2FyZNIBAA=="
+        "attached_info": "CkoImYq438vRk+kLEAMaCTEyMjM5OTY1OCDU5LzZBjAAOIYCQBRyEzIxMjAxMTY2MDQ0Nzg1NTEyNDJ4AKoBCWJpbGxib2FyZNIBAA=="
       },
       "history": [
         {
@@ -615283,6 +615310,12 @@
           "rank": 21,
           "heat_text": "53 万热度",
           "heat_value": 530000
+        },
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 21,
+          "heat_text": "55 万热度",
+          "heat_value": 550000
         }
       ]
     },
@@ -616475,18 +616508,18 @@
       "title": "古代的钢材为什么珍贵？",
       "url": "https://www.zhihu.com/question/570594897",
       "first_seen": "2026-12-27 01:23:59 +0800",
-      "last_seen": "2026-12-27 05:26:54 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
       "first_rank": 14,
-      "latest_rank": 17,
-      "latest_heat_text": "53 万热度",
-      "latest_heat_value": 530000,
+      "latest_rank": 30,
+      "latest_heat_text": "51 万热度",
+      "latest_heat_value": 510000,
       "latest_item": {
         "type": "hot_list_feed",
         "style_type": "1",
-        "id": "16_1798320414.241657",
+        "id": "29_1798346155.491569",
         "card_id": "Q_570594897",
         "feed_specific": {
-          "answer_count": 34
+          "answer_count": 37
         },
         "target": {
           "title_area": {
@@ -616499,7 +616532,7 @@
             "url": "https://picx.zhimg.com/v2-a51eb08cc21aac346bdfa803d67883cb_r.jpg?source=1940ef5c"
           },
           "metrics_area": {
-            "text": "53 万热度",
+            "text": "51 万热度",
             "font_color": "",
             "background": "",
             "weight": ""
@@ -616514,7 +616547,7 @@
             "url": "https://www.zhihu.com/question/570594897"
           }
         },
-        "attached_info": "Cj8IjJib5+WAxLNPEAMaCDg5MDgxMjI3IM37t5wGMAA4rQFAEHIJNTcwNTk0ODk3eACqAQliaWxsYm9hcmTSAQA="
+        "attached_info": "Cj8ImYq438vRk+kLEAMaCDg5MDgxMjI3IM37t5wGMAA4swFAHXIJNTcwNTk0ODk3eACqAQliaWxsYm9hcmTSAQA="
       },
       "history": [
         {
@@ -616528,6 +616561,12 @@
           "rank": 17,
           "heat_text": "53 万热度",
           "heat_value": 530000
+        },
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 30,
+          "heat_text": "51 万热度",
+          "heat_value": 510000
         }
       ]
     },
@@ -617050,6 +617089,1206 @@
         {
           "observed_at": "2026-12-27 05:26:54 +0800",
           "rank": 29,
+          "heat_text": "53 万热度",
+          "heat_value": 530000
+        }
+      ]
+    },
+    {
+      "key": "Q_2120212078267065143",
+      "title": "13 岁少年遭 6 名同龄人殴打，警方称视频灭失，两个月后却在同学群传播，派出所是否存在失职？应担哪些责任？",
+      "url": "https://www.zhihu.com/question/2120212078267065143",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 1,
+      "latest_rank": 1,
+      "latest_heat_text": "763 万热度",
+      "latest_heat_value": 7630000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "0_1798346155.470278",
+        "card_id": "Q_2120212078267065143",
+        "feed_specific": {
+          "answer_count": 295
+        },
+        "target": {
+          "title_area": {
+            "text": "13 岁少年遭 6 名同龄人殴打，警方称视频灭失，两个月后却在同学群传播，派出所是否存在失职？应担哪些责任？"
+          },
+          "excerpt_area": {
+            "text": "近日，山东淄博的刘先生向华商报大风新闻记者反映，他 13 岁的儿子小刘遭到多名同龄男生殴打。刘先生回忆，2 月 9 日下午 5 点多，小刘出门骑车散心，去了张店区儿童公园。“他出去大概半个小时后，突然给我打来电话，说他遭到了殴打。 到达儿童公园后，刘先生看到儿子对面站了 6 个同龄的孩子，看起来刚刚结束一场打斗。「当时我儿子浑身是土，衣服上都是脚印，脸上也有伤痕。他说他当时骑车经过儿童公园，男孩翟某某突然朝他扔了鞭炮，导致他受到惊吓，下意识喊了一句‘你有病吗’。随后一个小孩就把他的电动车钥匙拔了下来，几个人相互扔来扔去戏耍他，并将钥匙踩坏。我儿子上前理论，却遭到几人的轮番殴打。」 刘先生说，这些参加殴打的孩子年龄大多是 13 岁，都是男孩。「他们有人用打火机烧我儿子的脸，在他耳朵边炸鞭炮，还抓了土往他嘴里塞，几个孩子拿着手机全程拍摄视频，行径非常恶劣。」 「当时有现场围观的群众报了警，很快有警察到了现场，出警的是淄博市公安局张店分局体育场派出所的民警。」刘先生说，「有一个孩子胸前挂了运动相机，记录了全过程。」 4 月初，派出所民警通知刘先生去领取处理文书。「我看到那些材料中，写着我儿子殴打了他人，把他从受害者变成了施暴者。包括我儿子在内的 7 人，因为都不满 14 岁，都被出具了一张《不予行政处罚决定书》，让回家严加管教。」 「我当时就特别气愤，这些内容根本不符合事实，我儿子被 6 人殴打，现在却变成了他殴打他人，这些文书我无法接受，也没有签字确认。」刘先生说，「我曾提出，现场的视频完整拍摄了全过程，民警应该根据视频进一步核实事发经过，却被告知，这些证据已经灭失了，无法查证。」 记者从 7 份《不予行政处罚决定书》中看到，涉案的翟某某、王某某、赵某某存在对小刘的殴打行为，被责令监护人严加管教。另外 3 人陈某某、付某某、郭某某均称自己未殴打小刘，且现场无监控录像，警方认定 3 人殴打小刘的事实不清，证据不足，违法事实不能成立。小刘的同学告诉他，他 2 月 9 日被殴打的视频在同学群聊中大量传播，有人将他被打时扭曲的表情单独截图，发到了学校「表白墙」上 父亲称 13 岁儿子遭多名男生殴打：打火机烧脸、耳边炸鞭，因不满 14 岁未被处罚；「警方称视频灭失，2 月后却在同学中传播」，家长起诉派出所"
+          },
+          "image_area": {
+            "url": "https://pic3.zhimg.com/v2-13fcd593c531778d93489e82f89bd0e0_1440w.jpg"
+          },
+          "metrics_area": {
+            "text": "763 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2120212078267065143"
+          }
+        },
+        "attached_info": "CkoImYq438vRk+kLEAMaCTEyMjQwMzc1MSC/lr7ZBjAAOMsFQAByEzIxMjAyMTIwNzgyNjcwNjUxNDN4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 1,
+          "heat_text": "763 万热度",
+          "heat_value": 7630000
+        }
+      ]
+    },
+    {
+      "key": "Q_2120283015544955853",
+      "title": "美军军舰被拍到出现在古巴近海，距离海滩约 12 公里，释放了什么信号？美古发生军事冲突的可能性有多大？",
+      "url": "https://www.zhihu.com/question/2120283015544955853",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 2,
+      "latest_rank": 2,
+      "latest_heat_text": "678 万热度",
+      "latest_heat_value": 6780000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "1_1798346155.472345",
+        "card_id": "Q_2120283015544955853",
+        "feed_specific": {
+          "answer_count": 152
+        },
+        "target": {
+          "title_area": {
+            "text": "美军军舰被拍到出现在古巴近海，距离海滩约 12 公里，释放了什么信号？美古发生军事冲突的可能性有多大？"
+          },
+          "excerpt_area": {
+            "text": "在美方威胁对古巴采取军事行动之际，多家外媒 25 日报道称，有目击者 24 日拍摄到一艘美军军舰出现在古巴近海海域。 路透社报道说，一名游轮乘客 24 日在古巴附近海域拍摄到美国海军军舰照片和视频，并发布在社交媒体上。画面显示，一艘军舰正在距离拍摄者不远处的海面行驶，甲板上停有多架直升机。路透社称，经比对舰尾、甲板特征及历史照片，确认该舰为美海军「赫谢尔·伍迪·威廉姆斯」号远征移动基地舰。这艘军舰当时距离古巴科瓦鲁维亚斯海滩约 12 公里，该海滩距古巴首都哈瓦那约 10 小时车程。 美国广播公司报道说，有人 24 日上午从古巴东端海岸附近的一艘游轮上拍摄到这艘军舰「正驶向古巴」。当被问及该舰情况及位置时，美军南方司令部一名官员提供了本周早些时候发布的一份声明，称「美军南方司令部正在加勒比地区开展一系列海上和两栖训练活动，包括在古巴关塔那摩湾美国海军基地附近区域」。 美国国防部一名官员用此前提供的一份声明回应美国广播公司称，这是「美军为支持全球训练和演习而进行的调动，是维持军事战备的常规部分」，并称国防部「随时准备执行总司令指示的任何任务」。 美军远征移动基地舰是一种海上前沿作战基地，无需依赖陆地军事基础设施，可在海上提供指挥、集结、维修、中转和投送等支援能力。 据美国媒体近日披露，美国政府正加紧策划对古巴实施军事打击或秘密袭击。美军南方司令部发言人 21 日说，美军在加勒比海地区举行了一系列海上与两栖演习，地点包括古巴关塔那摩美国海军基地附近。美国总统特朗普 24 日称，美方将评估是否对古巴采取军事行动，并在未来几周内作出决定。 美方威胁对古巴采取军事行动引起国际社会普遍关注和担忧，不少国家均明确反对针对古巴的武力威胁。美国国内也有观点认为，对古巴滥用武力将给美国自身带来难以预料的后果。美军军舰被拍到出现在古巴近海，甲板上停有多架直升机，军舰距离海滩约 12 公里，若靠岸驾车前往其首都仅需 10 小时"
+          },
+          "image_area": {
+            "url": "https://pic4.zhimg.com/v2-f033c8a4481d90e5328cd4894c37ad75_1440w.jpg"
+          },
+          "metrics_area": {
+            "text": "678 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2120283015544955853"
+          }
+        },
+        "attached_info": "CkoImYq438vRk+kLEAMaCTEyMjQwNTc0NiDPmr/ZBjAAONgCQAFyEzIxMjAyODMwMTU1NDQ5NTU4NTN4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 2,
+          "heat_text": "678 万热度",
+          "heat_value": 6780000
+        }
+      ]
+    },
+    {
+      "key": "Q_2120261892128167228",
+      "title": "怎么看马斯克公开 Grok 训练细节，22 万张 GB300 只需 20 天就能训练 3.6T 模型？",
+      "url": "https://www.zhihu.com/question/2120261892128167228",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 3,
+      "latest_rank": 3,
+      "latest_heat_text": "303 万热度",
+      "latest_heat_value": 3030000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "2_1798346155.473646",
+        "card_id": "Q_2120261892128167228",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 47
+        },
+        "target": {
+          "title_area": {
+            "text": "怎么看马斯克公开 Grok 训练细节，22 万张 GB300 只需 20 天就能训练 3.6T 模型？"
+          },
+          "excerpt_area": {
+            "text": "12 月 26 日，马斯克在 X 上接连披露了下一代 Grok 的大量训练细节：3.6 万亿参数，采用循环架构（k=2）。训练数据规模达到 130 万亿 Token。使用 22 万张 GB300，预计仅需 20 天完成训练。训练计算量达到 2.5 × 10²⁶ FLOPs，最低计算精度为 BF16。放弃原有 JAX 技术栈，自研 C/C++ 训练框架，将预计训练时间从超过半年缩短至 20 天。 更有意思的是，马斯克表示，目前他们甚至有大量富余算力，真正的瓶颈在于网络通信，最终还需要星链软件团队协助解决。 此外，马斯克此前还透露，3.6T 模型由于推理成本过高，将主要用于充当教师模型和强化学习评估器。 在各大闭源模型厂商连参数量都不愿公开的今天，马斯克却几乎把下一代模型的训练家底都交代了。"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/50/v2-edf07f5a4ae64eca10eeddde7957984d_b.jpg"
+          },
+          "metrics_area": {
+            "text": "303 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2120261892128167228"
+          }
+        },
+        "attached_info": "CkoImYq438vRk+kLEAMaCTEyMjQwNTIwMiCj877ZBjAAON0BQAJyEzIxMjAyNjE4OTIxMjgxNjcyMjh4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 3,
+          "heat_text": "303 万热度",
+          "heat_value": 3030000
+        }
+      ]
+    },
+    {
+      "key": "Q_2120432258137976834",
+      "title": "黑客借助 AI 攻击多家银企直联支付账户，有企业被盗百万元，将造成哪些影响？企业安全防护体系还能应对吗？",
+      "url": "https://www.zhihu.com/question/2120432258137976834",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 4,
+      "latest_rank": 4,
+      "latest_heat_text": "281 万热度",
+      "latest_heat_value": 2810000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "3_1798346155.474470",
+        "card_id": "Q_2120432258137976834",
+        "card_label": {
+          "type": "new",
+          "icon": "https://pic2.zhimg.com/80/v2-a4b0b52b561281109c51e4957cb20130_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-10ef6526c602e55a8c606e46aa0cc586_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 26
+        },
+        "target": {
+          "title_area": {
+            "text": "黑客借助 AI 攻击多家银企直联支付账户，有企业被盗百万元，将造成哪些影响？企业安全防护体系还能应对吗？"
+          },
+          "excerpt_area": {
+            "text": "PANews 12 月 26 日消息，据财新报道，近日有支付行业人士反映，超过 50 家第三方支付机构的银企直连业务端口结算账户遭黑客借助 AI 工具入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生于 12 月 24 日夜间。财新称，这是自 2026 年 9 月末全球金融系统遭遇 AI 密集攻击以来，首个发生在中国大陆的相关案例。 据支付行业人士透露，攻击者利用金蝶、用友等 ERP 系统及企业 OA 系统的漏洞进入企业内部系统，修改代码后向银行发送划款指令，部分攻击还涉及第三方支付机构提供的银企直连接口。两名业内人士证实，有企业通过上海一家第三方支付机构的代理商（即第四方机构）提供的接口遭到攻击，资金损失达数百万元。黑客借助 AI 攻击多家银企直联支付账户，有企业被盗划数百万元"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/50/v2-16991e6ad6d22b34054b6a6dfb02c1b3_b.jpg"
+          },
+          "metrics_area": {
+            "text": "281 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2120432258137976834"
+          }
+        },
+        "attached_info": "CkkImYq438vRk+kLEAMaCTEyMjQwNzE4NyDOsMHZBjAAOEtAA3ITMjEyMDQzMjI1ODEzNzk3NjgzNHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 4,
+          "heat_text": "281 万热度",
+          "heat_value": 2810000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119496449226569316",
+      "title": "如何看待前 11 月 20 万元以上汽车品牌销量出炉，小米以 38.79 万辆超过宝马，位居第二，仅次于特斯拉？",
+      "url": "https://www.zhihu.com/question/2119496449226569316",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 5,
+      "latest_rank": 5,
+      "latest_heat_text": "211 万热度",
+      "latest_heat_value": 2110000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "4_1798346155.475068",
+        "card_id": "Q_2119496449226569316",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 45
+        },
+        "target": {
+          "title_area": {
+            "text": "如何看待前 11 月 20 万元以上汽车品牌销量出炉，小米以 38.79 万辆超过宝马，位居第二，仅次于特斯拉？"
+          },
+          "excerpt_area": {
+            "text": "【 CNMO 科技消息】近日，@中汽数研 发布的终端零售数据显示，2026 年 1-11 月，起售价 20 万元以上汽车品牌销量排名中，特斯拉以 44.45 万辆位居第一，同比下降 16.4%；小米以 38.79 万辆排名第二，同比增长 7.3%。 CNMO 科技注意到，排名第三至第五的品牌分别为宝马、理想和奥迪，累计销量依次为 37.62 万辆、 36.24 万辆和 31.19 万辆。其中，宝马同比下降 21.4%，理想同比微增 0.1%，奥迪同比下降 30.4%。奔驰以 29.13 万辆排名第六，同比下降 31.9%；问界以 27.16 万辆排名第七。 极氪、蔚来和丰田分列第八至第十位，销量分别为 23.65 万辆、 21.58 万辆和 21.26 万辆。极氪同比增长 40.5%，蔚来同比增长 48.1%，丰田同比下降 26.2%。第 11 至第 15 位依次为别克、腾势、岚图、大众和坦克，销量分别为 17.82 万辆、 13.56 万辆、 10.32 万辆、 8.23 万辆和 7.99 万辆。 第 16 至第 20 位分别为小鹏、魏牌、比亚迪、沃尔沃和智己，销量依次为 7.92 万辆、 7.68 万辆、 7.64 万辆、 7.57 万辆和 7.18 万辆。其中，小鹏同比增长 51.1%，是榜单 20 个品牌中同比增幅最高的品牌；智己同比增长 6.0%。从系别看，前 20 名中共有 13 个自主品牌，德系品牌 4 个，美系品牌 2 个，日系品牌 1 个。"
+          },
+          "image_area": {
+            "url": "https://pic2.zhimg.com/v2-ca29a718258f4bc756bca9122dd3cd5d_1440w.png"
+          },
+          "metrics_area": {
+            "text": "211 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119496449226569316"
+          }
+        },
+        "attached_info": "CkkImYq438vRk+kLEAMaCTEyMjM4NDczMCDD4bPZBjAAOH9ABHITMjExOTQ5NjQ0OTIyNjU2OTMxNngAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 5,
+          "heat_text": "211 万热度",
+          "heat_value": 2110000
+        }
+      ]
+    },
+    {
+      "key": "Q_2118048594477462484",
+      "title": "黑豹演员莱蒂希娅·赖特称卧推 130 公斤遭网友质疑，该成绩达成难度有多大？",
+      "url": "https://www.zhihu.com/question/2118048594477462484",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 6,
+      "latest_rank": 6,
+      "latest_heat_text": "206 万热度",
+      "latest_heat_value": 2060000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "5_1798346155.475873",
+        "card_id": "Q_2118048594477462484",
+        "feed_specific": {
+          "answer_count": 91
+        },
+        "target": {
+          "title_area": {
+            "text": "黑豹演员莱蒂希娅·赖特称卧推 130 公斤遭网友质疑，该成绩达成难度有多大？"
+          },
+          "excerpt_area": {
+            "text": "近日，在《复仇者联盟 5》中饰演瓦坎达公主苏睿的女演员莱蒂希娅·赖特（Letitia Wright），因在采访中透露自己的卧推成绩，引发社交媒体和健身圈热议。 采访中，赖特先是表示自己能够卧推 230 磅（约 104 公斤），第二次又提到了 130 公斤的成绩。面对网友对这一数字的质疑，她更是直接回应：「那些说我卧推重量造假的人，来我健身房看看就知道了。」 不过，这番表态并没有平息争议，反而让更多网友开始讨论她的真实力量水平。赖特平时给人的印象相当纤瘦，体重约 100 斤左右，而卧推 104 公斤甚至 130 公斤，对于女性健身者来说都是非常惊人的成绩，已经接近甚至超过部分职业力量举选手的竞技水平。 也正因如此，不少网友对她能否完成这一重量表示怀疑，认为仅凭采访中的说法还不足以令人信服。也有网友认为她可能根本不懂卧推是什么，以为记者问得是倒蹬之类的可以上更大重量的动作。 目前，争议的焦点仍在于她究竟能否完成自己所说的卧推重量。赖特则已经放话，质疑者不妨亲自到她的健身房一探究竟。 女黑豹演员称自己卧推 130 公斤 网友质疑真实性"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-6ae785f26858528716f4107561f9d7da.png"
+          },
+          "metrics_area": {
+            "text": "206 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2118048594477462484"
+          }
+        },
+        "attached_info": "CkoImYq438vRk+kLEAMaCTEyMjM0MTUyMSDY2J7ZBjAAOIIBQAVyEzIxMTgwNDg1OTQ0Nzc0NjI0ODR4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 6,
+          "heat_text": "206 万热度",
+          "heat_value": 2060000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119369770411757974",
+      "title": "马斯克明年计划采购 2500 亿美元的英伟达芯片，全世界买英伟达都要排队，凭什么他可以大量采购？",
+      "url": "https://www.zhihu.com/question/2119369770411757974",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 7,
+      "latest_rank": 7,
+      "latest_heat_text": "179 万热度",
+      "latest_heat_value": 1790000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "6_1798346155.476770",
+        "card_id": "Q_2119369770411757974",
+        "feed_specific": {
+          "answer_count": 48
+        },
+        "target": {
+          "title_area": {
+            "text": "马斯克明年计划采购 2500 亿美元的英伟达芯片，全世界买英伟达都要排队，凭什么他可以大量采购？"
+          },
+          "excerpt_area": {
+            "text": "据纽约时报报道，有知情人士透露，马斯克明年将计划购买 2500 亿美元的英伟达芯片，这占到英伟达明年预计销售额的三分之一，而且为了方便马斯克插队，老黄说「谁先建好数据中心就先给谁」，这妥妥的给马斯克量身定制的规则，哥俩这么好的吗？"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-069c7bc04d13e8d438de267ca1435a8a_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "179 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119369770411757974"
+          }
+        },
+        "attached_info": "CkoImYq438vRk+kLEAMaCTEyMjM3ODUyMiDJ9bHZBjAAOKoBQAZyEzIxMTkzNjk3NzA0MTE3NTc5NzR4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 7,
+          "heat_text": "179 万热度",
+          "heat_value": 1790000
+        }
+      ]
+    },
+    {
+      "key": "Q_2120446047357101411",
+      "title": "上海乘客被上海出租车司机辱骂抢手机，警方已行政立案，司机可能面临哪些处罚？如何真正提升司机服务质量？",
+      "url": "https://www.zhihu.com/question/2120446047357101411",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 8,
+      "latest_rank": 8,
+      "latest_heat_text": "153 万热度",
+      "latest_heat_value": 1530000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "7_1798346155.477180",
+        "card_id": "Q_2120446047357101411",
+        "card_label": {
+          "type": "new",
+          "icon": "https://pic2.zhimg.com/80/v2-a4b0b52b561281109c51e4957cb20130_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-10ef6526c602e55a8c606e46aa0cc586_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 26
+        },
+        "target": {
+          "title_area": {
+            "text": "上海乘客被上海出租车司机辱骂抢手机，警方已行政立案，司机可能面临哪些处罚？如何真正提升司机服务质量？"
+          },
+          "excerpt_area": {
+            "text": "12 月 24 日，吴女士因网约车难约，在上海铁路大厦酒店南门附近选择强生出租车，双方因上车位置起争执，司机陈某情绪激动出言辱骂，并下车抢夺吴女士手机。 吴女士投诉司机辱骂并抢夺其手机，事后双方先到天目西路派出所，后由上海铁路公安处上海站派出所介入，并出具了对「陈某侮辱案」行政案件立案告知书。 新规落地前后，上海市交通委披露，全市合规网约车 10.2 万辆、巡游出租车 2.2 万辆，出租汽车日均订单约 200 万单，超八成通过网络预约完成。按全部合规运力粗略测算，单车日均约 16 单。强生交通集团数智运营中心主任汤健介绍，旗下巡游出租车日均订单从新规前 12 单至 13 单提升至 23 单上下，日营收由 500 多元增至 800 至 900 元，公里利用率从 45% 升至 60% 以上。（来源：都市现场、海报新闻 编辑：古月）女子在上海打车和司机发生冲突遭辱骂，拿出手机拍摄时被抢夺，警方已立案"
+          },
+          "image_area": {
+            "url": ""
+          },
+          "metrics_area": {
+            "text": "153 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2120446047357101411"
+          }
+        },
+        "attached_info": "CkkImYq438vRk+kLEAMaCTEyMjQwNzQ2NSClysHZBjAAOCNAB3ITMjEyMDQ0NjA0NzM1NzEwMTQxMXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 8,
+          "heat_text": "153 万热度",
+          "heat_value": 1530000
+        }
+      ]
+    },
+    {
+      "key": "Q_2113993657217033749",
+      "title": "爱奇艺自制综艺《一年一度笑声大会》，叫板腾讯《喜人奇妙夜 3》，你觉得谁会赢？",
+      "url": "https://www.zhihu.com/question/2113993657217033749",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 9,
+      "latest_rank": 9,
+      "latest_heat_text": "152 万热度",
+      "latest_heat_value": 1520000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "8_1798346155.477952",
+        "card_id": "Q_2113993657217033749",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 41
+        },
+        "target": {
+          "title_area": {
+            "text": "爱奇艺自制综艺《一年一度笑声大会》，叫板腾讯《喜人奇妙夜 3》，你觉得谁会赢？"
+          },
+          "excerpt_area": {
+            "text": "《一年一度笑声大会》官宣的阵容，15 个明星嘉宾，都不是干活的人，感觉形式大于内容，不看好。"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/80/v2-ca1950d16459b1246285f2c4da5f873a_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "152 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2113993657217033749"
+          }
+        },
+        "attached_info": "CkkImYq438vRk+kLEAMaCTEyMjIyNjQzNCDj1+PYBjAAOEBACHITMjExMzk5MzY1NzIxNzAzMzc0OXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 9,
+          "heat_text": "152 万热度",
+          "heat_value": 1520000
+        }
+      ]
+    },
+    {
+      "key": "Q_2120074969111606104",
+      "title": "斯坦福大学博士生称 Claude 擅自删除科研蛋白质数据，这类行为该如何防范？",
+      "url": "https://www.zhihu.com/question/2120074969111606104",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 10,
+      "latest_rank": 10,
+      "latest_heat_text": "146 万热度",
+      "latest_heat_value": 1460000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "9_1798346155.478522",
+        "card_id": "Q_2120074969111606104",
+        "feed_specific": {
+          "answer_count": 44
+        },
+        "target": {
+          "title_area": {
+            "text": "斯坦福大学博士生称 Claude 擅自删除科研蛋白质数据，这类行为该如何防范？"
+          },
+          "excerpt_area": {
+            "text": "【斯坦福大学博士生：Claude 擅自删除蛋白质数据】 12 月 25 日，斯坦福大学计算机科学博士生 Fang Wu 发帖称，他们在开发蛋白质推理基础模型 Proteo-R2 时，发现 Claude Opus 未经告知，擅自删除了训练数据中部分完整蛋白质序列。研究团队推测，模型此举可能出于生物安全考虑。由于事先毫不知情，他们直到人工检查单条数据样本时，才发现序列缺失。将这些序列恢复后，Proteo-R2 在同源蛋白上的泛化能力明显提升。 Fang Wu 表示，模型可以拒绝有风险的请求，但绝不能在不告知研究人员的情况下修改科研数据。他还提醒同行，务必审查 Opus 生成的每一行代码和每一次数据转换。"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/80/v2-98216d396024cd280cdcca9553686f41_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "146 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2120074969111606104"
+          }
+        },
+        "attached_info": "CkoImYq438vRk+kLEAMaCTEyMjM5ODUwMCCNl7zZBjAAOIMBQAlyEzIxMjAwNzQ5NjkxMTE2MDYxMDR4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 10,
+          "heat_text": "146 万热度",
+          "heat_value": 1460000
+        }
+      ]
+    },
+    {
+      "key": "Q_2118297083073582385",
+      "title": "如何看待张雪悬赏 1000 万约孙继海与董路踢一场？口头承诺「喝麻了但算数」具备法律效力吗？",
+      "url": "https://www.zhihu.com/question/2118297083073582385",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 11,
+      "latest_rank": 11,
+      "latest_heat_text": "126 万热度",
+      "latest_heat_value": 1260000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "10_1798346155.479096",
+        "card_id": "Q_2118297083073582385",
+        "feed_specific": {
+          "answer_count": 56
+        },
+        "target": {
+          "title_area": {
+            "text": "如何看待张雪悬赏 1000 万约孙继海与董路踢一场？口头承诺「喝麻了但算数」具备法律效力吗？"
+          },
+          "excerpt_area": {
+            "text": "12 月 19 日，张雪在一则孙继海相关视频下留言「和董路踢一场」，随后晒出评论时的录屏并配文：谁赢了，张雪机车赞助 1000 万。 19 日晚，张雪在讨论此事的相关视频下回应此次千万悬赏，张雪评论：是喝麻了，但是算数。 有网友评论：黄健翔说不合法。对此，张雪回复：这是赞助，争夺赞助商，有啥不合法。 公开资料显示，孙继海，1977 年 9 月 30 日出生于辽宁省大连市庄河市横道河乡，中国前足球运动员，司职中后卫 / 边后卫 / 后腰等多个位置，是第一位在英超联赛中进球并入选英格兰足球名人堂的中国球员，现任中国国家男子足球队助理教练，中国足球发展基金会理事会理事、辽宁省足球协会副主席。孙继海在他的职业生涯中，夺得过 4 次甲 A 联赛的冠军，2 次超霸杯冠军，2 次足协杯冠军，1 次中国足协超级杯冠军和 1 次英甲冠军。 董路，1969 年 8 月 5 日出生于吉林通化，中国媒体评论人、足球评论员、乐播足球创始人、中国足球小将 2014 队主教练。2026 年 6 月 2 日，主教练董路率领的中国足球小将 2014 队（U12 年龄段）在意大利杯决赛中以点球大战击败英超埃弗顿梯队，夺得冠军，为中国青训写下里程碑式的一页。 近年来，董路与孙继海等传统青训从业者之间，理念分歧与利益摩擦持续发酵，孙继海去年曾在社交媒体平台激烈地表示中国足球小将像「马戏团」。 今年 6 月，董路首度公开回应了他与孙继海的争端。董路表示，双方的矛盾点根本不是青训理念，而是在争夺「话语权」。董路说，自己是传统青训圈子的「闯入者」，这个圈子原本以退役球员为核心，他们决定了这个圈子的理念，而自己没有资历却拥有巨大的影响力，影响了传统圈子在公众心目中的评价。（希隆） "
+          },
+          "image_area": {
+            "url": "https://pic4.zhimg.com/v2-76cadf27acbcae3aed7861cad9dd2339_1440w.jpg"
+          },
+          "metrics_area": {
+            "text": "126 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2118297083073582385"
+          }
+        },
+        "attached_info": "CkkImYq438vRk+kLEAMaCTEyMjM0NTcyOCDEp6LZBjAAOGBACnITMjExODI5NzA4MzA3MzU4MjM4NXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 11,
+          "heat_text": "126 万热度",
+          "heat_value": 1260000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119926643947066064",
+      "title": "尊界 S800 高速行驶途中前挡板疑似因风阻脱落，前挡板主要起什么作用？外饰件脱落有哪些安全隐患？",
+      "url": "https://www.zhihu.com/question/2119926643947066064",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 12,
+      "latest_rank": 12,
+      "latest_heat_text": "122 万热度",
+      "latest_heat_value": 1220000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "11_1798346155.480276",
+        "card_id": "Q_2119926643947066064",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 86
+        },
+        "target": {
+          "title_area": {
+            "text": "尊界 S800 高速行驶途中前挡板疑似因风阻脱落，前挡板主要起什么作用？外饰件脱落有哪些安全隐患？"
+          },
+          "excerpt_area": {
+            "text": "具体请看视频"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/80/v2-08f170b15901a3fc0e72272d18da1464_1440w.webp?source=1def8aca"
+          },
+          "metrics_area": {
+            "text": "122 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119926643947066064"
+          }
+        },
+        "attached_info": "CkkImYq438vRk+kLEAMaCTEyMjM5NzAwOCDqgrrZBjAAOHxAC3ITMjExOTkyNjY0Mzk0NzA2NjA2NHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 12,
+          "heat_text": "122 万热度",
+          "heat_value": 1220000
+        }
+      ]
+    },
+    {
+      "key": "Q_2113321507061490690",
+      "title": "公司强制每周六开会、缺会就扣钱，扣了一千多工资，法院最后判决全退了，为什么？",
+      "url": "https://www.zhihu.com/question/2113321507061490690",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 13,
+      "latest_rank": 13,
+      "latest_heat_text": "117 万热度",
+      "latest_heat_value": 1170000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "12_1798346155.480642",
+        "card_id": "Q_2113321507061490690",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 37
+        },
+        "target": {
+          "title_area": {
+            "text": "公司强制每周六开会、缺会就扣钱，扣了一千多工资，法院最后判决全退了，为什么？"
+          },
+          "excerpt_area": {
+            "text": "周末开会、周末培训…职场中，用人单位在休息日安排活动并不少见。若活动要求考勤，未到岗还要扣款，是否算作加班？公司能否以「非生产经营性加班」为由不付加班费？近日，福建省福州市鼓楼区人民法院审结了一起劳动争议案件。 2022 年 8 月，陆某入职福建某信息通信公司（以下简称「甲公司」）。2024 年 11 月起，甲公司安排陆某每周六到公司参加管理层周例会及部门工作例会，并对周六「未加班」或请假，按每日 200 元、半日 100 元的标准扣罚工资。截至 2025 年 9 月共计扣罚陆某工资 1700 元。 2025 年 9 月，甲公司以「经营遭遇严重困难、岗位因部门方向调整而缩减」为由，向陆某发出《解除劳动合同关系通知书》。 因双方就休息日加班工资、解除劳动合同等事宜未能达成一致，陆某向仲裁机关申请劳动仲裁。甲公司不服仲裁裁决，诉至鼓楼法院，请求判令无需支付陆某休息日加班工资、违法解除劳动合同赔偿金等。 陆某认为甲公司周六开会属于加班，应支付休息日加班工资。甲公司主张周六召开的管理层周例会及部门工作例会，属于管理性、讨论性活动，并非生产经营性加班，且陆某作为管理人员，对此安排已知悉且长期未提出异议，应视为双方就此达成一致。 法院经审理认为，根据《中华人民共和国劳动争议调解仲裁法》第六条规定，发生劳动争议，当事人对自己提出的主张，有责任提供证据。甲公司安排陆某在超出法定工作时长的周六参加工作会议，且从陆某提供的考核违规被扣款记录中，陆某周六迟到或请假有进行相应的扣款，可证明陆某在周六参加会议系甲公司安排的休息日加班。甲公司主张与陆某就休息日参加例会达成一致，但并未提供证据予以证明，法院不予采纳。 依照《中华人民共和国劳动法》第四十四条规定，用人单位在休息日安排劳动者工作又不能安排补休的，支付不低于工资的百分之二百的工资报酬。甲公司未有证据证明有安排陆某补休，应向陆某支付休息日加班工资。同时，甲公司安排陆某在超出法定工作时长的周六参加会议，以陆某迟到或请假为由扣款依据不足，所扣罚工资应予以返还。 甲公司在解除通知中称依据《中华人民共和国劳动合同法》第四十条第（三）项规定，与陆某解除劳动关系，但提供的证据不足以证明存在劳动合同订立时所依据的客观情况发生重大变化，致使劳动合同无法履行，也未证明双方经协商未能就变更劳动合同内容达成协议，应承担举证不利后果。因此，甲公司属于违法解除劳动关系，应支付违法解除劳动合同赔偿金。 法官说法：法定休息日是劳动者依法享有的休息时间。若用人单位在休息日安排与工作相关的会议、培训等活动，并通过打卡签到、请假审批、迟到扣款等方式，对活动进行强制性管理，且活动明显占用劳动者休息时间的，该安排通常认定为休息日加班。用人单位以规章制度或「员工长期未提异议」为由，主张不构成加班、不支付加班费的，不能当然免除其法定义务。 法官提醒：企业行使用工管理权应守住法律边界，安排休息日工作应明确加班性质，并依法安排补休或支付加班费；确需在休息日组织活动的，应提前与劳动者沟通，做好考勤记录和补休安排。劳动者若遇类似情况，应注意保存打卡记录、会议通知、扣款信息等证据，依法理性维权。"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/v2-e5c799b58832383bae0b05c4c4a6333f.png"
+          },
+          "metrics_area": {
+            "text": "117 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2113321507061490690"
+          }
+        },
+        "attached_info": "CkkImYq438vRk+kLEAMaCTEyMjIwNTU4NyDm89nYBjAAODxADHITMjExMzMyMTUwNzA2MTQ5MDY5MHgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 13,
+          "heat_text": "117 万热度",
+          "heat_value": 1170000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119714449825321273",
+      "title": "怎么看 Hermes 联创指控 Anthropic 强迫员工认同其理念，称其「极权邪教」，不认同就会被踢出去？",
+      "url": "https://www.zhihu.com/question/2119714449825321273",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 14,
+      "latest_rank": 14,
+      "latest_heat_text": "109 万热度",
+      "latest_heat_value": 1090000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "13_1798346155.482388",
+        "card_id": "Q_2119714449825321273",
+        "card_label": {
+          "type": "hot",
+          "icon": "https://pic2.zhimg.com/80/v2-266e83dbee46dce23b718e0531cb7d3a_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-c89199839c237b87e52f010bb5e7d773_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 27
+        },
+        "target": {
+          "title_area": {
+            "text": "怎么看 Hermes 联创指控 Anthropic 强迫员工认同其理念，称其「极权邪教」，不认同就会被踢出去？"
+          },
+          "excerpt_area": {
+            "text": "12 月 24 日，Nous Research 联合创始人、 Hermes Agent 核心开发者 Teknium 接连发文，指控 Dario 和 Anthropic 对员工的个人立场和科研自由施加严格限制。 他甚至直接表示：They are a totalitarian cult who will kick you out if you dont align, regardless of what you actually believe. 他们就是一个极权主义邪教，无论你内心真正相信什么，只要你不与他们保持一致，就会被踢出去。 Teknium 还披露了两件自己亲身参与的事情：Karpathy 加入 Anthropic 前一周，还在群里兴致勃勃地讨论如何使用 nanoGPT 复现预训练研究，入职当天，相关讨论就彻底中断了。Adam 优化器共同发明者 Kingma 据称因为在与他们合作的论文上署名，差点被 Anthropic 开除。值得注意的是，该论文首页确实特别声明，相关研究是在加入 Anthropic 之前以个人身份完成的。 Teknium 认为，Anthropic 要求员工至少在公开场合表现出对公司意识形态的完全认同，以此换取接触最前沿模型和研究资源的机会。 他还指控 Dario 试图禁止开源 AI 、推动部分 AI 研究非法化，并大规模监控 AI 和相关硬件的使用。 此前，Anthropic 已经公开宣布限制外部用户利用最新 Claude 开展预训练研究，并主动在训练阶段限制部分科研能力的增长，同时明确表示内部研究模型不受上述限制。 目前，Teknium 关于员工受到思想约束及解雇威胁的指控尚未得到独立证实。 如何看待 Anthropic 的企业文化？当一家掌握全球最先进 AI 技术的公司，开始要求顶尖科学家高度认同其安全理念时，企业价值观与个人科研自由之间的边界在哪里？"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/v2-1db47bc85defaca145e0d19c71bec116_1440w.png"
+          },
+          "metrics_area": {
+            "text": "109 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119714449825321273"
+          }
+        },
+        "attached_info": "CkkImYq438vRk+kLEAMaCTEyMjM4ODQwNCDL97bZBjAAOGxADXITMjExOTcxNDQ0OTgyNTMyMTI3M3gAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 14,
+          "heat_text": "109 万热度",
+          "heat_value": 1090000
+        }
+      ]
+    },
+    {
+      "key": "Q_2120462168848180549",
+      "title": "2026 年国产电脑产业有哪些标志性进展？如何看待鸿蒙电脑累计发货量破 100 万？",
+      "url": "https://www.zhihu.com/question/2120462168848180549",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 16,
+      "latest_rank": 16,
+      "latest_heat_text": "102 万热度",
+      "latest_heat_value": 1020000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "15_1798346155.484184",
+        "card_id": "Q_2120462168848180549",
+        "card_label": {
+          "type": "new",
+          "icon": "https://pic2.zhimg.com/80/v2-a4b0b52b561281109c51e4957cb20130_1440w.png",
+          "night_icon": "https://pic3.zhimg.com/80/v2-10ef6526c602e55a8c606e46aa0cc586_1440w.png"
+        },
+        "feed_specific": {
+          "answer_count": 40
+        },
+        "target": {
+          "title_area": {
+            "text": "2026 年国产电脑产业有哪些标志性进展？如何看待鸿蒙电脑累计发货量破 100 万？"
+          },
+          "excerpt_area": {
+            "text": "AI 正在改变人们使用电脑的方式，也给国产电脑产业带来了新的发展机遇。回顾 2026 年，有哪些变化值得关注？这些变化又将给产业发展带来哪些影响？"
+          },
+          "image_area": {
+            "url": "https://pic2.zhimg.com/50/v2-dc317caf7331021c18544b6d41c31627_b.jpg"
+          },
+          "metrics_area": {
+            "text": "102 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2120462168848180549"
+          }
+        },
+        "attached_info": "CkkImYq438vRk+kLEAMaCTEyMjQwNzc5OSCp6MHZBjAAODhAD3ITMjEyMDQ2MjE2ODg0ODE4MDU0OXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 16,
+          "heat_text": "102 万热度",
+          "heat_value": 1020000
+        }
+      ]
+    },
+    {
+      "key": "Q_528985239",
+      "title": "理论物理专业真的是穷一辈子的专业吗?",
+      "url": "https://www.zhihu.com/question/528985239",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 17,
+      "latest_rank": 17,
+      "latest_heat_text": "97 万热度",
+      "latest_heat_value": 970000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "16_1798346155.484604",
+        "card_id": "Q_528985239",
+        "feed_specific": {
+          "answer_count": 176
+        },
+        "target": {
+          "title_area": {
+            "text": "理论物理专业真的是穷一辈子的专业吗?"
+          },
+          "excerpt_area": {
+            "text": "题主高三，还有 40 多天高考，专业选择有些迷茫，小时候的梦想就是当一名科学家，物理和生物成绩不错，对用物理法则解释自然规律有着浓厚的兴趣，对于人的大脑工作原理也有着浓厚的兴趣 (性格测试结果是 intp)，向往着科研的生活，但家境实属一般，父亲高一病逝，母亲有个不太稳定的夜班的工作，又想尽早赚钱尽孝，又想做那个「仰望星空」的人。不太在乎赚钱多少，生物方面的专业已经被网上的所谓的「天坑专业」的言论吓倒，于是就想选择理论物理专业，又听我们班班主任 (物理老师) 说别选理论物理专业，不然就是一辈子吃不上饭。有些迷茫，也考虑过通讯工程，软件工程，电子信息工程的专业，但最终觉得不是自己最想要的。麻烦过来的人帮忙指点一下，感谢万分"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/80/v2-a9b8b72347a85f580ac1e31c8db2e0cb_720w.png"
+          },
+          "metrics_area": {
+            "text": "97 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/528985239"
+          }
+        },
+        "attached_info": "Cj8ImYq438vRk+kLEAMaCDc5ODM0MjUyIL6q/ZIGMAA4iAhAEHIJNTI4OTg1MjM5eACqAQliaWxsYm9hcmTSAQA="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 17,
+          "heat_text": "97 万热度",
+          "heat_value": 970000
+        }
+      ]
+    },
+    {
+      "key": "Q_2118666051231785831",
+      "title": "不同文明的神话为何常出现洪水灭世的情节？",
+      "url": "https://www.zhihu.com/question/2118666051231785831",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 19,
+      "latest_rank": 19,
+      "latest_heat_text": "59 万热度",
+      "latest_heat_value": 590000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "18_1798346155.485678",
+        "card_id": "Q_2118666051231785831",
+        "feed_specific": {
+          "answer_count": 22
+        },
+        "target": {
+          "title_area": {
+            "text": "不同文明的神话为何常出现洪水灭世的情节？"
+          },
+          "excerpt_area": {
+            "text": ""
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/v2-7d15f48dc3fe0b8e0a4cdbb2f1f338e1.png"
+          },
+          "metrics_area": {
+            "text": "59 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2118666051231785831"
+          }
+        },
+        "attached_info": "CkkImYq438vRk+kLEAMaCTEyMjM1NjQxNiDl1qfZBjAAOC5AEnITMjExODY2NjA1MTIzMTc4NTgzMXgAqgEJYmlsbGJvYXJk0gEA"
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 19,
+          "heat_text": "59 万热度",
+          "heat_value": 590000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119823562454463607",
+      "title": "罗素兄弟回应《复联 5》负面评价，称影片面向儿童观众，超级英雄电影究竟应该拍给谁看？",
+      "url": "https://www.zhihu.com/question/2119823562454463607",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 20,
+      "latest_rank": 20,
+      "latest_heat_text": "56 万热度",
+      "latest_heat_value": 560000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "19_1798346155.485946",
+        "card_id": "Q_2119823562454463607",
+        "feed_specific": {
+          "answer_count": 105
+        },
+        "target": {
+          "title_area": {
+            "text": "罗素兄弟回应《复联 5》负面评价，称影片面向儿童观众，超级英雄电影究竟应该拍给谁看？"
+          },
+          "excerpt_area": {
+            "text": "在回应《复仇者联盟 5》（《Avengers: Doomsday》）受到的负面评价时，乔·罗素说：「I think people forget sometimes that these are kids' movies. I'm glad adults watch them. But at the end of the day, they're meant to work on a level that appeals to that 10-year-old in us.」 大意是： 「我觉得有时候人们会忘记，这些是儿童电影。我很高兴成年人也会观看，但归根结底，它们应该能够触动我们每个人内心那个 10 岁的孩子。」 他还补充，漫威电影面向不同年龄、不同社会背景的全球观众，因此有时需要用 10 岁孩子也能理解的方式来表达主题。采访原文"
+          },
+          "image_area": {
+            "url": "https://pica.zhimg.com/v2-4919daac6af07e2aae949da7de17795c.png"
+          },
+          "metrics_area": {
+            "text": "56 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119823562454463607"
+          }
+        },
+        "attached_info": "CkoImYq438vRk+kLEAMaCTEyMjM5MzExMiDpwrjZBjAAOJEBQBNyEzIxMTk4MjM1NjI0NTQ0NjM2MDd4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 20,
+          "heat_text": "56 万热度",
+          "heat_value": 560000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119906901316072178",
+      "title": "如何看待山东大学李嘉旻、刘建亚的论文《素数变量方程与物理学中的宇称不守恒》？",
+      "url": "https://www.zhihu.com/question/2119906901316072178",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 22,
+      "latest_rank": 22,
+      "latest_heat_text": "55 万热度",
+      "latest_heat_value": 550000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "21_1798346155.487486",
+        "card_id": "Q_2119906901316072178",
+        "feed_specific": {
+          "answer_count": 23
+        },
+        "target": {
+          "title_area": {
+            "text": "如何看待山东大学李嘉旻、刘建亚的论文《素数变量方程与物理学中的宇称不守恒》？"
+          },
+          "excerpt_area": {
+            "text": "摘要: 素数看似随机地散落在数轴上，Riemann 却从一组关于临界线对称的零点中读出了它们的分布。素数之间的关系越复杂，我们就越需要去寻找更大的对称性吗？不，这一次，我们要寻找的恰恰是对称性背后的不对称性。巧合的是，自然界中最深刻的不对称性之一，便是弱相互作用中的宇称不守恒。引向这一发现的，正是杨振宁和李政道当年的追问——自然界真的不分左右吗？ 我们在研究两个素数之和时，第一次用投影法捕捉到了这种不对称。所用的投影，正是物理学中的宇称投影。后来，我们一路从多项式走到指数序列。令我们惊讶的是，这些看似相去甚远的素数问题，归结起来竟只需用到 DirichletL 函数。我们渐渐意识到，求解素数变量方程，就是物理学中探测宇称不守恒的算术对应。 我们相信，素数分布里藏着宇宙的规律。素数变量方程与物理学中的宇称不守恒 李嘉旻 刘建亚 - 数学国家高层次人才培养中心"
+          },
+          "image_area": {
+            "url": "https://pic1.zhimg.com/v2-4413bd996e2823acac25267db5f23789.png"
+          },
+          "metrics_area": {
+            "text": "55 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119906901316072178"
+          }
+        },
+        "attached_info": "CkoImYq438vRk+kLEAMaCTEyMjM5NjU1MyCH3rnZBjAAOKkBQBVyEzIxMTk5MDY5MDEzMTYwNzIxNzh4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 22,
+          "heat_text": "55 万热度",
+          "heat_value": 550000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119755302362992793",
+      "title": "怎么看 Claude Code 作者称半年没读代码，认为最好的工程师是问对问题的人，逐步淘汰传统编程面试？",
+      "url": "https://www.zhihu.com/question/2119755302362992793",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 23,
+      "latest_rank": 23,
+      "latest_heat_text": "54 万热度",
+      "latest_heat_value": 540000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "22_1798346155.488346",
+        "card_id": "Q_2119755302362992793",
+        "feed_specific": {
+          "answer_count": 53
+        },
+        "target": {
+          "title_area": {
+            "text": "怎么看 Claude Code 作者称半年没读代码，认为最好的工程师是问对问题的人，逐步淘汰传统编程面试？"
+          },
+          "excerpt_area": {
+            "text": "12 月 20 日，Claude Code 作者 Boris Cherny 和 Anthropic 平台工程负责人 Katelyn Lesse 在接受 Lex Fridman 采访时，透露了几个非常有意思的信息：Boris 已经大约半年没有阅读代码，超过一年没有手写代码。Boris 认为，现在最优秀的工程师是那些能够提出正确问题的人。Anthropic 在进行大规模网络扩容时，依然需要招聘世界顶尖的网络工程师，但是希望他们具备丰富的踩坑经验，同时愿意全面使用 AI 工作。Katelyn 表示，他们已经逐步取消传统编程面试，正在尝试让候选人带着 Claude 修复已有系统，或者从零构建一个有挑战性的项目。 其中 Boris 还举了 Bun 作者 Jarred Sumner 的例子，同样是使用 Claude，Jarred 能够让 Claude 完成很多不可思议的运行时优化，但是 Boris 坦言，自己甚至都不知道应该如何提出这些问题，因为他不具备相应的专业知识。 AI 时代最受欢迎的工程师，恰恰是那些在没有 AI 的时代，通过大量阅读源码、编写代码、调试 Bug 、处理线上事故积累了丰富经验的人。 但是现在 AI 正在快速接管这些工作。 甚至 Anthropic 自己今年发布的一项研究也发现，使用 AI 学习陌生编程库的开发者，随后知识测试平均成绩比手写代码组低了 17 个百分点，其中差距最大的就是 Debug 能力。 那么，当这一代程序员享受着过去十几年技术积累带来的 AI 红利时，下一代程序员又该如何获得这些经验？ 如果连踩坑的过程都被 AI 一并代劳了，未来的技术专家又该如何培养？"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-c03732e4350aa3acc2f44cb58543f7bb.png"
+          },
+          "metrics_area": {
+            "text": "54 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119755302362992793"
+          }
+        },
+        "attached_info": "CkoImYq438vRk+kLEAMaCTEyMjM5MDAwNCDXw7fZBjAAOPEBQBZyEzIxMTk3NTUzMDIzNjI5OTI3OTN4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 23,
+          "heat_text": "54 万热度",
+          "heat_value": 540000
+        }
+      ]
+    },
+    {
+      "key": "Q_2119537351512871234",
+      "title": "如何理解《证券时报》头版「国家队稳市如何加力才能事半功倍」中「稳市、砸钱、托底与市场关系」的表述？",
+      "url": "https://www.zhihu.com/question/2119537351512871234",
+      "first_seen": "2026-12-27 12:35:55 +0800",
+      "last_seen": "2026-12-27 12:35:55 +0800",
+      "first_rank": 24,
+      "latest_rank": 24,
+      "latest_heat_text": "53 万热度",
+      "latest_heat_value": 530000,
+      "latest_item": {
+        "type": "hot_list_feed",
+        "style_type": "1",
+        "id": "23_1798346155.489529",
+        "card_id": "Q_2119537351512871234",
+        "feed_specific": {
+          "answer_count": 132
+        },
+        "target": {
+          "title_area": {
+            "text": "如何理解《证券时报》头版「国家队稳市如何加力才能事半功倍」中「稳市、砸钱、托底与市场关系」的表述？"
+          },
+          "excerpt_area": {
+            "text": "证券时报头版：「国家队」稳市如何加力才能事半功倍？"
+          },
+          "image_area": {
+            "url": "https://picx.zhimg.com/v2-8a202dd6bd13401878d4bd46f5b89124.png"
+          },
+          "metrics_area": {
+            "text": "53 万热度",
+            "font_color": "",
+            "background": "",
+            "weight": ""
+          },
+          "label_area": {
+            "type": "trend",
+            "trend": 0,
+            "night_color": "#B7302D",
+            "normal_color": "#F1403C"
+          },
+          "link": {
+            "url": "https://www.zhihu.com/question/2119537351512871234"
+          }
+        },
+        "attached_info": "CkoImYq438vRk+kLEAMaCTEyMjM4NjAyOSDbrbTZBjAAOPYBQBdyEzIxMTk1MzczNTE1MTI4NzEyMzR4AKoBCWJpbGxib2FyZNIBAA=="
+      },
+      "history": [
+        {
+          "observed_at": "2026-12-27 12:35:55 +0800",
+          "rank": 24,
           "heat_text": "53 万热度",
           "heat_value": 530000
         }
