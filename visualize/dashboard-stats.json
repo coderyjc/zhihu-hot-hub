@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29 14:05:17 +0800",
+  "generated_at": "2026-12-30 00:58:12 +0800",
   "totals": {
-    "day_count": 269,
-    "topic_record_count": 16265,
-    "unique_topic_count": 13584,
-    "history_point_count": 24780,
-    "v2_file_count": 144,
+    "day_count": 270,
+    "topic_record_count": 16295,
+    "unique_topic_count": 13604,
+    "history_point_count": 24810,
+    "v2_file_count": 145,
     "legacy_file_count": 125
   },
   "top_heat_points": [
@@ -28,6 +28,16 @@
       "observed_at": "2026-08-27 00:17:22 +0800",
       "heat_text": "9679 万热度",
       "heat_value": 96790000
+    },
+    {
+      "date": "2026-12-30",
+      "title": "网传「南大碎尸案」疑告破，91 岁男子被捕，警方称以官方通报为准，有哪些已证实信息？这类悬案侦破难在哪？",
+      "url": "https://www.zhihu.com/question/2121283716538557485",
+      "key": "Q_2121283716538557485",
+      "rank": 1,
+      "observed_at": "2026-12-30 00:58:10 +0800",
+      "heat_text": "9525 万热度",
+      "heat_value": 95250000
     },
     {
       "date": "2026-09-29",
@@ -98,16 +108,6 @@
       "observed_at": "2026-11-15 08:47:28 +0800",
       "heat_text": "5797 万热度",
       "heat_value": 57970000
-    },
-    {
-      "date": "2026-11-21",
-      "title": "数学家称与 AI 合作证明了黎曼猜想，证明稿超 25 万页，黎曼猜想真的被解决了吗？",
-      "url": "https://www.zhihu.com/question/2107239235015263538",
-      "key": "Q_2107239235015263538",
-      "rank": 1,
-      "observed_at": "2026-11-21 03:39:43 +0800",
-      "heat_text": "5752 万热度",
-      "heat_value": 57520000
     }
   ],
   "daily_series": [
@@ -2531,6 +2531,15 @@
       "history_point_count": 60,
       "top_topic_title": "如何看待海口马拉松鸣枪开跑后，智界 RX 计时车突发故障停在赛道中央，导致选手绕行？",
       "top_topic_url": "https://www.zhihu.com/question/2120593582776239276"
+    },
+    {
+      "date": "2026-12-30",
+      "total_heat_value": 137040000,
+      "max_heat_value": 95250000,
+      "topic_count": 30,
+      "history_point_count": 30,
+      "top_topic_title": "网传「南大碎尸案」疑告破，91 岁男子被捕，警方称以官方通报为准，有哪些已证实信息？这类悬案侦破难在哪？",
+      "top_topic_url": "https://www.zhihu.com/question/2121283716538557485"
     }
   ]
 }
